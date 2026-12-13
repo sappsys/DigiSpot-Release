@@ -1,0 +1,39 @@
+package,version,license,families,source_asset,sha256
+alsa-lib,1.2.15.3,"LGPL-2.1+ (library), GPL-2.0+ (aserver)",armv6 armv7 aarch64 pi4 pi5,alsa-lib-1.2.15.3.tar,539a4d88e97b4604ab513aa5981c1a622d7a03e6eaac7eafc0530bf9c235be37
+arduiPi_oled,4119148b051a6975816de2319eb6d11f6769499d,"BSD-2-Clause (Adafruit), GPL-2.0 (bcm2835)",armv6 armv7 aarch64 pi4 pi5,arduiPi_oled-4119148b051a6975816de2319eb6d11f6769499d.tar,1cd70ad080f19a37252938655ca81b1af440f5f8e5592b422d056b8e8753b4fb
+argp-standalone,1.4.1,LGPL-2.1+,armv6 armv7 aarch64 pi4 pi5,argp-standalone-1.4.1.tar,c9326540198d6df027ba0f6b27e8e8891e6741b3acf573ad433b193ec66a1517
+avrdude,8.1,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,avrdude-8.1.tar,2349498bad1a40ff98668df693bc6894fcd96c09bd2ea2ffa742e1b2ee9d3185
+brcmfmac_sdio-firmware-rpi,6596d332eaadd63e2413e3937715a084f61c39e2,PROPRIETARY,armv6 armv7 aarch64 pi4 pi5,brcmfmac_sdio-firmware-rpi-6596d332eaadd63e2413e3937715a084f61c39e2.tar,128f72df037e2312ea98b98d1e2b546a77355f2123d34f3ef3be4e9189f44938
+busybox,1.37.0,"GPL-2.0, bzip2-1.0.4",armv6 armv7 aarch64 pi4 pi5,busybox-1.37.0.tar,f86cc2a1f3de9b1afe78ccc7eba286cc39f04145bad1008dcf094d5c668bd457
+dfu-util,0.11,"GPL-2.0+, LGPL-3.0",armv6 armv7 aarch64 pi4 pi5,dfu-util-0.11.tar,c5b043ce2d19c65c6a4674752fde7e88ece12ac6b7c3ee3507048d38440f5e6f
+direwolf,1.8.1,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,direwolf-1.8.1.tar,c3f8322b8c2f93be45e53c715310347692637a089a450fbfe9fe7064db1af693
+dnsmasq,2.92rel2,GPL-2.0 or GPL-3.0,armv6 armv7 aarch64 pi4 pi5,dnsmasq-2.92rel2.tar,ea8a3a1cd9f2f2466753a507b55069a6dcb6e0aab37da26d09d1f34329f55dbe
+dropbear,2026.91,"MIT, BSD-2-Clause, Public domain, Unlicense, WTFPL",armv6 armv7 aarch64 pi4 pi5,dropbear-2026.91.tar,6b3812c3b5e432f15eaf35ca5fe3109158d55b230a9cac9d2de00618bd1b6b60
+dstarrepeater,6f2550b92d48a2e2fd2a1ab6408d7aca733457c2,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,dstarrepeater-6f2550b92d48a2e2fd2a1ab6408d7aca733457c2.tar,e79dc24db790a8aa133a8d1879877287ddafcb31d254038cc8db936c51918062
+elfutils,0.194,GPL-2.0+ or LGPL-3.0+ (library),armv6 armv7 aarch64 pi4 pi5,elfutils-0.194.tar,9fbabca7513c5babd979d41cef4f9caf2c771ed222d5891ca817fd4df77a6468
+gcc-final,14.3.0,GPL-3.0-with-GCC-exception,armv6 armv7 aarch64 pi4 pi5,gcc-final-14.3.0.tar,a3b21fb88dc029f3a6cdf9e1efacf9b0b3dc69afb9bbdda029440c0ca68ebc19
+hostapd,2.11,BSD-3-Clause,armv6 armv7 aarch64 pi4 pi5,hostapd-2.11.tar,d8a3fd70c6593c88d11583d96384a3d25647e9b45f368875c7a176e6254b7ec1
+i2c-tools,4.4,"GPL-2.0+, GPL-2.0 (py-smbus), LGPL-2.1+ (libi2c)",armv6 armv7 aarch64 pi4 pi5,i2c-tools-4.4.tar,7d389de829dccadd6ca7f5d9a17c49eadd3197e05a598893e05ba35f16d994b6
+iw,6.17,ISC,armv6 armv7 aarch64 pi4 pi5,iw-6.17.tar,7c8b486c9c1025b80442aa356ff3afafa1884439418eed0afe3c81dc4c9c11a4
+json-for-modern-cpp,3.12.0,MIT,armv6 armv7 aarch64 pi4 pi5,json-for-modern-cpp-3.12.0.tar,ff95c1add6245f3287d92c81efa74870f7eec08927a03b457fb39614ff805df3
+kmod,33,"LGPL-2.1+ (library), GPL-2.0+ (tools)",armv6 armv7 aarch64 pi4 pi5,kmod-33.tar,8e700d32a17ae365f5528fae532853043cd3cce3f5c2ed9542d0863a002c1fab
+libcodec2,1.2.0,LGPL-2.1,armv6 armv7 aarch64 pi4 pi5,libcodec2-1.2.0.tar,8e4b4aa29dbe24a4a00426d169be284e8e759c4fc84fd830d652d9e91720a99d
+libnl,3.11.0,LGPL-2.1+,armv6 armv7 aarch64 pi4 pi5,libnl-3.11.0.tar,1440dc62061964a99466bae2189643ddcacb79e1567283f34491b90a98df7ade
+librtlsdr,ed0317e6a58c098874ac58b769cf2e609c18d9a5,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,librtlsdr-ed0317e6a58c098874ac58b769cf2e609c18d9a5.tar,afe733a4b379f70d8d78d1f16394691e9ca042050fb8d74b052e28319b50838f
+libusb,1.0.30,LGPL-2.1+,armv6 armv7 aarch64 pi4 pi5,libusb-1.0.30.tar,e8384f2871a16bbc0a12b03024c3874329018f90f792306a0c0e8e71d1a8d4e4
+libusb-compat,0.1.8,LGPL-2.1+,armv6 armv7 aarch64 pi4 pi5,libusb-compat-0.1.8.tar,af52aafef5770e31a3cddcdec1b0bdbd2af2515416ebdb3665c7a010bb485111
+libzlib,1.3.2,Zlib,armv6 armv7 aarch64 pi4 pi5,libzlib-1.3.2.tar,17484336171595bd9187cd0d3038548150eb2aca1d9e5b86edd37ed48447eaf1
+linux,custom,GPL-2.0,armv6 armv7 aarch64 pi4 pi5,linux-custom-136c5ca2bfca.tar,136c5ca2bfcae45c0c29b70920b09c4509f02e2b88a6081f18550599258c6f2a
+linux-headers,custom,GPL-2.0,armv6 armv7 aarch64 pi4 pi5,linux-headers-custom-a3d477990be2.tar,a3d477990be283767ee8eced932f9010214243bc3872b5c18926346f70e9cd98
+mmdvmhost,0ecf2dec39bcedf9b30d512f7646c4bd54113512,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,mmdvmhost-0ecf2dec39bcedf9b30d512f7646c4bd54113512.tar,2dd85b3a35fc41b1c78d748b61414d37f0e9817a39b2cbff4de7fb9c50c7a40c
+mosquitto,2.0.22,EPL-2.0 or EDLv1.0,armv6 armv7 aarch64 pi4 pi5,mosquitto-2.0.22.tar,10764475358a299c4e633644dffb0458eaf64e69c781ac87ce41c02b18d32cb6
+musl,1.2.6,MIT,armv6 armv7 aarch64 pi4 pi5,musl-1.2.6.tar,cfa2580e85d86aa0ae90ed4f335887d575f3d06527b25d564fcbdc5530cb357e
+musl-fts,1.2.7,BSD-3-Clause,armv6 armv7 aarch64 pi4 pi5,musl-fts-1.2.7.tar,c222dba0cdca9e693957c75918a3d7ff36c17e07ae7c679b69b04dd213127dbd
+ncurses,6.6-20251231,MIT with advertising clause,armv6 armv7 aarch64 pi4 pi5,ncurses-6.6-20251231.tar,00df1fd53af181e38b4942af888b49b091db2f69bb927c06db860e150c7707cc
+rpi-firmware,063bcab6c8a90efb0d19f69d88cbbc7ec79cab68,BSD-3-Clause,armv6 armv7 aarch64 pi4 pi5,rpi-firmware-063bcab6c8a90efb0d19f69d88cbbc7ec79cab68.tar,4b8bed44764e0703b86fce36eee9ec6ff7c4161234d24c8a25c2883890f29f3f
+rtl-fm-lowrate,ed0317e6a58c098874ac58b769cf2e609c18d9a5,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,rtl-fm-lowrate-ed0317e6a58c098874ac58b769cf2e609c18d9a5.tar,2ee9ab2eabb9d89f56a3cea00a869d67fa2fe78ea9ec90f6cd140b33c0b5fa72
+stm32flash,0.7,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,stm32flash-0.7.tar,dff3f26f7770cf12295c6dfefbe7f84e26d617368fc33f4927a40e7d9d5df827
+tzdata,2026b,Public domain,armv6 armv7 aarch64 pi4 pi5,tzdata-2026b.tar,394d3beb17c9f46a65f7cee36b3186b6c3e67884e9887370aa97b163a0836090
+wireless-regdb,2026.05.30,ISC,armv6 armv7 aarch64 pi4 pi5,wireless-regdb-2026.05.30.tar,39d3c975ae8a2e7990edb3cb523a57689025f4197ccceb1ac6a8d43f06941102
+wpa_supplicant,2.11,BSD-3-Clause,armv6 armv7 aarch64 pi4 pi5,wpa_supplicant-2.11.tar,95d4adaa79892cba0d1a7f153b65e5e0923c4d52bd42f6adfcd7f7e0c54ae0dd
+xz,5.8.3,"Public Domain, BSD-0-Clause, GPL-2.0+, GPL-3.0+, LGPL-2.1+",armv6 armv7 aarch64 pi4 pi5,xz-5.8.3.tar,05bce64707f96a1ea97a92bfe04b23411d34fcf9c11b27d16209e93e82013753
