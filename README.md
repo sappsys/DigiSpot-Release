@@ -19,6 +19,8 @@ is needed.
 - **Cross-mode:** talk between modes. DMR, D-STAR, YSF, P25 and NXDN
   transcoding needs a USB AMBE stick (ThumbDV, DVstick 30 or similar);
   M17 (Codec 2) needs no extra hardware.
+- **EchoLink:** with a DMR, D-STAR, YSF, P25 or NXDN radio, EchoLink also
+  needs the USB AMBE stick; with an M17 radio it does not.
 - **APRS:** a hotspot beacon on APRS-IS, forwarding of your radio's GPS
   position (DMR, D-STAR, YSF, M17, NXDN), and an optional receive-only
   RTL-SDR iGate on 144.800 MHz.
@@ -113,11 +115,21 @@ not start. Your settings are kept.
 
 Updates are signed: the hotspot only accepts files from DigiSpot.
 
-## Transcoding needs a USB AMBE stick
+## Some features need a USB AMBE stick
 
-To talk between DMR, D-STAR, YSF, P25 and NXDN, DigiSpot uses a USB AMBE
-stick (ThumbDV, DVstick 30 or similar). DigiSpot has no software
-replacement for it.
+DigiSpot uses a USB AMBE stick (ThumbDV, DVstick 30 or similar) to turn
+DMR, D-STAR, YSF, P25 and NXDN voice into sound and back. You need one to:
+
+- talk between DMR, D-STAR, YSF, P25 and NXDN (cross-mode);
+- use EchoLink with a DMR, D-STAR, YSF, P25 or NXDN radio;
+- listen to DMR, D-STAR, YSF, P25 and NXDN in the web interface.
+
+DigiSpot has no software replacement for the stick. For P25 it must be a
+USB-3000 P25 model; a standard stick does DMR, D-STAR, YSF and NXDN but not
+P25. DigiSpot uses the stick only while it is plugged in.
+
+M17 uses Codec 2, which DigiSpot does in software: M17 needs no stick for
+any of these.
 
 ## APRS
 

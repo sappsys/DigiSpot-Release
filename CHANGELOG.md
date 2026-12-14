@@ -13,6 +13,24 @@ core.
 
 <!-- releases: release.sh inserts each new version below this line -->
 
+## DS_v2.0.8 — 2026-12-14
+
+### DigiSpot
+
+- Online update popup (this node and Remote DigiSpot): lists every step — system image, each plugin pack, plugin restart — as waiting, downloading, installing, done or failed, says how many plugins each pack updated, and when finished lists every updated plugin with its old and new version.
+- Remote DigiSpot: every feature of the linked DigiSpot is listed with its exact state: Running, Not running (and why: waiting for its USB AMBE stick or RTL-SDR dongle, or a DMR network that is connecting, not connected, waiting for the other DigiSpot, not in use, or whose DMR plugin is not running), No feature (not turned on) or No plugin (turned on, but the plugin that does it is not installed). A DMR network counts as running only while it is connected; options such as Parrot, DMRRules, ircDDB and FM follow the plugin that does them.
+- EchoLink to D-STAR, YSF, P25, NXDN and M17: link audio is encoded in the background, several frames per USB AMBE stick request, so a slow encode no longer loses the audio that arrives meanwhile; transmissions start after 360 ms of audio (was 120 ms) to ride out stick and link delays, and an over shorter than that is still sent.
+- One-click update: when free memory is too low for the all-in-one plugin pack, the update installs this node's single plugin packs instead of failing (checked before the download, and again if installing the pack is refused); the popup shows the all-in-one pack as skipped and the single packs that replace it.
+
+### USB AMBE Vocoder (vocoder)
+
+- Faster encoding for EchoLink: frames are encoded in batches over a dedicated socket, with the next frame already on its way to the stick while it encodes the last, and the vocoder runs at normal priority while EchoLink is linked or encoding (it stays below the radio otherwise). Stops the choppy EchoLink audio on a Pi Zero.
+- The vocoder now raises its priority only while it is actually carrying link audio (EchoLink audio being encoded or decoded), and drops back 60 seconds after the last of it, instead of whenever EchoLink runs.
+
+### DMR (dmr)
+
+- EchoLink to DMR: link audio is encoded in the background in batches on the USB AMBE stick, so it no longer drops audio when an encode is slow; a call starts after 360 ms of audio (was 120 ms), and an over shorter than that is still sent.
+
 ## DS_v2.0.7 — 2026-12-14
 
 ### DigiSpot
