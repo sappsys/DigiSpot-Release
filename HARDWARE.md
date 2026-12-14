@@ -3,8 +3,8 @@
 What DigiSpot runs on today, the extras it can use, and what is being
 looked at for the future.
 
-**[Download the latest DigiSpot](README.md#quick-download)** ·
-[Install guide](README.md#install)
+**[Download the latest DigiSpot](README.md#download)** ·
+[First boot](README.md#first-boot)
 
 ## Raspberry Pi
 
