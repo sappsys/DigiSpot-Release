@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-13T22:38:36.438234Z
+# DVRef generated: 2026-12-14T19:05:40.451284Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -135,6 +135,7 @@
 2302	185.33.145.102	41400
 2350	nxdn2350.freestar.network	41401
 2359	151.241.74.132	41400
+2416	44.15.7.19	41400
 2567	ua3lts.ddns.net	41400
 2605	83.238.162.244	41400
 2700	2700nxdn.ddns.net	41400
@@ -393,7 +394,7 @@
 31297	159.65.225.188	41400
 31313	172.236.106.61	41400
 31337	urf.n9hxr.radio	41400
-31340	198.74.61.105	41400
+31340	66.175.215.217	41400
 31349	xlx.poa.nyc	41400
 31363	15.204.233.214	41400
 31377	67.213.34.230	41400
@@ -406,6 +407,7 @@
 31490	utah00.utahdrn.org	41400
 31491	utah01.utahdrn.org	41401
 31495	ammermon.lorexddns.net	41400
+31521	repeater.w7pbc.net	41400
 31555	xlx315.duckdns.org	41400
 31605	216.16.42.87	41401
 31611	198.13.41.243	41400

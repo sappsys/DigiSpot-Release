@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-13T22:38:26.109321Z
+# DVRef generated: 2026-12-14T19:05:30.134336Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -165,6 +165,7 @@
 4519	n0oba1.asuscomm.com	41005
 5031	205.121.52.125	41000
 5055	45.124.54.132	41002
+5519	dv.dhc6.ca	41000
 5945	172.236.233.92	41000
 6101	oarc-bridge.2e0sip.compute.oarc.uk	41000
 6381	70.44.20.24	41000
@@ -409,7 +410,7 @@
 31297	p25.ddns.me	41003
 31313	172.238.171.106	41000
 31337	bridge.kc5jmj.com	41000
-31340	198.74.61.105	41000
+31340	66.175.215.217	41000
 31349	xlx.poa.nyc	41000
 31366	xlx945.freeddns.org	41000
 31377	67.213.34.230	41000
@@ -426,7 +427,7 @@
 31491	utah01.utahdrn.org	41001
 31495	ammermon.lorexddns.net	41002
 31499	ammermon.lorexddns.net	41004
-31521	p25.w7pbc.net	41000
+31521	repeater.w7pbc.net	41000
 31551	3103.amcomm.network	41000
 31555	mmdvm-p25.v24bridge.net	41000
 31590	205.121.52.125	41001
