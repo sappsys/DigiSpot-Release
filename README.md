@@ -69,8 +69,9 @@ the whole card from it.
 
 ### 2. Write the SD card
 
-- **Windows:** run `digispot-flasher-windows.exe` from the release
-  (`digispot-flasher-windows-arm64.exe` on Windows on ARM). Pick
+- **Windows:** run [digispot-flasher-windows.exe](tools/digispot-flasher-windows.exe)
+  from [tools/](tools/) or the release
+  ([digispot-flasher-windows-arm64.exe](tools/digispot-flasher-windows-arm64.exe) on Windows on ARM). Pick
   the image and the SD card. You can also enter your Wi-Fi name, password
   and callsign, so the hotspot joins your network on first boot.
   See [tools/README-flash-windows.md](tools/README-flash-windows.md).
