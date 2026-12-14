@@ -5,8 +5,37 @@ Raspberry Pi. It turns a Pi and an MMDVM-type modem board into a complete
 hotspot, configured from a web page on your phone or PC. No Linux knowledge
 is needed.
 
-**[Download the latest release](https://github.com/sappsys/DigiSpot-Release/releases/latest)**
+**[Quick download](#quick-download)** · [Supported hardware](HARDWARE.md)
 · [Changelog](CHANGELOG.md) · [Licence](NOTICE.md) · [Credits](CREDITS.md)
+
+## Quick download
+
+These links always fetch the newest release. You need **one writer** for
+your PC and **one image** for your Raspberry Pi.
+
+**1. The SD card writer**
+
+| Your PC | Download |
+|---|---|
+| Windows (most PCs) | [digispot-flasher-windows.exe](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-flasher-windows.exe) |
+| Windows on ARM (e.g. Snapdragon laptops) | [digispot-flasher-windows-arm64.exe](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-flasher-windows-arm64.exe) |
+| Linux | [digispot-flash-linux.sh](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-flash-linux.sh) |
+
+**2. The DigiSpot image for your Pi** (about 60 MB; do not unpack it)
+
+| Raspberry Pi | Download |
+|---|---|
+| Pi 1, Zero, Zero W | [digispot-armv6.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-armv6.tar.zst) |
+| Pi 2 | [digispot-armv7.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-armv7.tar.zst) |
+| Pi 3, Zero 2 W | [digispot-aarch64.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-aarch64.tar.zst) |
+| Pi 4, Pi 400, Compute Module 4 | [digispot-pi4.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-pi4.tar.zst) |
+| Pi 5 | [digispot-pi5.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-pi5.tar.zst) |
+
+[SHA256SUMS](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/SHA256SUMS) lets you check the downloads. Not
+sure which Pi you have, or which modem boards work? See
+[HARDWARE.md](HARDWARE.md). Then follow [Install](#install) below.
+Older versions are on the
+[releases page](https://github.com/sappsys/DigiSpot-Release/releases).
 
 ## What it does
 
@@ -33,18 +62,17 @@ is needed.
 
 ## Hardware
 
-| Raspberry Pi | |
-|---|---|
-| Pi 1, Zero, Zero W | supported |
-| Pi 2 | supported |
-| Pi 3, Zero 2 W | supported |
-| Pi 4 | supported |
-| Pi 5 | supported |
+DigiSpot runs on every Raspberry Pi from the Pi 1 to the Pi 5, including
+the Pi Zero, Zero W, Zero 2 W, Pi 400 and Compute Modules.
 
 **Modem boards:** MMDVM_HS_Hat and its dual-band variants, ZUMspot,
 Nano hotSPOT, MMDVM repeater hats, DV-Mega, DVAP, DV-RPTR, OpenGD77 and
 others. There are 46 board profiles in all, and DigiSpot detects the board
 at boot.
+
+[HARDWARE.md](HARDWARE.md) lists every supported Pi, modem board and
+extra (AMBE stick, RTL-SDR, GPS, displays), and the hardware that may be
+supported soon.
 
 ## Install
 
@@ -53,7 +81,8 @@ larger**, and a PC to write the card.
 
 ### 1. Download
 
-Open the [latest release](https://github.com/sappsys/DigiSpot-Release/releases/latest)
+Use the [Quick download](#quick-download) links above, or open the
+[latest release](https://github.com/sappsys/DigiSpot-Release/releases/latest)
 and download the DigiSpot image for your Pi:
 
 | Raspberry Pi | DigiSpot image |
@@ -61,7 +90,7 @@ and download the DigiSpot image for your Pi:
 | Pi 1, Zero, Zero W | `digispot-armv6.tar.zst` |
 | Pi 2 | `digispot-armv7.tar.zst` |
 | Pi 3, Zero 2 W | `digispot-aarch64.tar.zst` |
-| Pi 4 | `digispot-pi4.tar.zst` |
+| Pi 4, Pi 400, Compute Module 4 | `digispot-pi4.tar.zst` |
 | Pi 5 | `digispot-pi5.tar.zst` |
 
 `SHA256SUMS` in the release lets you check the download.
