@@ -13,6 +13,38 @@ core.
 
 <!-- releases: release.sh inserts each new version below this line -->
 
+## DS_v2.0.7 — 2026-12-14
+
+### DigiSpot
+
+- Remote DigiSpot: shows the linked DigiSpot's callsign, DMR ID and protocols, each with its state: Running, Not running (also saying when it waits for its USB AMBE stick or RTL-SDR dongle), No plugin (turned on but not installed) or No feature (installed but not turned on). A linked DigiSpot older than this version shows them as "Unknown".
+- Remote DigiSpot: checks whether the linked DigiSpot has an online update and offers an Update button; its progress shows in a popup, and the linked DigiSpot lists the update and its outcome in its dashboard's Remote admin history. The linked DigiSpot needs this version or later.
+- Fixed: a mode, APRS, iGate or EchoLink switched off in its settings could keep running after an earlier save had left it on the list of plugins to start. Switched off now always means not running; the stale list entry is removed at start.
+- Dashboard: a mode or service switched off in its settings no longer shows its dashboard cards; switching it off removes them within 15 seconds.
+- Less load on small Pis: DigiSpot no longer asks plugins that carry no radio (APRS, iGate, EchoLink, vocoders) for radio frames twice a second, and keeps its connections to plugins open between calls instead of opening a new one each time.
+- The USB AMBE vocoder runs only while a USB AMBE stick is plugged in, and the RX iGate only while an RTL-SDR dongle is plugged in. Switched on without one, its settings page says it is waiting for it; it starts by itself within seconds of plugging the stick or dongle in and stops when it is pulled out, keeping its settings.
+
+### APRS iGate (igate)
+
+- Fixed: right after the receiver started, the RX iGate panel could show no input sample rate for up to 30 seconds.
+- Keeps its connection to the APRS plugin open between calls.
+
+### Modems (modem)
+
+- Fixed: an OLED that does not answer (not connected, badly seated or a stuck I2C bus) no longer stops DMR from being received or makes the modem take minutes to start. At start the modem checks for the OLED; if none answers, the display is turned off and the dashboard's Modem card says why.
+
+### DMR (dmr)
+
+- Keeps its connection to the APRS plugin open when passing on radio GPS positions.
+
+### Cross-mode (crossmode)
+
+- Keeps its connection to the vocoder plugin open between status checks.
+
+### USB AMBE Vocoder (vocoder)
+
+- Runs only while a USB AMBE stick is plugged in (see DigiSpot); recognises the same sticks as before.
+
 ## DS_v2.0.6 — 2026-12-13
 
 ### DigiSpot
