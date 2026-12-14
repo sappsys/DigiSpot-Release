@@ -65,8 +65,15 @@ Wi-Fi access point **`DigiSpot`** (password `digispot`) and open
 **http://192.168.4.1** to pick your network. Then set your callsign, DMR ID
 and web password, and enable the modes and networks you want.
 
+Already have a DigiSpot configuration? Once the new card has booted, open
+**Backup & restore → Import config** and upload your saved export to
+restore it.
+
 Updates are installed from **Updates & plugins** on the hotspot, and your
 settings are kept.
+
+DigiSpot's APRS packets use a temporary device identifier until DigiSpot's
+own is registered; an update will switch to it.
 
 ## Licence and credits
 
