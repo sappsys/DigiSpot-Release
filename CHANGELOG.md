@@ -13,6 +13,72 @@ core.
 
 <!-- releases: release.sh inserts each new version below this line -->
 
+## DS_v2.0.9 — 2026-12-15
+
+### DigiSpot
+
+- Pi 5: new kernel (Linux 6.12) with support for the newer Pi 5 boards (all
+  2 GB and 16 GB boards, and later 4 GB / 8 GB ones), the Pi 500 and the
+  Compute Module 5. The original Pi 5 boards stay supported.
+- Remote DigiSpot: when the linked DigiSpot is the one that dials, you can
+  now switch its SpotToSpot off from here. Its SpotToSpot is turned off,
+  this DigiSpot's address is removed there, and the change is saved. Remote
+  admin must be turned on there.
+- Network: the wired port and Wi-Fi can each have a fixed IP address
+  (Network page). If the gateway does not answer, DigiSpot goes back to an
+  automatic address, so you can always reach it.
+- Tools → Terminal: a command line on your DigiSpot in the web page. It logs
+  in over SSH with the admin password, and needs SSH to be switched on.
+- Parrot: M17 joins the modes that can play your calls back.
+
+### Modems (modem)
+
+- Newer modem boards are found automatically, including boards that only
+  answer at a higher serial speed. New board choices: STM32-DVM v3, on the
+  GPIO header and as a USB stick.
+- Hang times can be set for each mode, for calls from the radio and from the
+  network. A general network hang time now applies to DMR too.
+- YSF low deviation is now a setting.
+- Fixed: one byte lost on the serial line, for example while a Pi Zero was
+  starting up, could leave the radio dead until a restart although the modem
+  was shown as active. The radio program now recovers by itself, and is
+  restarted if it ever hangs while starting.
+
+### DMR (dmr)
+
+- Routing rules now work both ways: when a rule changes the talkgroup, the
+  replies come back to the talkgroup you called. A rule can also move a
+  whole range of talkgroups, change the time slot, and turn a private call
+  into a group call or the other way round.
+
+### D-STAR (dstar)
+
+- The public reflector on your DigiSpot now also takes DExtra and DPlus
+  links, next to DCS. Stations on all three hear each other.
+- A station that dropped out in the middle of a call no longer blocks its
+  module.
+
+### P25 (p25)
+
+- Spoken announcements on the radio when the reflector link changes, in
+  seven languages. They can be switched off, and "Announce on the radio"
+  plays the current link.
+
+### NXDN (nxdn)
+
+- Spoken announcements on the radio when the reflector link changes, in
+  seven languages. They can be switched off, and "Announce on the radio"
+  plays the current link.
+
+### M17 (m17)
+
+- Echo test: call ECHO and your own call is played back, even with no
+  reflector linked.
+- Parrot for M17: every call is played back while it is on.
+- Spoken announcements on the radio when the reflector link changes, in
+  seven languages. They can be switched off, and "Announce on the radio"
+  plays the current link.
+
 ## DS_v2.0.8 — 2026-12-14
 
 ### DigiSpot

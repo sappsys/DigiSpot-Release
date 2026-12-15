@@ -20,7 +20,9 @@ looked at for the future.
 | Compute Module 3 / 3+ | `digispot-aarch64.tar.zst` | no (network cable) |
 | Pi 4 B, Pi 400 | `digispot-pi4.tar.zst` | yes |
 | Compute Module 4 / 4S | `digispot-pi4.tar.zst` | only on Wi-Fi models |
-| Pi 5 (original 4 GB and 8 GB boards) | `digispot-pi5.tar.zst` | yes |
+| Pi 5 (all boards, 2 GB to 16 GB) | `digispot-pi5.tar.zst` | yes |
+| Pi 500 | `digispot-pi5.tar.zst` | yes |
+| Compute Module 5 | `digispot-pi5.tar.zst` | only on Wi-Fi models |
 
 Notes:
 
@@ -29,7 +31,11 @@ Notes:
   Pi-style 40-pin header for the modem. Modules with built-in eMMC
   storage cannot be written with the DigiSpot writers yet: use a "Lite"
   module (no eMMC) with an SD card.
-- **Pi 400:** its 40-pin header is at the back, so a modem board fits
+- **Newer Pi 5 boards** (all 2 GB and 16 GB boards, and later 4 GB / 8 GB
+  ones, which use a revised chip), the **Pi 500** and the **Compute
+  Module 5** are supported from DS_v2.0.9. They have not been tested on
+  real hardware yet: please report how yours does.
+- **Pi 400 and Pi 500:** the 40-pin header is at the back, so a modem board fits
   but sits outside the case.
 - **No Wi-Fi?** A Pi without Wi-Fi needs a wired network (built in, or a
   USB network adapter), or a USB Wi-Fi adapter. Without Wi-Fi it never
@@ -51,6 +57,7 @@ DigiSpot detects the modem board when it starts. Boards marked
 - MMDVM_HS_Hat Dual (VR2VYE): duplex
 - MMDVM_HS_Dual_Band
 - STM32-DVM / MMDVM_HS hat
+- STM32-DVM v3 and later hat
 - MMDVM F4M-GPIO
 - Genesis HHDVM_HS_Hat, and Genesis Dual (duplex)
 - LoneStar MMDVM_HS_Hat, and LoneStar MMDVM_HS_Dual_Hat (duplex)
@@ -66,6 +73,7 @@ DigiSpot detects the modem board when it starts. Boards marked
 - MMDVM / MMDVM_HS / Teensy / ZUM boards on USB
 - MMDVM_HS_Dual_Hat on USB: duplex
 - STM32-DVM on USB
+- STM32-DVM v3 and later on USB
 - MMDVM F4M / F7M (F0DEI) on USB
 - LoneStar USB stick
 - MicroNode Teensy
@@ -108,8 +116,6 @@ supported until a release says so.
 
 | Hardware | Status |
 |---|---|
-| **Newer Pi 5 boards** (all 2 GB and 16 GB boards, and later 4 GB / 8 GB ones) | These use a revised chip. They may already boot the Pi 5 image but are untested; an update will add full support. |
-| **Pi 500, Compute Module 5** | Need the same update as the newer Pi 5 boards. |
 | **Compute Modules with eMMC** | Writing DigiSpot to the module's built-in storage. |
 | **Banana Pi M2 Zero** | Pi Zero sized with a Pi-style 40-pin header for modem hats. The first non-Raspberry Pi board being looked at. |
 | **Libre Computer "Le Potato"** | Pi 3 sized with a Pi-style 40-pin header. It has no Wi-Fi, so it would run with a network cable only. |

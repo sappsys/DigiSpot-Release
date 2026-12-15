@@ -17,6 +17,7 @@ radio communities. Our thanks to:
 | [Codec 2](https://github.com/drowe67/codec2) | David Rowe, VK5DGR | M17 voice codec | LGPL-2.1 |
 | [rtl-sdr](https://osmocom.org/projects/rtl-sdr) | Osmocom | RTL-SDR receiver support (rtl_fm, with a DigiSpot patch for a lower sample rate) | GPL-2.0+ |
 | [ArduiPi_OLED](https://github.com/hallard/ArduiPi_OLED) | Charles-Henri Hallard | OLED display driver | BSD-2-Clause |
+| [xterm.js](https://github.com/xtermjs/xterm.js) | the xterm.js authors, SourceLair, Christopher Jeffrey | the terminal in the web page | MIT |
 | [Go](https://go.dev) | The Go Authors | DigiSpot's own programs and the Windows SD card writer are written in Go; the writer includes Go's zstd decoder | BSD-3-Clause |
 
 **Data and services** (fetched by each node at run time, not included in the images):

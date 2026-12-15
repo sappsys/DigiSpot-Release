@@ -41,7 +41,7 @@ for your Pi (about 60 MB; do not unpack it):
 | Pi 2 | [digispot-armv7.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-armv7.tar.zst) |
 | Pi 3, Zero 2 W | [digispot-aarch64.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-aarch64.tar.zst) |
 | Pi 4, Pi 400, Compute Module 4 | [digispot-pi4.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-pi4.tar.zst) |
-| Pi 5 | [digispot-pi5.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-pi5.tar.zst) |
+| Pi 5, Pi 500, Compute Module 5 | [digispot-pi5.tar.zst](https://github.com/sappsys/DigiSpot-Release/releases/latest/download/digispot-pi5.tar.zst) |
 
 Then write it to a micro-SD card (4 GB or larger) with a DigiSpot writer:
 

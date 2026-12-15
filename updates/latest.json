@@ -1,1826 +1,1886 @@
 {
   "schema": 1,
-  "version": "DS_v2.0.8",
-  "release_date": "20261214",
-  "notes_url": "https://github.com/sappsys/DigiSpot-Release/releases/tag/DS_v2.0.8",
+  "version": "DS_v2.0.9",
+  "release_date": "20261215",
+  "notes_url": "https://github.com/sappsys/DigiSpot-Release/releases/tag/DS_v2.0.9",
   "families": {
     "armv6": {
       "os": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-armv6-system.squashfs",
-        "sha256": "ad64235d6b10359a80d01764fdd18fa72bb4de40437814962640ef8620b0750c",
-        "size": 32137296,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-armv6-system.squashfs",
+        "sha256": "983a1fc0eabc7e1a8b52178643c873c2650ce07ec51f6b59af889ffae65fffaa",
+        "size": 32309328,
         "name": "digispot-armv6-system.squashfs"
       },
       "plugins": [
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-aprs.dspack",
-          "sha256": "1ff510039d1f2a3fe0a6a27ca1ba7a4c640f5e462c4a2489e11193520c34d10d",
-          "size": 2718994,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-aprs.dspack",
+          "sha256": "f43ad0ddb5fdaf06c0591a48e07e91860fbeaa3276c527c09d9be62745cee1d4",
+          "size": 2719071,
           "name": "aprs.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-crossmode.dspack",
-          "sha256": "d2c33688b0b278c0cf83b7d43e66d00ce0158c55a9f9348a4cb2f082e934c443",
-          "size": 2911538,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-crossmode.dspack",
+          "sha256": "3fc6347c3cb57bdbc3cbb7c255220d57f1de0add3a5ae17fba67ac48f6b3e734",
+          "size": 2912192,
           "name": "crossmode.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-dmr.dspack",
-          "sha256": "9a70bc79eb3eadd3cf63ed601a258ebf9f637aef71498f6883cae29148248f95",
-          "size": 3200218,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-dmr.dspack",
+          "sha256": "94432b3945e1b2cfeafe358a8d6cc6e4eac32635b9f55da04ee82bf749c6632e",
+          "size": 3211177,
           "name": "dmr.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-dstar.dspack",
-          "sha256": "c2e25ea1a60616e3d34c98d5c943d69b282c36e571fb8e2a864fbf8471227d65",
-          "size": 3205269,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-dstar.dspack",
+          "sha256": "16ebcf7971ef540a6f3a20e03cf000abf29d3cc3f6fab9ba0da178c19fb4809e",
+          "size": 3212974,
           "name": "dstar.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-echolink.dspack",
-          "sha256": "b0ead7cf55eb2cd2f7afeda528bd806e295e5dcf64d6dd87c432a04c60416ae0",
-          "size": 2768798,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-echolink.dspack",
+          "sha256": "dcd724bbc2b13da29e58314c6d47b6180875dea26470fa92c8a770f9781a29ca",
+          "size": 2769306,
           "name": "echolink.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-igate.dspack",
-          "sha256": "df75e7275b14b67e445ed6363638e3cbb7083014d1e69b50d02620b9ebe8aece",
-          "size": 2926419,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-igate.dspack",
+          "sha256": "353cfbf3c42472fc66788af76102b0827f9bc281fb0c9b96a98890899432405c",
+          "size": 2926469,
           "name": "igate.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-m17.dspack",
-          "sha256": "e830ed4887527e4b35764942083f25c1aee85ac65f0e9a8005c86c816f3e8f6e",
-          "size": 3043551,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-m17.dspack",
+          "sha256": "21f832df787565f8ecf13b01e4de05eea9ea38db2fab0478f6ba3df23a581d32",
+          "size": 3067349,
           "name": "m17.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvap.dspack",
-          "sha256": "992c69eb1cd946043fef79ff9266a867902ed080f47875cb142363945111dc54",
-          "size": 3209850,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvap.dspack",
+          "sha256": "7e0bcd72144bab3acaca5ec3ae8cf95bb54139cacd95b4aedef5b663c6df15d0",
+          "size": 3213931,
           "name": "modem-dvap.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmbsd.dspack",
-          "sha256": "03dbedd568457d83a1527505709a9a3c317698688123d6de6501940ee059d622",
-          "size": 3431585,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmbsd.dspack",
+          "sha256": "10016851cfbbd29438bc420ab6bc0d59013d58ed5c1042f54a44894ee497f220",
+          "size": 3436630,
           "name": "modem-dvmbsd.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmbss.dspack",
-          "sha256": "ad3fbe3165a7c7a59b2aaa46b154de432cef580148b2de6d4a0814b3d166eba7",
-          "size": 3431576,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmbss.dspack",
+          "sha256": "e2a2141ee60d5cbeb24a91e93014dfa1a230fed7a49644f9bcda2a74303bfea1",
+          "size": 3436661,
           "name": "modem-dvmbss.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmpid.dspack",
-          "sha256": "d9cacc9fae615257c341135654623ffc7faffa9202151baf17ea1411a9ca7c33",
-          "size": 3431701,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmpid.dspack",
+          "sha256": "370d7769e735a292f4ad8b89347055a6c138476e585dadbd28f235eb170d82a2",
+          "size": 3436569,
           "name": "modem-dvmpid.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmpis.dspack",
-          "sha256": "7c18d07f2402e68753f0c55f2d1a7699c0d39cff18eb4d21965ab765c9c0c1bc",
-          "size": 3431707,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmpis.dspack",
+          "sha256": "fcd424a6eae45d7425242dee5f66795a67c2ab225ed1d2a52d4cac0521ef87f2",
+          "size": 3436634,
           "name": "modem-dvmpis.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmuada.dspack",
-          "sha256": "8e418fb428e713fec51e7288d47ff9967b454895825136289cba87aa17c0bc2e",
-          "size": 3431524,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmuada.dspack",
+          "sha256": "e450e469d07a2f8e0d5a86e87cc3961ce20fa78b500f3b1daa07fbd9982d8b71",
+          "size": 3435880,
           "name": "modem-dvmuada.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmuadu.dspack",
-          "sha256": "5f29a429931996e21c248cefd234c87c31a39d5ea0848bb5f6e40b08f0362157",
-          "size": 3431529,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmuadu.dspack",
+          "sha256": "1daf0c310993fb05eac0af1b21ee7e3e293fd71927713e0ab9816e52c5045a68",
+          "size": 3435884,
           "name": "modem-dvmuadu.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmuagmska.dspack",
-          "sha256": "2bec504b27710c0b605394b7ed501f8d9909472b8e8bc65ad38b756cf4c661a0",
-          "size": 3209806,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmuagmska.dspack",
+          "sha256": "8990ca9d61c01850fdd7e1283a3541e0145216d60ef40ffb42b7a5b934395b5a",
+          "size": 3214236,
           "name": "modem-dvmuagmska.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvmuagmsku.dspack",
-          "sha256": "4fef9a536760c99d930d35fe529cf160b18e2faef07b0e109aabad0a5c6cb03b",
-          "size": 3209810,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvmuagmsku.dspack",
+          "sha256": "aef759a66208cad8156c4c23efa079932d5fae17b1ee537025008a371654c3f8",
+          "size": 3214217,
           "name": "modem-dvmuagmsku.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvrptr1.dspack",
-          "sha256": "5f2b7f90713072bd054a80fbc7ab9f6d1d6e81c6927dfc193e3751ce01676e5f",
-          "size": 3209812,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvrptr1.dspack",
+          "sha256": "e9df02582229422b87dff269d7ad568266f98aa0b5596c1af44584d44ffd107a",
+          "size": 3214051,
           "name": "modem-dvrptr1.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvrptr2.dspack",
-          "sha256": "8919efba29741310560930b74b0990c6ea0a62802c9d65953b14c7a08843ab03",
-          "size": 3209801,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvrptr2.dspack",
+          "sha256": "3fd85d62e993c33c78e77b8df3a89580b982d7cbcfa70fdd23c8336b91e9bed7",
+          "size": 3214030,
           "name": "modem-dvrptr2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-dvrptr3.dspack",
-          "sha256": "27706c620c35a340f367e9cdd28f51a5f13bb9067337620c1cd91c090d1a356e",
-          "size": 3209692,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-dvrptr3.dspack",
+          "sha256": "7286243f872dc333dafec69b4c93971c9250b7d4597cb54e2829b3bf27969d2a",
+          "size": 3214298,
           "name": "modem-dvrptr3.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-f4mf7m.dspack",
-          "sha256": "245f0a5c9edb2c447ba8136b0813b930e426b74fb4023245da9eb5d939609207",
-          "size": 3431530,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-f4mf7m.dspack",
+          "sha256": "53d2637b9a7918fa5b3e43900640c0a76a1beb9d0a5bcb8cd30bfe84178f0823",
+          "size": 3435885,
           "name": "modem-f4mf7m.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-f4mgpio.dspack",
-          "sha256": "010a5392a5270cbff484118a5fbb65b5b2dfe3659d89420e4521a36b664fb80f",
-          "size": 3431542,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-f4mgpio.dspack",
+          "sha256": "a4a17e56706b07a8d90c2c4d184b0dd4ea77e5af7dc5f50f348d210ed97f3aa8",
+          "size": 3435678,
           "name": "modem-f4mgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-genesysdualhat.dspack",
-          "sha256": "f7690735e87c301241dda01502b5742af2396a4a45464d0814e139ce1962988a",
-          "size": 3432059,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-genesysdualhat.dspack",
+          "sha256": "e662aae02c08b5d06f0d0743f1d8f0e0fbbc58f0e5cf5693384eb35a8450144f",
+          "size": 3436883,
           "name": "modem-genesysdualhat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-genesyshat.dspack",
-          "sha256": "5b5aa0fa1440fa3e2522cef55be1830feebfb6282d82d4e9c5d70a47e2be4035",
-          "size": 3431418,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-genesyshat.dspack",
+          "sha256": "287de59e592fbe054e74692bec9772b73e09e0a127a12eae90d1c6795da43efa",
+          "size": 3436652,
           "name": "modem-genesyshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-gmsk_modem.dspack",
-          "sha256": "91b07788d93b27d1240a2fd9685598f35b8a5393aa3df8cd9b544473b7e5c458",
-          "size": 3209971,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-gmsk_modem.dspack",
+          "sha256": "ae2cbaafc6035d5a16a5b55cf2ce3dc7c8cb41d83aa1d65e2d582d4d99210d08",
+          "size": 3214316,
           "name": "modem-gmsk_modem.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-idrp2c.dspack",
-          "sha256": "e78087cd2cd4aad316311da22be81ba165c9e31fdcf4ce492675e272a92a31f8",
-          "size": 3209817,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-idrp2c.dspack",
+          "sha256": "80928c747775ab0b3ae13f8c58b28b6c8608eb0f50d9d2fc802a0db9f65501d9",
+          "size": 3213896,
           "name": "modem-idrp2c.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-lshsdualhatgpio.dspack",
-          "sha256": "11a6bbbd24b51b01a5a8acbd5a1b1fc3657b56855c2c6ff142f4c2cfd9f79e7f",
-          "size": 3431440,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-lshsdualhatgpio.dspack",
+          "sha256": "b483d24d7c675e053ad81419c873b6d7c85e8758781dcbcb0c932576e830c28c",
+          "size": 3436852,
           "name": "modem-lshsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-lshshatgpio.dspack",
-          "sha256": "a31301d8ff302ad781404079796a5e672b58e7c29bc80a02ef2b366df61daef6",
-          "size": 3431552,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-lshshatgpio.dspack",
+          "sha256": "16799ac1d02bf608809633879f88af62974ab63d8e5cd53af699d6f4e897b681",
+          "size": 3435861,
           "name": "modem-lshshatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-lsusb.dspack",
-          "sha256": "a1eb62fc9539e9f4e4a3259d1464d321ff0da2478a36825d9201498b16782c57",
-          "size": 3431541,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-lsusb.dspack",
+          "sha256": "cedba41b39261665e4bb84006bed213f747790e20761d0abe568e59966ee6f1a",
+          "size": 3435776,
           "name": "modem-lsusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmhsdualbandgpio.dspack",
-          "sha256": "7e55018577a2bc28db805cd71a4aad732d82e08af290fc67363e850982a310c8",
-          "size": 3431669,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmhsdualbandgpio.dspack",
+          "sha256": "eb1d2262be8d7793fedcde96a4b8b54e4e811504f6672c7294bce80270358c1e",
+          "size": 3436608,
           "name": "modem-mmdvmhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmhsdualhatgpio.dspack",
-          "sha256": "5dd7e7e9bfd1b7dc980d95356eb1ffaea942782cda17387822573aab268f7122",
-          "size": 3431281,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmhsdualhatgpio.dspack",
+          "sha256": "0ea356b8d3f0c0de6501266732dbca9f112502f3d5ebc010d32ddde77c929594",
+          "size": 3436988,
           "name": "modem-mmdvmhsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmhsdualhatusb.dspack",
-          "sha256": "e985944991478af7274a596a5b373ca8718a97ede38b20a720209e976bf016a2",
-          "size": 3431291,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmhsdualhatusb.dspack",
+          "sha256": "1a281d43e03b1e1102ce6c83fe22a32c4c4ddc824c30d11be32dd2e11272d8fd",
+          "size": 3436996,
           "name": "modem-mmdvmhsdualhatusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmhshat.dspack",
-          "sha256": "7a81dfdd239986d7cec0f6637fdd7613f278406c0f478fd8e3476922f7b7486e",
-          "size": 3431541,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmhshat.dspack",
+          "sha256": "a149c3bdcdb7b44db2a5ea0d00da2a023cbffac0a4d6a6e98eca04cf52cfe465",
+          "size": 3436709,
           "name": "modem-mmdvmhshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmhshatambe.dspack",
-          "sha256": "2fb4e8eabd69113743e9e39a7612d8a50d69d0b429b25a46bbc32f357d89bafb",
-          "size": 3431570,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmhshatambe.dspack",
+          "sha256": "d2193063f662c26cc8be038e8cf22b84bfc2860ad64b00d092e3a9b3b6d7d458",
+          "size": 3435909,
           "name": "modem-mmdvmhshatambe.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmmdohat.dspack",
-          "sha256": "d60d7d4d74d90439237f922108e2e6ee56fe018b6a4f10612f7dbf78b999b43b",
-          "size": 3431561,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmmdohat.dspack",
+          "sha256": "efbc0c81ad44a29ffe96a4724e52209fed9e8a0ebec129b7d44a48f3cfe1e879",
+          "size": 3435860,
           "name": "modem-mmdvmmdohat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmrpthat.dspack",
-          "sha256": "5efeaa96cea31ed4b6c7ea4f7e6cf0a614b04fc85f76664de40cc8cd307f97c0",
-          "size": 3431280,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmrpthat.dspack",
+          "sha256": "6249abad32c6c747751de9e496e76150edeb66362d3dc24f4af047d60430df6b",
+          "size": 3436023,
           "name": "modem-mmdvmrpthat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmvyehat.dspack",
-          "sha256": "3e01c4407843515d5f11ca8d80c9a95c571995d8cdf13818b44a9a658233520e",
-          "size": 3431601,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmvyehat.dspack",
+          "sha256": "a67899db1c58e9d32d76e7a860153fa7e967f0df9f0aff364ec01cd665b6e60b",
+          "size": 3436723,
           "name": "modem-mmdvmvyehat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mmdvmvyehatdual.dspack",
-          "sha256": "7efc5f20cb3f7bfdf638c580b4aca79d2f0c5a19e6dcad44ebe49673f50762a3",
-          "size": 3431320,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mmdvmvyehatdual.dspack",
+          "sha256": "880557ce934e6334540bb36842303c398ea8596abceb8b2927c45c81dc9ecf35",
+          "size": 3436036,
           "name": "modem-mmdvmvyehatdual.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mnnano-spot.dspack",
-          "sha256": "0cefab587435048842093ffcf46f801e0c39edb1665591b8d7267bd32d8d0b2c",
-          "size": 3431489,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mnnano-spot.dspack",
+          "sha256": "e9a2c1cea30c91c5a5b8fa0bd407e6238fd7590ffed8b18758695f58e243e10e",
+          "size": 3436646,
           "name": "modem-mnnano-spot.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-mnnano-teensy.dspack",
-          "sha256": "ccab9c19a9af9747dd4809037533d6d879e5435574e80166cc63f1009ea27405",
-          "size": 3431328,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-mnnano-teensy.dspack",
+          "sha256": "21a8df454bca283240a877a471eeb9fbe3e0f2c70e7a41037e88db467e34e30a",
+          "size": 3435856,
           "name": "modem-mnnano-teensy.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-nanodv.dspack",
-          "sha256": "f652d401c0a3c6673f6cbe1fb540d820d05e66b5d8beaf8ac5e87da4e6f85fab",
-          "size": 3431582,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-nanodv.dspack",
+          "sha256": "50f3286ae02286c19fde31817bdfa5d0d7d6ec453518f4f927787df96309ad92",
+          "size": 3436667,
           "name": "modem-nanodv.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-nanodvusb.dspack",
-          "sha256": "627beaae9682597d471ffb4ba849b391fba172925014f04fecff8c5ff95a63fc",
-          "size": 3431957,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-nanodvusb.dspack",
+          "sha256": "a0661fabdec11e1c086a7a5f385756c2d004c77406880382c3dae5404a0e4fcc",
+          "size": 3436853,
           "name": "modem-nanodvusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-opengd77.dspack",
-          "sha256": "58c2cde0dd8f1d2fd6dcbc14303b77aaddaf653b4114fe6c16b2ee7500940538",
-          "size": 3431418,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-opengd77.dspack",
+          "sha256": "e105e13a72db67cbb7d629a504f83342cf58ef9d4760a5364e0dceb666f1449c",
+          "size": 3436640,
           "name": "modem-opengd77.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-sbhsdualbandgpio.dspack",
-          "sha256": "9380c416306cf837de64654d55ec832f5778deb5fe4e312d57c18a4638e6f8e7",
-          "size": 3431307,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-sbhsdualbandgpio.dspack",
+          "sha256": "7675f7aebdb9f92a9372e9c6ffeaced0cc1e1e32703a95dcf2b961b09acebd51",
+          "size": 3436020,
           "name": "modem-sbhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-stm32dvm.dspack",
-          "sha256": "2c62429e6e0ebd007e31b972302679371a2733c8ba7858c14295dc1a6ede006f",
-          "size": 3431530,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-stm32dvm.dspack",
+          "sha256": "7ed6caa1da0fbf6a046b240eb649be947dbe355214e1b23d178f30d5265a178a",
+          "size": 3436709,
           "name": "modem-stm32dvm.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-stm32usb.dspack",
-          "sha256": "7cf748aebcbdd464a903a194bcb5341b3e86aaf9b72a72eacc18f8c79dd4e8ae",
-          "size": 3431413,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-stm32dvmv3.dspack",
+          "sha256": "8e7cc614a7a41ef9d2a393c26073b3af8727a57f1c2a205c7b6c67d0cdd0eb36",
+          "size": 3437048,
+          "name": "modem-stm32dvmv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-stm32usb.dspack",
+          "sha256": "4236bb39c123f9b3d92fb33fae83de85606f975b0f0337debf8ff7e6d7a0962f",
+          "size": 3436639,
           "name": "modem-stm32usb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zum.dspack",
-          "sha256": "02dbf09a7b3c88157ca48ef34476ad61a802d4e18f7f98e452ae8776020c619b",
-          "size": 3431480,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-stm32usbv3.dspack",
+          "sha256": "880ad95f9e8dfb5d56a3dba8f9fe99baff2c327301139e450ea0cae8d7ce9bf1",
+          "size": 3436903,
+          "name": "modem-stm32usbv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zum.dspack",
+          "sha256": "2f35c6c2a216870f91b76b9d5089b53d8da78aca834624aeab3017572cfc2ca5",
+          "size": 3435833,
           "name": "modem-zum.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zumradiopigpio.dspack",
-          "sha256": "6343d954ef1be1771544359f542532c16cd3d1bdaf1cc510fd6f8f4c956433ff",
-          "size": 3431374,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zumradiopigpio.dspack",
+          "sha256": "fa085d7293058f29ee1d77abde90d4f499ac3ed0a93d1575e1fb67f16462304e",
+          "size": 3435789,
           "name": "modem-zumradiopigpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zumradiopiusb.dspack",
-          "sha256": "61bf2f1ab7b84aff4c80d34f4cbc09d63c5db17c94d37aecab489ed2384ec671",
-          "size": 3431320,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zumradiopiusb.dspack",
+          "sha256": "6da0d404f1cdba7665308165d841432e09aff1fcf6ba0fe8cdf603541b0a0b3c",
+          "size": 3436943,
           "name": "modem-zumradiopiusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zumspotdualgpio.dspack",
-          "sha256": "e000a749884e7c71a1740e20158d2e5d0229673572a9ed8628436cee51ce3a12",
-          "size": 3431507,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zumspotdualgpio.dspack",
+          "sha256": "1eb9f3368377d499977f064c1623c795a2a40b2cc95f9cdb319d91c19cc22c94",
+          "size": 3435932,
           "name": "modem-zumspotdualgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zumspotduplexgpio.dspack",
-          "sha256": "2d053aa1cc28a47fc3f982e6cc1b32acd911becf839656875bce1aa519f61998",
-          "size": 3431284,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zumspotduplexgpio.dspack",
+          "sha256": "da914c34be2c9967e22991eabeaafda4eafdefd3527b1749488a062e7ab2c032",
+          "size": 3436024,
           "name": "modem-zumspotduplexgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zumspotgpio.dspack",
-          "sha256": "35a1d177f1c3d8c4046383f3b274bb6ab1b5511638519435e040cb35de8da7a9",
-          "size": 3431554,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zumspotgpio.dspack",
+          "sha256": "c9194098a63081aa5b847cedecfae200b24e5ad353ef3a2c6c4c185f487a5e4d",
+          "size": 3435930,
           "name": "modem-zumspotgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zumspotlibre.dspack",
-          "sha256": "3675c4f63bbedc0b24ec8085f8efb54fc22ac4a05b4f5102a91ccd1970f38651",
-          "size": 3431412,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zumspotlibre.dspack",
+          "sha256": "5ae822e20c1f6dc37a4986b8f711aa6e12059c689688c2b75b6ca9df8e8499fb",
+          "size": 3435733,
           "name": "modem-zumspotlibre.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-modem-zumspotusb.dspack",
-          "sha256": "424ff289d567a951d9e36c03d19195c7ca818072f0b6047a83b73ef75743ddc9",
-          "size": 3431421,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-modem-zumspotusb.dspack",
+          "sha256": "8d312db697361be65de1d186a1af72cd6db623c22ca556e15b648e4fa4980746",
+          "size": 3436657,
           "name": "modem-zumspotusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-nxdn.dspack",
-          "sha256": "00c4628d3412578c1fd0dcff2baf8ea8461e93657e00adb127155b8a5af81e98",
-          "size": 3065031,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-nxdn.dspack",
+          "sha256": "df89e8f1964de7ca414cdf30c850de1b98217a570c22347ac886880d5af6d5b4",
+          "size": 3080606,
           "name": "nxdn.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-p25.dspack",
-          "sha256": "591991417a831d9d77520a4add925e0f82b22478162ed9f8afba3ce94a86719b",
-          "size": 3047136,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-p25.dspack",
+          "sha256": "47cd9d1ac1e2a34139a93483e3aab8b072701b646021318881896d9ac1cec0eb",
+          "size": 3062908,
           "name": "p25.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-vocoder-codec2.dspack",
-          "sha256": "ad3a937e9455356274917a8c540d01415a77b59e870717f2e05bb99f47f94b65",
-          "size": 2653898,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-vocoder-codec2.dspack",
+          "sha256": "fc355e372f32ccec2db2643263b323db806f87931477441e5d7f2f2f332376b9",
+          "size": 2655224,
           "name": "vocoder-codec2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-vocoder.dspack",
-          "sha256": "e78618f049427a7842114114c4097e6685dfca95d7f4e796f6b79956cdb77b9b",
-          "size": 2712028,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-vocoder.dspack",
+          "sha256": "62570f6852bf5ef50f115b2cf6b9a71eb7e8709191defa5ebc18b2dc43208a25",
+          "size": 2712008,
           "name": "vocoder.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv6-ysf.dspack",
-          "sha256": "ef69a2cb4964e239c09feb51c4a8ab3bce078dd55b22863df0986876ee97b284",
-          "size": 3113803,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv6-ysf.dspack",
+          "sha256": "11d19d0d2a1f622e519b2999ccc40d1920749c4809643cebc073d46f5b27f44a",
+          "size": 3115230,
           "name": "ysf.dspack"
         }
       ],
       "plugins_all": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-armv6-plugins-all.dspack",
-        "sha256": "49163bf92ee553ab55dd34511134a1c1d9b96d5bbbc83d7eca56f1200fde417c",
-        "size": 191448912,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-armv6-plugins-all.dspack",
+        "sha256": "25c7223314842bc5519c8ea34a35df2f849c9a6f73578b057cc0e8987830a948",
+        "size": 198627288,
         "name": "plugins-all.dspack"
       }
     },
     "armv7": {
       "os": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-armv7-system.squashfs",
-        "sha256": "ea465d49221b5ae1a8cb80cf07b5e2ee71ae8220ce6f475a17fc08c9d9f40cb7",
-        "size": 32559184,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-armv7-system.squashfs",
+        "sha256": "dcef8c997607e706a84be03b045912779a1f6dd52db56e04c8be075555db0756",
+        "size": 32731216,
         "name": "digispot-armv7-system.squashfs"
       },
       "plugins": [
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-aprs.dspack",
-          "sha256": "e228b6790b63785f99926ea7e896ff1ef15f32061066633c3caf6b90b7772007",
-          "size": 2713754,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-aprs.dspack",
+          "sha256": "fd2bbc3552b3bb100f3cad0addb3d2c052195a17da444e4380af4a8d1652552d",
+          "size": 2714101,
           "name": "aprs.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-crossmode.dspack",
-          "sha256": "84ec56b7c47bfc1dfe6fbaded006175aa0b0421e7e1e0300273e21ff3f63afe0",
-          "size": 2906196,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-crossmode.dspack",
+          "sha256": "b8436564ed5f4d42fe17ed23a07d802f8d485ddae791673617f3657746de6724",
+          "size": 2906976,
           "name": "crossmode.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-dmr.dspack",
-          "sha256": "2650f7201fbccffdc841967b02a2939b851db0c5015cbf581595b22b9181d1c3",
-          "size": 3194240,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-dmr.dspack",
+          "sha256": "e229068e8dc27d11f27c1187050d902d6670b032e5c9f7a11b3fc2d51899592e",
+          "size": 3205221,
           "name": "dmr.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-dstar.dspack",
-          "sha256": "79e9e52426f3feafb39f455ac04e41b68c1719493c74082a953721c6fda4f300",
-          "size": 3199048,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-dstar.dspack",
+          "sha256": "31ca662859e340a298eaeddea163b225c28a0c0e3bd2a602f09d9148acfa21bf",
+          "size": 3208014,
           "name": "dstar.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-echolink.dspack",
-          "sha256": "10d106edce5a7ee323e99082b54a0a319381b2de1befe705112a8b3a1124282b",
-          "size": 2763123,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-echolink.dspack",
+          "sha256": "1e9bcb2fd4a2164bc2fc4d047ab31917f2cfea02b91587b7807c5a6fab9aa6ab",
+          "size": 2763353,
           "name": "echolink.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-igate.dspack",
-          "sha256": "023407c4088c0a88caa2dbe27556774b6cbc29d8772cba59c9c2051d5a484640",
-          "size": 2921236,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-igate.dspack",
+          "sha256": "3fc91d873031f761905d6372580a2df1067684a20f024a57f6b0fcb0e05f6bed",
+          "size": 2921080,
           "name": "igate.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-m17.dspack",
-          "sha256": "b55b1e09e2b0c173e731237bee26b182f1fd5db6df014a8a9bf964153aec1466",
-          "size": 3036739,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-m17.dspack",
+          "sha256": "36a2b8bc7edb27997b6332f420cfb0ebff9824b46f85653ca5a4143b2410bef6",
+          "size": 3062532,
           "name": "m17.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvap.dspack",
-          "sha256": "78939e31c7193673c2db43bbc899b77d4941f7668fe4af179cca430abe6f6f28",
-          "size": 3203689,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvap.dspack",
+          "sha256": "416991f6d9f6869836489ca62d58498511d7e28efcb811d797ac4d740819afa1",
+          "size": 3208207,
           "name": "modem-dvap.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmbsd.dspack",
-          "sha256": "3a46bd30a18cde694057d09135cbb4b1bcb8d708296b2975f53b55ec0d25b407",
-          "size": 3425002,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmbsd.dspack",
+          "sha256": "d835cab5ccfb89da4251f824e419abfd221ff5960f301ee03109238d68429744",
+          "size": 3429697,
           "name": "modem-dvmbsd.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmbss.dspack",
-          "sha256": "80f7619065d0b303934d1405e4d0db43df23caf7af4a5ca362ea4fd1c35605d2",
-          "size": 3424931,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmbss.dspack",
+          "sha256": "ad0d1306c3f3fc298d6cb4cf5a2e98f1604a5448eb769b338d7feaba417553b4",
+          "size": 3429701,
           "name": "modem-dvmbss.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmpid.dspack",
-          "sha256": "80acc6bcd8d8bf8a77b29f1431d77b394a42acd9f357f98e180b8afc60505192",
-          "size": 3424942,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmpid.dspack",
+          "sha256": "0922468de265a75df90b37530de10c7ed9f123784f9c829ba67b9c9e507843a4",
+          "size": 3429758,
           "name": "modem-dvmpid.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmpis.dspack",
-          "sha256": "af5bd86522f8e9dc82fe7910baf2e5d2a46e9c760bcbeea6163ec5cb048ba3d5",
-          "size": 3425038,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmpis.dspack",
+          "sha256": "4ce80517c1846405b0dc5a2e0e1dcb6276c78a2329c92becdd14d1fc0e401dd8",
+          "size": 3429739,
           "name": "modem-dvmpis.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmuada.dspack",
-          "sha256": "f329249b99fab1cdfcfc1b74c61b54dd0e6595b093a5c161575ea1c04c2ab3df",
-          "size": 3425536,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmuada.dspack",
+          "sha256": "bb4cbff0b9ab98ec7094732d83e1e9eab0e4f51c9cf208e477dd87ccce15464b",
+          "size": 3429358,
           "name": "modem-dvmuada.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmuadu.dspack",
-          "sha256": "c6bf99f0979315cce5a6424d9b0db57ddd90a333447c6c4bf1359aa17a3b85bf",
-          "size": 3425629,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmuadu.dspack",
+          "sha256": "f97d7d0f0cfae33fcf45551881986e44e82d3d092703744e8090e19e799a81ac",
+          "size": 3429358,
           "name": "modem-dvmuadu.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmuagmska.dspack",
-          "sha256": "02c159101d5f108e5cbd3580f90303b1a96c8f2146b734f7799916d60e69c7e7",
-          "size": 3203205,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmuagmska.dspack",
+          "sha256": "1396b78e4e88c86578331d45febf4429836d1302e27512c1a0893b5d683984a7",
+          "size": 3206984,
           "name": "modem-dvmuagmska.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvmuagmsku.dspack",
-          "sha256": "e6b3cda7ef74a9fe6b371ef960efa0e3468dda29b0dbb0b6688092adcefc3b35",
-          "size": 3203207,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvmuagmsku.dspack",
+          "sha256": "f88787f2dc1029d74d862a2e6dbe7c576b96784f4c385d5044ef1719bbf14640",
+          "size": 3207001,
           "name": "modem-dvmuagmsku.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvrptr1.dspack",
-          "sha256": "4dc812276923e3cbb62edd4f360fa5e854d7d005aead64d75a84d268b9c84053",
-          "size": 3203873,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvrptr1.dspack",
+          "sha256": "9d991178bddb1f0886477e6a3f76a202258db4738bc883f8c5018bc91487a61b",
+          "size": 3208323,
           "name": "modem-dvrptr1.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvrptr2.dspack",
-          "sha256": "6565b23e5e2b5099a2d16dbb08a6ee3cc9e1f5fed04c285495c1cfca3ad3a87e",
-          "size": 3203862,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvrptr2.dspack",
+          "sha256": "6591ca63dfd5e9b651a385e249886971f8f9b10fd84809b7477dd001e647a576",
+          "size": 3208317,
           "name": "modem-dvrptr2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-dvrptr3.dspack",
-          "sha256": "22feb7cef47782b6db0546c72e67525e656f07ca29c0f0b0d18bd0298d6444e3",
-          "size": 3203173,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-dvrptr3.dspack",
+          "sha256": "d2ae5122d732214c1a4ef72414779634296398428254d2bb6c8ac22263346efb",
+          "size": 3206984,
           "name": "modem-dvrptr3.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-f4mf7m.dspack",
-          "sha256": "b0323359680588d645e1e62605016ab739626de134df3a709de47aaa5775c7cc",
-          "size": 3425174,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-f4mf7m.dspack",
+          "sha256": "1a627220a8b854d0643a1116cb001f1b21b56ac19658a9c1a7e5a6b63d565f9a",
+          "size": 3429340,
           "name": "modem-f4mf7m.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-f4mgpio.dspack",
-          "sha256": "b5df6a837a4ac1174b17b67ebd98926d0020b13c4452a451771c730c1582bc0d",
-          "size": 3425278,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-f4mgpio.dspack",
+          "sha256": "9276b58c376f83dd1e1672b3d320ce42819c4deaa282d008f27d54acd0fa7989",
+          "size": 3429337,
           "name": "modem-f4mgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-genesysdualhat.dspack",
-          "sha256": "f580a4db9209f22a71133250b3ccef2762432051dd0ef18bf21e24864b308114",
-          "size": 3425978,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-genesysdualhat.dspack",
+          "sha256": "7cd280e38a5fedf1b8101ef173390bd60fa2c5475cdb8e7ac0e42d25a94ff0fa",
+          "size": 3429965,
           "name": "modem-genesysdualhat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-genesyshat.dspack",
-          "sha256": "3686c40652ad4a336c4879fac97abf43c241820146089ed919f2d14cbdbb2364",
-          "size": 3425002,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-genesyshat.dspack",
+          "sha256": "ddd7edf0549569dd1f275f3d9389d07b3b19f63c468d499485d50f94c4f466e5",
+          "size": 3430180,
           "name": "modem-genesyshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-gmsk_modem.dspack",
-          "sha256": "43b811bb780a17901d8da5bcd9cda19c43201787dabe9b34956b250c2c49f81b",
-          "size": 3203146,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-gmsk_modem.dspack",
+          "sha256": "9c3bc079382c87e72b0489c7defa15bc628c604e877b0dd175a6626de12b8b13",
+          "size": 3207075,
           "name": "modem-gmsk_modem.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-idrp2c.dspack",
-          "sha256": "59d82946a8e23f640052c8a8ef0c9e9d868eaffd6a9133eb209213a98a062db3",
-          "size": 3203560,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-idrp2c.dspack",
+          "sha256": "ca6e4588f9e6c4d60e304dcd33e11097cad1e01db01e4cb0158b83a6f868d1f8",
+          "size": 3208163,
           "name": "modem-idrp2c.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-lshsdualhatgpio.dspack",
-          "sha256": "81e0aaf9322b96bd98b817ac79615c8b2be6e42ab0a7def020b5e6a1c129976d",
-          "size": 3426228,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-lshsdualhatgpio.dspack",
+          "sha256": "3ecefd52aeae324fe72696fba49102b5e23b266b004456af6fe78524a63416af",
+          "size": 3430359,
           "name": "modem-lshsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-lshshatgpio.dspack",
-          "sha256": "f70823196103f2590e432e43aeff5a8ca0de48ecfe05027336e3e2edeaeac771",
-          "size": 3425627,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-lshshatgpio.dspack",
+          "sha256": "6e783850d366cf01c60ce3f05e8e627928f87d665d9abdac7e1772946a3d4839",
+          "size": 3429315,
           "name": "modem-lshshatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-lsusb.dspack",
-          "sha256": "e83b257031039b6e507fad2c05ef0cc43f5d0cb40e147c9413448cbc80bf34f8",
-          "size": 3425259,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-lsusb.dspack",
+          "sha256": "e971bb474a673c8e8a1a8654cbec708280ca2c9b8333318f71f5d39693ddb669",
+          "size": 3429410,
           "name": "modem-lsusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmhsdualbandgpio.dspack",
-          "sha256": "7ba71c358cf45bc612c94f8cead984eed8a57eb33db1d8bf0f004ce3fecedbf9",
-          "size": 3425117,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmhsdualbandgpio.dspack",
+          "sha256": "962e122256f8e6b3a32e77a698e95fa8a1988cc8a49e5fcaba7b7d9d0bd00989",
+          "size": 3430188,
           "name": "modem-mmdvmhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmhsdualhatgpio.dspack",
-          "sha256": "53412657b10be5759385034a61bc5fefd70c69ad1109b951169185323381f786",
-          "size": 3425916,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmhsdualhatgpio.dspack",
+          "sha256": "5a2b08670c7989a1ad4de6b0d79f0329e904737df529f198bd481866d60c2359",
+          "size": 3430542,
           "name": "modem-mmdvmhsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmhsdualhatusb.dspack",
-          "sha256": "c65d0276de65549cabfcd418477e9a65d05f3dca4a40686494975ee630a06637",
-          "size": 3425927,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmhsdualhatusb.dspack",
+          "sha256": "3de4c13c9456892a2b38c6dd70f7db6a020ef13a72672657706fe91ac24bcadf",
+          "size": 3430446,
           "name": "modem-mmdvmhsdualhatusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmhshat.dspack",
-          "sha256": "77d16f397be1c1f8daa119c133ec2e05b5abdb1711d0394cae0306364dcc4fa2",
-          "size": 3426256,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmhshat.dspack",
+          "sha256": "ddc63d36ab44b59ef622f9969b0128b87efa0f3225b32b49b565a55df65b692b",
+          "size": 3430167,
           "name": "modem-mmdvmhshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmhshatambe.dspack",
-          "sha256": "c53e8408afd42dba1fa1aed98d0ac7b742a9aa4d2f0b8a748d3ab18a6c8cd4a0",
-          "size": 3425616,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmhshatambe.dspack",
+          "sha256": "735f157f9848fa6e9ae879b592c7dfef34f854701ac4ff2599de2cb40bafb78f",
+          "size": 3429310,
           "name": "modem-mmdvmhshatambe.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmmdohat.dspack",
-          "sha256": "2f46b8c03c5e44a55095cf13bdaff44df98372a88ee7fa25188871473d2761d7",
-          "size": 3425558,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmmdohat.dspack",
+          "sha256": "eadf0dbb4664e7ee69a09af3448c5e24ab18e397c4fa75df83908f11184bd84f",
+          "size": 3429321,
           "name": "modem-mmdvmmdohat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmrpthat.dspack",
-          "sha256": "5a1854b988f6fa83943614ad1af7611cacb1b2be791e77101580747ea9e0befe",
-          "size": 3425687,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmrpthat.dspack",
+          "sha256": "e38183ed7c69c368b6f712a5c4402070a66cc5eb3152da8fb23413230491cc7b",
+          "size": 3429625,
           "name": "modem-mmdvmrpthat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmvyehat.dspack",
-          "sha256": "56098ce4a3ada30c44a9a6009a5f6ae4b8ec69765d053c64a99d0acd2525a18c",
-          "size": 3425023,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmvyehat.dspack",
+          "sha256": "351dc1df4ef4fd461b0bc4377f0bd2f32b3e3de3e756fa36820a05ec2d96b2b8",
+          "size": 3430166,
           "name": "modem-mmdvmvyehat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mmdvmvyehatdual.dspack",
-          "sha256": "8208fbb26d269bd185072135cc0a415ab4de5404988ea8af65a589c04696e5d1",
-          "size": 3425695,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mmdvmvyehatdual.dspack",
+          "sha256": "1b0504d1f8d09c91bd6c51f4613648c3af9dcd1cda389df97fbd693d34e72205",
+          "size": 3429637,
           "name": "modem-mmdvmvyehatdual.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mnnano-spot.dspack",
-          "sha256": "3cf0da2086d450475e81c3606030079f1e18cb05e74c1bc026d7fc327e5d1eee",
-          "size": 3425001,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mnnano-spot.dspack",
+          "sha256": "4b36f9a2eabbfb9418538f8e24c94d3be53cc1c0d726ee82efee970fc1c2a9c4",
+          "size": 3429707,
           "name": "modem-mnnano-spot.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-mnnano-teensy.dspack",
-          "sha256": "32eb43fe9befb5980e1283400675a60f258a58ac57017b27aafea301e814279c",
-          "size": 3425568,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-mnnano-teensy.dspack",
+          "sha256": "af2e941d46d799e8204dc6e66da86f8999eafce50450db815420f5bfb4cfa568",
+          "size": 3429281,
           "name": "modem-mnnano-teensy.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-nanodv.dspack",
-          "sha256": "fd5d32db63248c63c6353e85852dff4f863efe4d9f6a47f3cf161913c762bc5e",
-          "size": 3424938,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-nanodv.dspack",
+          "sha256": "0d4a3cb854f7247e7dcc5c592555acb01a97f13976755aad4ef002012346a901",
+          "size": 3429803,
           "name": "modem-nanodv.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-nanodvusb.dspack",
-          "sha256": "cb0d3afe6b916b0c474a0da840e56cfecdfdeca6e7b5296253fef05ab18777d0",
-          "size": 3425978,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-nanodvusb.dspack",
+          "sha256": "68dedbb85239fdfb21ce45e8eafdef3ccfffeedc2eb7a5dc295ca20ec25f50c5",
+          "size": 3429769,
           "name": "modem-nanodvusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-opengd77.dspack",
-          "sha256": "199b6ae09d0781d39ec42bdd9e166b86b1c2c341e42527196a1883db786f8a6f",
-          "size": 3424984,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-opengd77.dspack",
+          "sha256": "fbd0896c6507d9de40a930e198f1e317276c4e82deae376be7efe1ff70a5b25d",
+          "size": 3429716,
           "name": "modem-opengd77.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-sbhsdualbandgpio.dspack",
-          "sha256": "50966d35c7ed168f5df6e17d2badb0b1a28fd0a6ab4636bc3b8bc7220f6ff64c",
-          "size": 3425673,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-sbhsdualbandgpio.dspack",
+          "sha256": "a07b4ed4966ec5498e45e341b64d4f71dc0fd7ab7727093b885146995f25a413",
+          "size": 3429622,
           "name": "modem-sbhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-stm32dvm.dspack",
-          "sha256": "202453c955117223547be41af5e7282a7c1fb44f57184dbc28236f5ec2136b7d",
-          "size": 3426255,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-stm32dvm.dspack",
+          "sha256": "bec4286bb6a910dc96da5b0639b67ed8daae2cb64d39964feb01bb74f4cca34b",
+          "size": 3430174,
           "name": "modem-stm32dvm.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-stm32usb.dspack",
-          "sha256": "82c0dcdcd1a3070e2562dbbdfc1e5cf89e97c0da12d22658b707896e6ac0ae2b",
-          "size": 3424996,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-stm32dvmv3.dspack",
+          "sha256": "56312d58fac92cc2565e97810ad964b1b1c3603552a30bcb05f0046d2d56a0d7",
+          "size": 3430427,
+          "name": "modem-stm32dvmv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-stm32usb.dspack",
+          "sha256": "90fd351c55d59c0912a757960712c8839834f7f3f7dce4594c643f0510c342a8",
+          "size": 3429707,
           "name": "modem-stm32usb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zum.dspack",
-          "sha256": "9ddcd67e6ce904dcd8fd5a02bb95f4c4381759e812c5d280055605e2b247e560",
-          "size": 3425519,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-stm32usbv3.dspack",
+          "sha256": "c823e9ad6a2d725cf3613d2e971838c2c1409e19fb1dcb804cdbb69576ad6d25",
+          "size": 3430323,
+          "name": "modem-stm32usbv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zum.dspack",
+          "sha256": "47f2336cde0290007166cc1aa57030028ba87b4ae69072b8ca939cc89ecc0c55",
+          "size": 3429271,
           "name": "modem-zum.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zumradiopigpio.dspack",
-          "sha256": "3a251b6bae1325380023baa62ed9602701b843436e50bc126474f4d34e221709",
-          "size": 3425637,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zumradiopigpio.dspack",
+          "sha256": "d35101f2337298c6d115ee10f48ece688d13020da5841a4641b5c1ba3c15f65c",
+          "size": 3429295,
           "name": "modem-zumradiopigpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zumradiopiusb.dspack",
-          "sha256": "12b70ffe5d2cfe8d7869825d151189275b3b1214bfc6ba6670a6dffe20ec16f7",
-          "size": 3426294,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zumradiopiusb.dspack",
+          "sha256": "62dcac932194848811498e20cd7cd82dbf139eaaf61ef39913d91be817ebf142",
+          "size": 3430264,
           "name": "modem-zumradiopiusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zumspotdualgpio.dspack",
-          "sha256": "3d17030399afcc39d8265f7573990e0be14a247e854100cb1af60a8afe9e9bbb",
-          "size": 3425705,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zumspotdualgpio.dspack",
+          "sha256": "e63d965ef27d68a6e336cfd34da07b9245eaf515eed1bbe898a57401fbe9b325",
+          "size": 3429351,
           "name": "modem-zumspotdualgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zumspotduplexgpio.dspack",
-          "sha256": "570b95320bcaf80a31db3ba5d328f1f217148f625c806f16256f8a8064295062",
-          "size": 3425676,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zumspotduplexgpio.dspack",
+          "sha256": "146e2eabb30de9d0e69537b83190869379e8e6370337071f3c5ebb332734b735",
+          "size": 3429597,
           "name": "modem-zumspotduplexgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zumspotgpio.dspack",
-          "sha256": "556cb13a9433cce35962c78c175335e98592c6109d1ee2f678b309cbdd16a1d1",
-          "size": 3425705,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zumspotgpio.dspack",
+          "sha256": "5ae43d82f9bb2c61954de8f90243c50fa80932e1105cb6103fe5fad98e26ddbf",
+          "size": 3429333,
           "name": "modem-zumspotgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zumspotlibre.dspack",
-          "sha256": "6ba695ce47127bff34113f91c29b5c75ecaa8e2179e2e601743e4c8b1d5fe100",
-          "size": 3425528,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zumspotlibre.dspack",
+          "sha256": "631a4faa61a28d44b362e04ddc40d765201ad7c2b563b0e27ab06235ca2e3ca0",
+          "size": 3429292,
           "name": "modem-zumspotlibre.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-modem-zumspotusb.dspack",
-          "sha256": "13c9c43d04878a9a628ed6eea42102f111266d8d484c8eddc166abaa7ec0d252",
-          "size": 3425093,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-modem-zumspotusb.dspack",
+          "sha256": "6a403eee456b7e08d66e2ed9e98ce2580e18e3a756d08d4fae1c2edd5d24c209",
+          "size": 3429776,
           "name": "modem-zumspotusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-nxdn.dspack",
-          "sha256": "1ea019e9749cd2ee21e531b69ecebcb02975e4dab0ea8fe958629accd6ad314f",
-          "size": 3057024,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-nxdn.dspack",
+          "sha256": "d0dfda16bbf2e7e51f6efddcbb9a212bf6381c31cc9b93ae8e439e4c678f9ea4",
+          "size": 3074632,
           "name": "nxdn.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-p25.dspack",
-          "sha256": "a55fddb55b4c6c2aa07e8b20fc1bda9f2890d2c665e98376dff785618bf08ccb",
-          "size": 3038698,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-p25.dspack",
+          "sha256": "45f09aaf843a0294dbe47397d01f3e1d258395f927b9bcc6f62358d7e22a91c1",
+          "size": 3057209,
           "name": "p25.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-vocoder-codec2.dspack",
-          "sha256": "decc5a7955320c095ed3c2e8cd7ae8393520564d2da46dbbb5ddce531467536a",
-          "size": 2647282,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-vocoder-codec2.dspack",
+          "sha256": "4ce28037784d6ad32b61a3ddfb1dc3595cec96765f23d7cc4c5de9b89c80f940",
+          "size": 2649164,
           "name": "vocoder-codec2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-vocoder.dspack",
-          "sha256": "28f87e6d4a516097a0d25e79cd0bc7aaae5349a3868dc77fb5b41290cf2f567d",
-          "size": 2706953,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-vocoder.dspack",
+          "sha256": "c4be697f49e4323c55de2336136fdf8ec063c34967b92bd97458817fcc885312",
+          "size": 2707170,
           "name": "vocoder.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/armv7-ysf.dspack",
-          "sha256": "9e7e080c2e0bd334520eb467f529652c7c7317f03a09f47fb21f484a37030b1d",
-          "size": 3108158,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/armv7-ysf.dspack",
+          "sha256": "77e4cb688c11d836a63c56964cfdb0caca7524718ecc9d20c158ddb4e484b3c1",
+          "size": 3109229,
           "name": "ysf.dspack"
         }
       ],
       "plugins_all": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-armv7-plugins-all.dspack",
-        "sha256": "a8f96d2114ab6b9949ae8132f2db40c2fbb308a6596ae209c08e06783624ebb0",
-        "size": 191079131,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-armv7-plugins-all.dspack",
+        "sha256": "3434ac45d524c8beb84a53892b9ea385ac62dc8e50996148a5cc294044991197",
+        "size": 198247962,
         "name": "plugins-all.dspack"
       }
     },
     "aarch64": {
       "os": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-aarch64-system.squashfs",
-        "sha256": "31be0d9091942c8c8dd33639736e2cf902b35973735349b7458c5da2ece51210",
-        "size": 34205776,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-aarch64-system.squashfs",
+        "sha256": "c4fea8cdff5f18ef9e3e11ed5807e3ab577cc2134df89f45708fbddbdfa11c6d",
+        "size": 34377808,
         "name": "digispot-aarch64-system.squashfs"
       },
       "plugins": [
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-aprs.dspack",
-          "sha256": "3a93a73d1c643cb3e9a31c76fa46b7b300914ca896b720f260ca40cdc477cb83",
-          "size": 2532767,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-aprs.dspack",
+          "sha256": "65740697e0e0c499a69bb1a204723b56e56b8f96804438f1aad6ee9d00553711",
+          "size": 2532937,
           "name": "aprs.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-crossmode.dspack",
-          "sha256": "c813bf7d244035ed8d7f0d97b94f05c421f67b021b807784e7eceeefb7c8eda2",
-          "size": 2729430,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-crossmode.dspack",
+          "sha256": "4c6b805f5ce464184bebdc8dbcf8ca753a946d1cdd2e92b338675a38a63730ac",
+          "size": 2729704,
           "name": "crossmode.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-dmr.dspack",
-          "sha256": "c7b1f18364b2861c586b95e3dbfd426f2a3b34b0fc11b2b7ad7f40157ac05863",
-          "size": 3027212,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-dmr.dspack",
+          "sha256": "5c2ef49c7167859e3460844410aefdceb7362de32a1f39a8bb067bc977331078",
+          "size": 3038983,
           "name": "dmr.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-dstar.dspack",
-          "sha256": "f8a46831dba2cd7fefb2c143470a87a8860a3ab3c9e8439c850bfd3b305c0561",
-          "size": 3028832,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-dstar.dspack",
+          "sha256": "f96dadc2ec9ee9ba761c5df9c029d486762e9ca743a08af82ad6b5ffa99e6213",
+          "size": 3038900,
           "name": "dstar.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-echolink.dspack",
-          "sha256": "f5d91cdea9ad14d6d23f32a972ddb56b9e4f3a6f0438c57ca1999efa98cadea3",
-          "size": 2587415,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-echolink.dspack",
+          "sha256": "45e81345bf73120ebf82e2e8cc72012293a5de88a117282540384068bd0919d8",
+          "size": 2587492,
           "name": "echolink.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-igate.dspack",
-          "sha256": "50b305a6e11eb3a7f05160af255f3a9d8e97fc42aaba7612c18bae6ec433e950",
-          "size": 2742167,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-igate.dspack",
+          "sha256": "33b60bd29d27888e896a8737bfb52315b54d89d807c47b5c21c8c0f3b91ea27a",
+          "size": 2743056,
           "name": "igate.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-m17.dspack",
-          "sha256": "34324239ad51ca4ee6da1f2d5015bdb1513514359513bb874484f1e8b0809f3d",
-          "size": 2866019,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-m17.dspack",
+          "sha256": "77bf9e1df423797a11c63cdc26add54615ea8f9113744775579721296790977b",
+          "size": 2890501,
           "name": "m17.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvap.dspack",
-          "sha256": "41cecf22ce29fe59da07f18df5015b85d27bff97e109cf46d3702f6f3402ef6f",
-          "size": 3033027,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvap.dspack",
+          "sha256": "54f4abf7d650bbb76c2f0a5e7cde3645cc2ac524426e91c0027ccbc9a9619274",
+          "size": 3036951,
           "name": "modem-dvap.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmbsd.dspack",
-          "sha256": "77092e3232d2e3fac494ba89a50a2268a5e9df0e0464a0f0fec6f67faa547755",
-          "size": 3240061,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmbsd.dspack",
+          "sha256": "1d430ceefc0c7e2f3b9843b9c00cce2e3a87f264935fc2435dad3aa5327adeae",
+          "size": 3243547,
           "name": "modem-dvmbsd.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmbss.dspack",
-          "sha256": "6d5977251bf569ee085d94127199dbeb8a0a4112e5f02c88b3c30a41a31c7d14",
-          "size": 3240017,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmbss.dspack",
+          "sha256": "227435e7b99ba457b4e08c041aed1a98ad8fe9b5c6697b16377c9f7bafd0a1fb",
+          "size": 3243553,
           "name": "modem-dvmbss.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmpid.dspack",
-          "sha256": "d00709b64a867deb6379538c80d9969d7e90c875cba2d4066e1b3d107c65353d",
-          "size": 3240018,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmpid.dspack",
+          "sha256": "09023ac97f2e8b0d8cfae764352ac5915efdff53d014280f9cb062118e102871",
+          "size": 3243586,
           "name": "modem-dvmpid.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmpis.dspack",
-          "sha256": "872b972affadd4e62eeb16c227f467dc5ef7af70ed520e8473bff0e8682b8d4b",
-          "size": 3240092,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmpis.dspack",
+          "sha256": "56cfc635c52cce18492ee648cce252d07c8bad6a05e80c9bbcdcce06577c7715",
+          "size": 3243561,
           "name": "modem-dvmpis.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmuada.dspack",
-          "sha256": "252fffe52d0444161e998022695638320feeb58af98a8189fda9fe027b6a48af",
-          "size": 3238852,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmuada.dspack",
+          "sha256": "ede0d9d98968e9a9cbe4a9b84136a895070c31ee172846a6c2d5c33c0cd1a652",
+          "size": 3243002,
           "name": "modem-dvmuada.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmuadu.dspack",
-          "sha256": "10ed2d8b4e51f7be0d4691310ef91f265b7ae93c53b920c4edc1812697503696",
-          "size": 3238858,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmuadu.dspack",
+          "sha256": "95585fa5573d0689f3b1cdad807d65f1a3d7be27ccb1aa7817bf8b4b29de13ad",
+          "size": 3243000,
           "name": "modem-dvmuadu.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmuagmska.dspack",
-          "sha256": "926986ba39d3be918bcb82b5515456a3e2a8e3854d50802683be307b0df44288",
-          "size": 3032523,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmuagmska.dspack",
+          "sha256": "40aad4d5f4a2ba790b1c94d2f4f1de13c7c5092f5b23f9d42e3a23420ccbe3e9",
+          "size": 3036766,
           "name": "modem-dvmuagmska.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvmuagmsku.dspack",
-          "sha256": "da13ed0af2893b48cb7bcf017dccd79b10db4f3ce640bbcc7762953dd3988e9c",
-          "size": 3032517,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvmuagmsku.dspack",
+          "sha256": "7a2a48dfcc52517a8fea71d651f403002d207691067c16996f03f8d89edbf931",
+          "size": 3036760,
           "name": "modem-dvmuagmsku.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvrptr1.dspack",
-          "sha256": "7eced7331761bddbfc2dd5637b853b5cedf55a0a896007cf6b1111fc493244e0",
-          "size": 3033088,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvrptr1.dspack",
+          "sha256": "9869525d77f505744dfcddc99b772f4d0d753e36446adae51d8bb6c7473d5f1e",
+          "size": 3036984,
           "name": "modem-dvrptr1.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvrptr2.dspack",
-          "sha256": "31247aa5d35925c3e168ca5f356cee2f52df56c254b33be019c26153b46791df",
-          "size": 3033062,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvrptr2.dspack",
+          "sha256": "f5f2851a93ce0889234fdfa3777ae2fb4dc5597bff4e67e3e6046a1304d82298",
+          "size": 3036974,
           "name": "modem-dvrptr2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-dvrptr3.dspack",
-          "sha256": "9e81ce1fa08810e75817c81c0a37e0c0ebd3b9d2a195c838bfdbd047d4dd2712",
-          "size": 3032846,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-dvrptr3.dspack",
+          "sha256": "ffbcddd2e386388445adc3dbc5c5fd6f859fbbbb610a81430b5eeed31219ac8e",
+          "size": 3036682,
           "name": "modem-dvrptr3.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-f4mf7m.dspack",
-          "sha256": "62984d31686a6495032a5dedb70ad349b2bebcc929dab61fb09497c268c020cf",
-          "size": 3238825,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-f4mf7m.dspack",
+          "sha256": "a55b8fd88b1501ffeabb9b1ba7343df9d8ba0324f80c91d07b1839b68458449c",
+          "size": 3242955,
           "name": "modem-f4mf7m.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-f4mgpio.dspack",
-          "sha256": "e61e2d058271ac2d84ef17b5d66b0d5b3b64685b3066d7df42daeaf3e4e72544",
-          "size": 3238826,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-f4mgpio.dspack",
+          "sha256": "c5d5623b44d68e212b2bac7cbc4a0eb300e1fbcf879060ec9828b9467fc072bc",
+          "size": 3242912,
           "name": "modem-f4mgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-genesysdualhat.dspack",
-          "sha256": "18bf662a54fcfdf71487283b9a602130071f32988b4f6da3c1bb69deb204d116",
-          "size": 3239478,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-genesysdualhat.dspack",
+          "sha256": "6106c9f2ea1cdafec7067ce877a7063f9d394fc7fc535293b52572364e468e80",
+          "size": 3244765,
           "name": "modem-genesysdualhat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-genesyshat.dspack",
-          "sha256": "0af946ea457f472a009aac56cc9fc113299ae0f7f16ca11104776eb3b55ffa73",
-          "size": 3240096,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-genesyshat.dspack",
+          "sha256": "db2fd0c689b7cdf4b4cc4876c7ffbfb222e1498755d1964a1575fd42dbae0b67",
+          "size": 3243526,
           "name": "modem-genesyshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-gmsk_modem.dspack",
-          "sha256": "0299517d6c2c3e22ab754e1f89deff8e1e9136ab322de33183e6e48b1487f5b6",
-          "size": 3032483,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-gmsk_modem.dspack",
+          "sha256": "a96ecf733de767160e2bd6d430c2868b8f33d668c6d7abae64332258c88b8935",
+          "size": 3036246,
           "name": "modem-gmsk_modem.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-idrp2c.dspack",
-          "sha256": "801e948cf978bb08e0ab43cdaa55b77f006ef1c0c602cd67dcf3bef396dd4698",
-          "size": 3032978,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-idrp2c.dspack",
+          "sha256": "e5fd680e5ea17975f058c0dc94a550432f11ca3d6d34481bd1fbf3c3733c169e",
+          "size": 3036937,
           "name": "modem-idrp2c.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-lshsdualhatgpio.dspack",
-          "sha256": "1716078a63c0044d1b3a3eae5b40cf1b630b2207c8d7aa1dad32e69f0ab3bfe3",
-          "size": 3240159,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-lshsdualhatgpio.dspack",
+          "sha256": "54f11d40878810ee2b95a10d6671a3b6e9ad1a99d224f7d76c2e8c044d6739e4",
+          "size": 3243709,
           "name": "modem-lshsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-lshshatgpio.dspack",
-          "sha256": "38544c0d1960824d6a5e626bc712297798019152c25a63aed73769f92025573e",
-          "size": 3238823,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-lshshatgpio.dspack",
+          "sha256": "bd4b9e075bfbf0707a12d8356c4d086aea065136034954dd8ceb3e551e44ed50",
+          "size": 3242991,
           "name": "modem-lshshatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-lsusb.dspack",
-          "sha256": "8d59bd05f8a532cbab9924ebea7625be9d64978498aaa462a1e3cc86fcdb2df9",
-          "size": 3238814,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-lsusb.dspack",
+          "sha256": "bb64c34ecc1a931e00801fbbff90316a3777fa03076ed64d48264ba099cb665a",
+          "size": 3242870,
           "name": "modem-lsusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmhsdualbandgpio.dspack",
-          "sha256": "00e7adbbdfbcb7ed58f62456aa72d3a1361392fbd682ed696caa7deb5821c320",
-          "size": 3240039,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmhsdualbandgpio.dspack",
+          "sha256": "dd8da68ed6b727eac7520f9c4d9b8a66c134932fa6f74e5afc2462a833181fca",
+          "size": 3243614,
           "name": "modem-mmdvmhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmhsdualhatgpio.dspack",
-          "sha256": "8b290ac756b488d97875e88c76d3bccac1666595c3796e5ac34509986e755023",
-          "size": 3240014,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmhsdualhatgpio.dspack",
+          "sha256": "0e9c6f45b95b8c019722d6fb2d3d9de26ba4fe781efc3ebed25bc638f3ef4db5",
+          "size": 3243726,
           "name": "modem-mmdvmhsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmhsdualhatusb.dspack",
-          "sha256": "af87415f8ce09ee4645db8d6b560728b9103f2f69cac96ded9f1af4b4be835cc",
-          "size": 3240015,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmhsdualhatusb.dspack",
+          "sha256": "25039de0d149adbf9eb1769ebf32b28847624b82e460b61f547def494c8ad708",
+          "size": 3243647,
           "name": "modem-mmdvmhsdualhatusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmhshat.dspack",
-          "sha256": "c3045523be3eb1d4f43c9e1f6a03d0edbd6e9cb0dfd739d8bee860624d5439de",
-          "size": 3240107,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmhshat.dspack",
+          "sha256": "14bd31d369fcd53ff756346f61c9f35c32c7a179eb7fea6288602be627776eb6",
+          "size": 3243559,
           "name": "modem-mmdvmhshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmhshatambe.dspack",
-          "sha256": "247c68748953300c87c2a106f66809a3a78f7a8ea0a96a66d80dea80bbd86e65",
-          "size": 3238877,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmhshatambe.dspack",
+          "sha256": "a8cc02834215bfb2cd4f8cf69023402a2cc77527a41787f5104b7e036dffb1e8",
+          "size": 3242956,
           "name": "modem-mmdvmhshatambe.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmmdohat.dspack",
-          "sha256": "c02a782021b2c44cc4508f29b4ad4046392cc3803d83e5745c06c5d0144e1fd2",
-          "size": 3238824,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmmdohat.dspack",
+          "sha256": "204b72739a8d95601e5a30f203aa9cf51c77fa63cda67356e2a41e5e5de7d6ce",
+          "size": 3242924,
           "name": "modem-mmdvmmdohat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmrpthat.dspack",
-          "sha256": "1ec1a654ddc34f9ce5268c05f09934984c7aa7aa4c39e7ea96951f382ee05d9e",
-          "size": 3238936,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmrpthat.dspack",
+          "sha256": "5a82949cc4ce3fd53a9682af511d26e0e3221b3c264f7145b3129b982a50829d",
+          "size": 3243050,
           "name": "modem-mmdvmrpthat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmvyehat.dspack",
-          "sha256": "0a41d65a336a88870cbd8519dd3736c3f702a12dbd238f83166d34d9c3e0385b",
-          "size": 3240056,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmvyehat.dspack",
+          "sha256": "8a22758950ef9dda5fd7143e258881c322c75ac45a8059d9769cb55925051d98",
+          "size": 3243570,
           "name": "modem-mmdvmvyehat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mmdvmvyehatdual.dspack",
-          "sha256": "99da8ea72cb6e5c4bd2da9cfe5195eac1f5406262f95fd4f8773a3598778129e",
-          "size": 3239027,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mmdvmvyehatdual.dspack",
+          "sha256": "92142f33889247c2dcb0ee6da83a009dd038ad52616a6f01783d28ad0355961e",
+          "size": 3243055,
           "name": "modem-mmdvmvyehatdual.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mnnano-spot.dspack",
-          "sha256": "a0627e01f52c29e6172497bf07e47e1b6f198c8fc55bac474dbbd69eccad97cc",
-          "size": 3240100,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mnnano-spot.dspack",
+          "sha256": "dcdcee4621816125e829e84c69421e7fb70c0173127e592866e454792acf0f0c",
+          "size": 3243538,
           "name": "modem-mnnano-spot.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-mnnano-teensy.dspack",
-          "sha256": "be35a53c34010682fd455f386290edc6181aeda67a8af8696e3fd9f594d94281",
-          "size": 3238847,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-mnnano-teensy.dspack",
+          "sha256": "b242e732565a795b9e81d1f099804311aeb5cac93029e6c9a120acb49ea8dd3c",
+          "size": 3242983,
           "name": "modem-mnnano-teensy.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-nanodv.dspack",
-          "sha256": "e1b1dedf1e8fd02dccf4bd806e669beef0930ad253fbb73681232ac96a790002",
-          "size": 3240023,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-nanodv.dspack",
+          "sha256": "fb7f954bccbcdb6d9532ffabee6b9dee1aa54d7463537f27031ad10ee6554c44",
+          "size": 3243541,
           "name": "modem-nanodv.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-nanodvusb.dspack",
-          "sha256": "6aef8054ada0f8fc0b31cedc2038870b68cfab35429b423d9f7863b18510d010",
-          "size": 3239465,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-nanodvusb.dspack",
+          "sha256": "67cd9a350d0b0582951593962e8bd282bc52f938b96acf38b9334e57b386adfa",
+          "size": 3244623,
           "name": "modem-nanodvusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-opengd77.dspack",
-          "sha256": "96ce22f38401e41134e551380f17ce30cf336c2920bb067f5cf04b202bd318b6",
-          "size": 3240162,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-opengd77.dspack",
+          "sha256": "035b555f380638edf85ba9d51191d81367dd0b8dee773d6e95ddf748d00358f3",
+          "size": 3243518,
           "name": "modem-opengd77.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-sbhsdualbandgpio.dspack",
-          "sha256": "011c5f9678dec99bf213c3398d6cc8d742040a54930bee12387b72a247b0c5f0",
-          "size": 3239158,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-sbhsdualbandgpio.dspack",
+          "sha256": "cc6913adfa4aabb140ebf7deb5e7db5bdf4c7b735b737e04fd85bdd7443f5313",
+          "size": 3242998,
           "name": "modem-sbhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-stm32dvm.dspack",
-          "sha256": "9ef08dcf64103113bad7de23279eae9c5c2f8a6969acc49bd39b36d50172445c",
-          "size": 3240099,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-stm32dvm.dspack",
+          "sha256": "94377724702c99db2959d7a341166faf289372f45f6eb9889989bc672ca9e7a4",
+          "size": 3243545,
           "name": "modem-stm32dvm.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-stm32usb.dspack",
-          "sha256": "1f7484fea5e7856820ecaa21894f68a1d3033a12c2269b4a1bdaf367f40fac3c",
-          "size": 3240089,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-stm32dvmv3.dspack",
+          "sha256": "4fd1922760ea95cdbefb91893b4efa09a60cc83d95a1ae1d4aef61b7cf775ef8",
+          "size": 3243621,
+          "name": "modem-stm32dvmv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-stm32usb.dspack",
+          "sha256": "71b1984bda48bda5b81d804aec2c15d46d5e0e967479daeeaa52bf81aa06497f",
+          "size": 3243507,
           "name": "modem-stm32usb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zum.dspack",
-          "sha256": "25a905cae897ff202beab52a126f3528bd492cece07e3c4e8b5fdebf8af4eb00",
-          "size": 3238875,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-stm32usbv3.dspack",
+          "sha256": "9d8c71ee3fbe17201cb3acd5743a77bb32da82a7712b9b7a478e44b2d71d1a50",
+          "size": 3243603,
+          "name": "modem-stm32usbv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zum.dspack",
+          "sha256": "5150afca5119a454f8465825f19f8a4d59acf829749dcd4099ad07156d189cfe",
+          "size": 3242827,
           "name": "modem-zum.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zumradiopigpio.dspack",
-          "sha256": "8b764976b5ae4c270678fee98acffbf24e94115f9b6ed5aaed21cc673e57df03",
-          "size": 3238843,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zumradiopigpio.dspack",
+          "sha256": "3ecf37ef5136627879ecbbcffe5508e10303e9ade775d3dd1802fcb51677368d",
+          "size": 3242990,
           "name": "modem-zumradiopigpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zumradiopiusb.dspack",
-          "sha256": "7c874eb542c5b324f538594af4298a0ccdf50776aa827e0f6d242571d4f5eaa0",
-          "size": 3240010,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zumradiopiusb.dspack",
+          "sha256": "877097a1b64f1333ddc6c875400e32859d4c0b2b0dc3066c7a08c83dac978d02",
+          "size": 3243595,
           "name": "modem-zumradiopiusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zumspotdualgpio.dspack",
-          "sha256": "25524d4f15ca71be72c0057af2d21ed2c621fd308bb918795b6ff817cd73eea9",
-          "size": 3238821,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zumspotdualgpio.dspack",
+          "sha256": "99a5897138ffcda9dbe3af83086c8ea7f150c9a157d871adcc10c415a128ffd0",
+          "size": 3242959,
           "name": "modem-zumspotdualgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zumspotduplexgpio.dspack",
-          "sha256": "ece95e1d2b5c44bec8b29c3cef9d70b5071dd30c1f5ec217eded4cad8a76790e",
-          "size": 3238994,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zumspotduplexgpio.dspack",
+          "sha256": "1d3f44b96b0a80b86066a4b0ca4192fb827df649662c841428e8ea8073ca1830",
+          "size": 3243036,
           "name": "modem-zumspotduplexgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zumspotgpio.dspack",
-          "sha256": "ad921fe338c129d0bed562c59674ca7d5008073134e7f9e2c47b7f266a847981",
-          "size": 3238868,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zumspotgpio.dspack",
+          "sha256": "b8fcb562aead7a4f1a17992a18796ad5cf73f7b8fc9c2cfc826da666b303466e",
+          "size": 3242933,
           "name": "modem-zumspotgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zumspotlibre.dspack",
-          "sha256": "e134915602a6d5b34a40a393f310076d79d5ff99a2c9ba7c60490828c642b627",
-          "size": 3238768,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zumspotlibre.dspack",
+          "sha256": "b688f8991948c915b11b3e547877ef39402ac35fe6bb046ff2805ef7a068f2dd",
+          "size": 3242888,
           "name": "modem-zumspotlibre.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-modem-zumspotusb.dspack",
-          "sha256": "de29e4e5c91bbc0d5d3900ed27ba01f868b0ca87709cb166ee2292bd6bca0785",
-          "size": 3240050,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-modem-zumspotusb.dspack",
+          "sha256": "e3053b800319e0e399d2d361fec99273e31988a5e92d4cc99485ad174379d870",
+          "size": 3243526,
           "name": "modem-zumspotusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-nxdn.dspack",
-          "sha256": "1f20d790cfe538a140a420990989f489df2e46412527dc3eb41764bc68e3a67f",
-          "size": 2888217,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-nxdn.dspack",
+          "sha256": "48b5836bc10419c6081157acabca4b13e36a43db679b9ec417befdee341dccbc",
+          "size": 2904957,
           "name": "nxdn.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-p25.dspack",
-          "sha256": "84d81c1f28df17902d195565d41b9b28069e2d40fa779cfd484172cf68ac5526",
-          "size": 2870155,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-p25.dspack",
+          "sha256": "1eb1ce98302423a47e4ab913833c66b555b98a9d772c9f5a389b9209957b5fe1",
+          "size": 2886517,
           "name": "p25.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-vocoder-codec2.dspack",
-          "sha256": "bd582337c6b3bc3a69628bb060cea81e8e4a1acc9ecbf3ba987716df8678ae92",
-          "size": 2477236,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-vocoder-codec2.dspack",
+          "sha256": "05505af4415b25ad6fc306ff8e8cff4d05ecf0fb4cfc46996b1d4dc78ea98629",
+          "size": 2477797,
           "name": "vocoder-codec2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-vocoder.dspack",
-          "sha256": "5188f6069ca1f9b97031ce65eb0cb21af2c87199b34d3cd972d1101d3de65b5d",
-          "size": 2531033,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-vocoder.dspack",
+          "sha256": "d74758635e22b5b2831a48af5cfda7f17f1bf9fbd1f56cbc4f260526b98c023a",
+          "size": 2530999,
           "name": "vocoder.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/aarch64-ysf.dspack",
-          "sha256": "da7f51f822fafc6575891753813db9b46dc654be7da69906e84fa3ba2dca5822",
-          "size": 2938315,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/aarch64-ysf.dspack",
+          "sha256": "b57e5d7bd4613f21e724429a9d2bf1073aa6d1801f52adc9093c62de4a6d9283",
+          "size": 2937813,
           "name": "ysf.dspack"
         }
       ],
       "plugins_all": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-aarch64-plugins-all.dspack",
-        "sha256": "9f5f45c1fbb85fedbb66b9e6f7ad473eec358c76f867f756ad80c0285e4837e3",
-        "size": 180578712,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-aarch64-plugins-all.dspack",
+        "sha256": "8477a587b8b9be79d8bccdc82810db27cff2c04fb86b2a26126e5bb4ef32f420",
+        "size": 187343889,
         "name": "plugins-all.dspack"
       }
     },
     "pi4": {
       "os": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-pi4-system.squashfs",
-        "sha256": "1498a15be9e49971bab4a8f2f4e0ba9daf58757ed5f1f333bd49a03f4475b648",
-        "size": 35455056,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-pi4-system.squashfs",
+        "sha256": "eb7a6632559d14543fb1d59a808cd44c92477468af01b6fe0a4d9522b8066a11",
+        "size": 35627088,
         "name": "digispot-pi4-system.squashfs"
       },
       "plugins": [
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-aprs.dspack",
-          "sha256": "9b53d8f87aa70ae6f8873c61651cebb4120b628aaec47f26bdaad64d5638a7dd",
-          "size": 2532754,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-aprs.dspack",
+          "sha256": "1f5418db0d0a7e6c2333521f6f312d448c5a5a49f946120472eb8fa684e283a9",
+          "size": 2532937,
           "name": "aprs.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-crossmode.dspack",
-          "sha256": "c6052cf3a9b6064989585f1b574bc0f98503b99c128b167d2b472385eba4f333",
-          "size": 2729423,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-crossmode.dspack",
+          "sha256": "248bf64006b7ab81293bbc8af467f395b589aae1bd409f64a30ef54c2960bded",
+          "size": 2729707,
           "name": "crossmode.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-dmr.dspack",
-          "sha256": "0295c51b3524faa4ee36387236596c55bfe4d4313bffcad9c35806036c569f81",
-          "size": 3027224,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-dmr.dspack",
+          "sha256": "bc7bbb5c72ef6c59e9f1993ac08d37f67fc0c309605c6cba3b4ed66e418dcede",
+          "size": 3038983,
           "name": "dmr.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-dstar.dspack",
-          "sha256": "be5f4cd43bee78ccad6c75d269141ce93c985d34983db34b2112d6c5545d4984",
-          "size": 3028854,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-dstar.dspack",
+          "sha256": "70df73d9dc8e65b8f374ea3b0ea807a43c33f3f037ee6ead08c0b299835cd5f6",
+          "size": 3038904,
           "name": "dstar.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-echolink.dspack",
-          "sha256": "1dfdc74efa80193331a6c083c59b18a5a4ad12a7e001e36f37d7936c8a09508e",
-          "size": 2587413,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-echolink.dspack",
+          "sha256": "275cfcfa59ac93bd065ee77243748f21e9976b506976133f70f0a9a97b8c44e0",
+          "size": 2587494,
           "name": "echolink.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-igate.dspack",
-          "sha256": "109cff5ebf265fac75e17d861f192002c76ede7b7b0478b22740661ed33f0a44",
-          "size": 2742178,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-igate.dspack",
+          "sha256": "f8633707e6b8784b7a68f0528dd2e4db9fe5dd1cb23a4f6d4de1676a89234d96",
+          "size": 2743064,
           "name": "igate.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-m17.dspack",
-          "sha256": "5b3271c3cfe055029883e9647eadab0594fd4fa8521807f66fcd1de78e652667",
-          "size": 2866028,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-m17.dspack",
+          "sha256": "6091b6b742ba3561ac393879776bd8db552f9a681c55abefb7ba40114366e0f7",
+          "size": 2890507,
           "name": "m17.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvap.dspack",
-          "sha256": "bb95c8ad233113eddbd6f9621fe34d5c010517868925f28c6be1cec690ea3d0c",
-          "size": 3033193,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvap.dspack",
+          "sha256": "9108f6a80511f416ae6d9111fb6f2c79290b61998fb91eb009e11f4c25e29700",
+          "size": 3037319,
           "name": "modem-dvap.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmbsd.dspack",
-          "sha256": "9eefc0d0fe6cbf7915bec00b8fa54f5c469ae0ce2c91bc7c94a1630bd7dbb2ee",
-          "size": 3239926,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmbsd.dspack",
+          "sha256": "3cde96523e5063bfbb74c1d3dd871f99ed1e4f2f42e6cd726aadcbdae5f36a2a",
+          "size": 3244690,
           "name": "modem-dvmbsd.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmbss.dspack",
-          "sha256": "12f049498e451484f91a72ae93ecb2f250c2723fd6f921ca09e920c095f8378c",
-          "size": 3239956,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmbss.dspack",
+          "sha256": "d1b38e90924938f09d70dc2611fac4f5e9962eafee8a3da74ba02f3afc411fcd",
+          "size": 3244693,
           "name": "modem-dvmbss.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmpid.dspack",
-          "sha256": "0974ba7a74b106a481199dd35341e6b51e0115714dc1a9c23bcb4abc6b8bd851",
-          "size": 3240270,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmpid.dspack",
+          "sha256": "7d19d2d4b72fdaee1167da97bc0437f7f5967c1ea0f996b9a32e919e75a4e85d",
+          "size": 3244674,
           "name": "modem-dvmpid.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmpis.dspack",
-          "sha256": "c1b16a820b9c9f627ef5855bf6a3f6f8ee7a132b50a7f4e96bfea857424f95c3",
-          "size": 3240368,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmpis.dspack",
+          "sha256": "b1784c3f142d00ffc4acf2763263b7bf5f814dc070a558d0b6a243a0ccd26722",
+          "size": 3244852,
           "name": "modem-dvmpis.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmuada.dspack",
-          "sha256": "96f77ea5d9999fbe4c695343434b5779b6f514b5e24f9a4200eb5f9347e2d235",
-          "size": 3240582,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmuada.dspack",
+          "sha256": "c29e283cca08072b69e5d3a183b3e1ead88d3d4920a7b8970f39f39927947bc8",
+          "size": 3244301,
           "name": "modem-dvmuada.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmuadu.dspack",
-          "sha256": "89f80add079a23c99b4b7c7fc4e3f83c17c01b436d150fc023eaa89351e15a4c",
-          "size": 3240521,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmuadu.dspack",
+          "sha256": "be2e9cc2a848291863639fe66b7329fab171172bfe351835d19c0dce583f04d9",
+          "size": 3244312,
           "name": "modem-dvmuadu.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmuagmska.dspack",
-          "sha256": "29dffe0cc744a5ea428e43b526a9c78712ce207f2250ba82923f103a1846d055",
-          "size": 3032609,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmuagmska.dspack",
+          "sha256": "9047e418b82cf1b7d26816d93449fe1e75e6b13a1218f2a48b62a4a139196708",
+          "size": 3036665,
           "name": "modem-dvmuagmska.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvmuagmsku.dspack",
-          "sha256": "ef2c7feccd91bef9a7d314bdc8c202ab69059d42adc34513f0a61bd71bda24ac",
-          "size": 3032601,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvmuagmsku.dspack",
+          "sha256": "f728531c2f50177a2b0e02a5ea4ea94ae22351ed3552ff8040e69e1a8eb49889",
+          "size": 3036660,
           "name": "modem-dvmuagmsku.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvrptr1.dspack",
-          "sha256": "da7948af780600762534d821849c502fad6803607582c6ee03bdb1f3858e896e",
-          "size": 3033242,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvrptr1.dspack",
+          "sha256": "515ed7ee678acba13258d77f7dcb41592d32b0d948fb292e9370f847bbbf52d5",
+          "size": 3037345,
           "name": "modem-dvrptr1.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvrptr2.dspack",
-          "sha256": "291152094cee73147b9598a08d83d6ce3978592cc966e4e279db6a089daf82c1",
-          "size": 3033235,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvrptr2.dspack",
+          "sha256": "edee38bb04cc58499ea5e9c7b4a5453930c9872128d00dc799ab86dab5212451",
+          "size": 3037339,
           "name": "modem-dvrptr2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-dvrptr3.dspack",
-          "sha256": "a1d108e41501e08498422c216ade55492a0783094b4e1538541bf831fd9bdd4a",
-          "size": 3032926,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-dvrptr3.dspack",
+          "sha256": "c66b8184026c539316bdc2d67c8a3131e316a3a45644166234d2b0ffdd898c0c",
+          "size": 3036588,
           "name": "modem-dvrptr3.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-f4mf7m.dspack",
-          "sha256": "531a19b057ac95474465637f683b20ed600a9fbe188959ffe9b54d182795034e",
-          "size": 3240440,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-f4mf7m.dspack",
+          "sha256": "c33ea4af0caccfe5ef502f2f215a51817016ad18d1474975fd1c709a8db28db1",
+          "size": 3244320,
           "name": "modem-f4mf7m.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-f4mgpio.dspack",
-          "sha256": "319d24475c4797d577ee3780e5b1b4e30fd1c58f83c149532f5d8bd81ba18f4f",
-          "size": 3240445,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-f4mgpio.dspack",
+          "sha256": "79628d45e5be989fe0e283781f7253b0241071916acf6d49ec9ded3deff57a9a",
+          "size": 3244197,
           "name": "modem-f4mgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-genesysdualhat.dspack",
-          "sha256": "001951b5736b18c44c90e8a7b64a4c940ff892eab944add68bf0ee704e3b8a13",
-          "size": 3240137,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-genesysdualhat.dspack",
+          "sha256": "c70b3fae6848f99894276c3ea647db8d46e2ea1633f2a1b60f2e443bbf0a79e5",
+          "size": 3244978,
           "name": "modem-genesysdualhat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-genesyshat.dspack",
-          "sha256": "e6c35f5371d67713b7f2e21f0bb022f5edfa8c81bb60180b9d246478cdf0a8a6",
-          "size": 3239984,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-genesyshat.dspack",
+          "sha256": "95113cc61c6325d7db9701ce56aa96f44f66aa031823c53e659f3c12ca8f551b",
+          "size": 3244686,
           "name": "modem-genesyshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-gmsk_modem.dspack",
-          "sha256": "489b21c5b3a4012f041202d1433795b664a2ae82bdb640141d7c0fab5342b1b7",
-          "size": 3032567,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-gmsk_modem.dspack",
+          "sha256": "fba9bdaf12de396b6b093fbb2937f2152e044135cc2ffcc4c2fff386bb63a559",
+          "size": 3036667,
           "name": "modem-gmsk_modem.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-idrp2c.dspack",
-          "sha256": "9441921bd3f2c61aee91b38cd0c2d9304d68f85a19c3636df9f7ac824c70f8c0",
-          "size": 3033179,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-idrp2c.dspack",
+          "sha256": "fe3cd8e2032a4c7044ee3000504020117da8a1a273e0c6101c9277276129ee47",
+          "size": 3037361,
           "name": "modem-idrp2c.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-lshsdualhatgpio.dspack",
-          "sha256": "fdf5bd18e6e3b0113db87949204f3dbc301334dea10ed03c919dd9adae6c9c70",
-          "size": 3240653,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-lshsdualhatgpio.dspack",
+          "sha256": "e1c867b7baf0827bfe08fc8be945f49282a5811e5840a53b2b64fd07b32682d0",
+          "size": 3245388,
           "name": "modem-lshsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-lshshatgpio.dspack",
-          "sha256": "304418457193df81a84e37eceb4ce3b2425ad14d643ac4ac81348391e8a0fe4f",
-          "size": 3240559,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-lshshatgpio.dspack",
+          "sha256": "f82ecf0485255eafc16b4f0ea52e5665ffc4fefbf2f78e84bcd56236204fb523",
+          "size": 3244295,
           "name": "modem-lshshatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-lsusb.dspack",
-          "sha256": "c2954e8c3b89c28654faa86378cb05c517d492c9aa08be319a259ab45eca919c",
-          "size": 3240451,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-lsusb.dspack",
+          "sha256": "0f84d710cc6b7377efc14420dd46d262180c49f9cda940b5b9444dc9e9592b03",
+          "size": 3244205,
           "name": "modem-lsusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmhsdualbandgpio.dspack",
-          "sha256": "5976a4e0adc5cbcabb8ba2fc8798c827d9a75b9ccd3bbcefdb810bc8e8c39618",
-          "size": 3239965,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmhsdualbandgpio.dspack",
+          "sha256": "aaa227319773522cc6768672dff72b258499069fe51beeec58ae821fe34bd640",
+          "size": 3244706,
           "name": "modem-mmdvmhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmhsdualhatgpio.dspack",
-          "sha256": "926e10be0e419596924d275be2ec99ec5d3e4ca23e1d201b363dd0066dc24c3d",
-          "size": 3240555,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmhsdualhatgpio.dspack",
+          "sha256": "d4485a4963d9a346d29e64b4de399d097a9db3cd17f1f68054f333577944a00a",
+          "size": 3245351,
           "name": "modem-mmdvmhsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmhsdualhatusb.dspack",
-          "sha256": "78397aca5f0ef6dbad16330eb09380aaeba0547c23ddb0a30ac3dc49962fd608",
-          "size": 3240546,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmhsdualhatusb.dspack",
+          "sha256": "b7b8791b921f71e54c575ac7e6295fb404f1c3ac0ca60b91671fe5f1f122a7b6",
+          "size": 3245416,
           "name": "modem-mmdvmhsdualhatusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmhshat.dspack",
-          "sha256": "2575626af940f219f66e279f2a6991d5573d1d80542702bf5de0963f5c076ae8",
-          "size": 3239974,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmhshat.dspack",
+          "sha256": "ef2deb2325ec73e55989fa8a8ee48e2ce4861567f53fb9b85d47e6e151dde78b",
+          "size": 3244724,
           "name": "modem-mmdvmhshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmhshatambe.dspack",
-          "sha256": "20fcf4ed8445a5e4771ee06f3f304bea954f0d12820355c69e2ad0ee3a064a5c",
-          "size": 3240561,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmhshatambe.dspack",
+          "sha256": "528fe456e73fdfaa0bb738c78c1727cf93f003e14aa5f1a15a3f3440c0f76caf",
+          "size": 3244304,
           "name": "modem-mmdvmhshatambe.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmmdohat.dspack",
-          "sha256": "80f8c43bf5e6575416589f225920cc36923603dd2a43033ea236a4cf3a5a1e37",
-          "size": 3240552,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmmdohat.dspack",
+          "sha256": "6de2c34cd0c2a5d79e4dbd9051dfc59304bc4fc03e8ba6e9514af5cbdc72a9cd",
+          "size": 3244296,
           "name": "modem-mmdvmmdohat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmrpthat.dspack",
-          "sha256": "27b4b8b778d7a274e54cc64dc72c7fbb7f8f130d76b8cf03cf8d32154ac6324b",
-          "size": 3240890,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmrpthat.dspack",
+          "sha256": "1392c39e041decf700f53ee06edb0a9f247f8f07dc7e14896934807676081dc6",
+          "size": 3244409,
           "name": "modem-mmdvmrpthat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmvyehat.dspack",
-          "sha256": "3ca50db2ec73bf1736b2f78a677606c961c63fc662226159964b5981e3681c51",
-          "size": 3239983,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmvyehat.dspack",
+          "sha256": "e713d7a1632587d196810e747ae91f7807ad7bed1d8bfb64287ff6d6c4d8930b",
+          "size": 3244730,
           "name": "modem-mmdvmvyehat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mmdvmvyehatdual.dspack",
-          "sha256": "8acb9b544062789d74efbc7085acea25ab278a3de2ea364220b08e96ec3215b4",
-          "size": 3240964,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mmdvmvyehatdual.dspack",
+          "sha256": "d6385534e1466486c6b72b297328b718b1806a0b8458754905f3390420da55f6",
+          "size": 3244418,
           "name": "modem-mmdvmvyehatdual.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mnnano-spot.dspack",
-          "sha256": "25f841916ca780289562fa7f40553165e60fe0fa7f007fa221b7f4ad14b5dfe1",
-          "size": 3239975,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mnnano-spot.dspack",
+          "sha256": "82140afdba92498e40e98bfc39369adf69dacaf2c0d1d7a8b3c8894c4394e04c",
+          "size": 3244640,
           "name": "modem-mnnano-spot.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-mnnano-teensy.dspack",
-          "sha256": "7abaa450f2dce4890691a10bcbb2b26eea34cec501e592a39e444515ae16a447",
-          "size": 3240498,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-mnnano-teensy.dspack",
+          "sha256": "5ccb2277c53e20945a367d215270f8a8dcfa88811d402b3c6ee541359d9ce090",
+          "size": 3244291,
           "name": "modem-mnnano-teensy.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-nanodv.dspack",
-          "sha256": "90630ccb302bac006bfd580e393feffd8971ce199c710e5685109f92145d3ed8",
-          "size": 3239959,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-nanodv.dspack",
+          "sha256": "307b018b978e7a8fa79ad805e974292c4bf770f7915dfa9a1928de05cd162f51",
+          "size": 3244701,
           "name": "modem-nanodv.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-nanodvusb.dspack",
-          "sha256": "a9a5f38b40bbce3d8f55e8edfb1c6df4c1a55b9abbc26d1a6061c28dc5fcc9a1",
-          "size": 3240154,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-nanodvusb.dspack",
+          "sha256": "d101a888f5e23478967daa4550b092bcfd0bbee3ae3d5a1776c85ec142f9429e",
+          "size": 3244893,
           "name": "modem-nanodvusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-opengd77.dspack",
-          "sha256": "84d4fd34be18c981bc07100c1f404708ac8d8033a5e0ea482d0c0795f712b966",
-          "size": 3239924,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-opengd77.dspack",
+          "sha256": "b834f9c54146af7151d631eb46b7cb19622577f64f995e1eb3e1a55fe98b4233",
+          "size": 3244717,
           "name": "modem-opengd77.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-sbhsdualbandgpio.dspack",
-          "sha256": "48ac915a6a99d3f117bf2878ea3e025f9eefdb3455ea718a90da156c5317fd52",
-          "size": 3240873,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-sbhsdualbandgpio.dspack",
+          "sha256": "5fc4fddd3cc0e6dd05bdd84653d4d52dc2431b5a8f1d3c613284d9121ee78075",
+          "size": 3244418,
           "name": "modem-sbhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-stm32dvm.dspack",
-          "sha256": "a15010f22ae0f2379cb615b79fa04a284ddc775406e91901390f3fc2057488bc",
-          "size": 3239967,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-stm32dvm.dspack",
+          "sha256": "82a56d4429d4050899e0a21c41ab3b96aed95dc4ff302339c99ae20ae96584b4",
+          "size": 3244714,
           "name": "modem-stm32dvm.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-stm32usb.dspack",
-          "sha256": "6115459f774f6e9e84e902b62cf9e4d41d09db94e81206ff1622f409001ca6e8",
-          "size": 3239967,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-stm32dvmv3.dspack",
+          "sha256": "2e9eee8233d9912c12d4befda5ff1c068470b34662129509721bdefbee5e4861",
+          "size": 3245328,
+          "name": "modem-stm32dvmv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-stm32usb.dspack",
+          "sha256": "694002ca5979a664779e3509d04ce639795fc5307402369b70c3ff41e09b9333",
+          "size": 3244630,
           "name": "modem-stm32usb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zum.dspack",
-          "sha256": "655b089200ee2e6a335f549d348e5291b1ff5efe4e90ffdf45e6cc0179512a0e",
-          "size": 3240435,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-stm32usbv3.dspack",
+          "sha256": "abfdf538f3b44a1e512da3365de470eeaaf70db22f947b58b46ae7b5d91ca946",
+          "size": 3245377,
+          "name": "modem-stm32usbv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zum.dspack",
+          "sha256": "117afcfaaf8fb1e2fa891a6e3da16f156da045dc82a345badf414bd8d0d89365",
+          "size": 3243944,
           "name": "modem-zum.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zumradiopigpio.dspack",
-          "sha256": "9958c5a5558ebc9fc886c71776cf6cbd19c166eb9291b1aab3b02266da66fabe",
-          "size": 3240565,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zumradiopigpio.dspack",
+          "sha256": "2482e03ee86febd37bfa6f185661281d3b682c6f64efcf3e7337b3d4215a8bf4",
+          "size": 3244306,
           "name": "modem-zumradiopigpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zumradiopiusb.dspack",
-          "sha256": "c172603a3069751b493fe32e733465ee4773503896d0a0504887c834f769f26f",
-          "size": 3240515,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zumradiopiusb.dspack",
+          "sha256": "86378b4143e0449474ef39f7af79bd1e5db73d95cddc205c06994a2700c35f24",
+          "size": 3245378,
           "name": "modem-zumradiopiusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zumspotdualgpio.dspack",
-          "sha256": "578bfd2a16b04e32cf387f7268ef08887406aa54e272d48ece899052730b35f2",
-          "size": 3240536,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zumspotdualgpio.dspack",
+          "sha256": "350ec9cbf228a4af8fc7935ac508048f6b23621b75121525fdb5b38a53fcd810",
+          "size": 3244330,
           "name": "modem-zumspotdualgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zumspotduplexgpio.dspack",
-          "sha256": "830b5595e67a8816651e8dcc6271a61c66d5129a98932bacde7e08d0b41d0ef7",
-          "size": 3240945,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zumspotduplexgpio.dspack",
+          "sha256": "714a2616903319d8cd037a626307ac4a30d14ef77328ad5b5ef97e4e60ee9b4b",
+          "size": 3244405,
           "name": "modem-zumspotduplexgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zumspotgpio.dspack",
-          "sha256": "1c52d6ec9c809bd71c1127bd80c0f535418ac242b2dbad54789f8a10c6d2380e",
-          "size": 3240557,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zumspotgpio.dspack",
+          "sha256": "2555c1b64f4c759088512e01e145b5898007aac4f2da6cc99c02c33ff838d30f",
+          "size": 3244307,
           "name": "modem-zumspotgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zumspotlibre.dspack",
-          "sha256": "a40da7257a29e1479af7d3fae20250d36bdd0c404cbeec48bc876b00d51ab4cc",
-          "size": 3240452,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zumspotlibre.dspack",
+          "sha256": "fc48bbc4273c20bb27b762f5c8966768a40dfadb2e4dde0e042ad95b18bc9db8",
+          "size": 3244194,
           "name": "modem-zumspotlibre.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-modem-zumspotusb.dspack",
-          "sha256": "a768bd46c7503694c51f3f751bebe511beec4e5b64f505a90a9f1f566748f420",
-          "size": 3239965,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-modem-zumspotusb.dspack",
+          "sha256": "b09376fbfd30b1a743a50deb38869fdee989278dd0e8babed54a678992940a3b",
+          "size": 3244644,
           "name": "modem-zumspotusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-nxdn.dspack",
-          "sha256": "230f34eff41416ece4cb4a492ab4503f14403b1f47cb68f306618f5b7a609ff7",
-          "size": 2888252,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-nxdn.dspack",
+          "sha256": "518e5ca19ca26f58aba4eec5e3d121e11ba01adc04f31a6d58c731e8828408ad",
+          "size": 2904956,
           "name": "nxdn.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-p25.dspack",
-          "sha256": "7c61eb813cc9f691e321179ee8a67b1000c52c8d599ed531f4b9510537e42f9b",
-          "size": 2870161,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-p25.dspack",
+          "sha256": "cbea229b4d056d2305f806f77a1baf6c2bd8cf456a0acb94f7fee4bac88eeb19",
+          "size": 2886518,
           "name": "p25.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-vocoder-codec2.dspack",
-          "sha256": "94d732424ad1bcf36ac5ba0db9c6b3fe77c8418f0faefa8736b9ec5b4183349d",
-          "size": 2476011,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-vocoder-codec2.dspack",
+          "sha256": "94b249ac970316ff3f7b569a51314139de24d7f06fbe9a153d03cbb9586e3e42",
+          "size": 2477788,
           "name": "vocoder-codec2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-vocoder.dspack",
-          "sha256": "dd175a79acf17f30d99e9aca688829231f64f6347f58848a9ed9653554476e8c",
-          "size": 2530954,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-vocoder.dspack",
+          "sha256": "a326289b7822c6853027b192c00f63ea7f78b9510428f136d95ff8c5349d677c",
+          "size": 2531003,
           "name": "vocoder.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi4-ysf.dspack",
-          "sha256": "4448592faf4eecd0a1275857ae2caf0c8b978b496476246ad4158ebf2a1de3fd",
-          "size": 2938314,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi4-ysf.dspack",
+          "sha256": "9ddbaa07509fbc85c739160486c1be6f2dd64ef9c158c81486706d60f32ef7fb",
+          "size": 2937819,
           "name": "ysf.dspack"
         }
       ],
       "plugins_all": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-pi4-plugins-all.dspack",
-        "sha256": "f1b64682ae1a2ae2a989bd5fdafa1213f2d1f99b555c5afc7c3bf1ffb1d8ea01",
-        "size": 180618623,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-pi4-plugins-all.dspack",
+        "sha256": "dade29f3b6b10e9cd066db73efb45738475c8cd2f0008433ba2b85547dbe27f1",
+        "size": 187382660,
         "name": "plugins-all.dspack"
       }
     },
     "pi5": {
       "os": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-pi5-system.squashfs",
-        "sha256": "2b3d113ef78b4d82b63d24fc53f5d2d7e1f1f9b3be01f3b69d27415a2b1493a0",
-        "size": 35450960,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-pi5-system.squashfs",
+        "sha256": "202f4773a749987f091d07049467d5d8369f4e98d39564ad4081ff9b820f2508",
+        "size": 39116880,
         "name": "digispot-pi5-system.squashfs"
       },
       "plugins": [
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-aprs.dspack",
-          "sha256": "f34d95edb1d451ab82c5e18db7fcb788bec93b0e26b26152348d2127aa0dfd11",
-          "size": 2532768,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-aprs.dspack",
+          "sha256": "e6cb416fe7d5616c6db51a971e9962bac9cd25160c8e6a03f6284ee0166fc995",
+          "size": 2532936,
           "name": "aprs.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-crossmode.dspack",
-          "sha256": "16a018641553ce9c034a109074044ac13a2ef63cb887582c14b9b2543b588897",
-          "size": 2729425,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-crossmode.dspack",
+          "sha256": "dbc89f9c33deb0bec3c8bfb321d8f73b56dee2e824a6aff16b96bf72bfdc1029",
+          "size": 2729710,
           "name": "crossmode.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-dmr.dspack",
-          "sha256": "ee37de3ebcca411bbdf96d05de73f4d65910a93b86ff82c7547c030f5cd02451",
-          "size": 3027225,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-dmr.dspack",
+          "sha256": "61c78d6b5d03ea3ad8fcb18442475e2795fcb96173ae9a7aa2d6d5ff9bfffa74",
+          "size": 3038985,
           "name": "dmr.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-dstar.dspack",
-          "sha256": "6151c20486683e2202586855304758ab1bdf1123186b3f207adaaa1a587f3c83",
-          "size": 3028853,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-dstar.dspack",
+          "sha256": "4084dd597f0e35a9438f0e3292eac511a4d60efd58655ecd2d6918ac0a2e5a26",
+          "size": 3038912,
           "name": "dstar.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-echolink.dspack",
-          "sha256": "9ee9c23ade08df70ae6fdbf27edc30b73bb10bad9866b4506162aad4856306ba",
-          "size": 2587407,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-echolink.dspack",
+          "sha256": "a0f1088a6ae7959ed13c93476a4a2b2d3a87d4b0b676e6195631402c2f49bff0",
+          "size": 2587494,
           "name": "echolink.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-igate.dspack",
-          "sha256": "595b3de5cfefa3f02ca54e13089fcb7678e960de8e2ae8ace8a2599308cdce0c",
-          "size": 2742187,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-igate.dspack",
+          "sha256": "50430ddadbe614740ad4c5027117b5e5eff5acd94bbb7c226f2f87cc6042acca",
+          "size": 2743059,
           "name": "igate.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-m17.dspack",
-          "sha256": "305522e2b2d0274db8db08de9b5e7fa7e4af6940b23f948eab23b1402a588894",
-          "size": 2866029,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-m17.dspack",
+          "sha256": "fd37742eba198fbf36bb11b3ac166fddc0627a55ad7872ed49b3e7a677a55665",
+          "size": 2890503,
           "name": "m17.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvap.dspack",
-          "sha256": "ddea4ba452b669c5090c52d20501a552fa8e823d9f1ac5636cd98d548302be3e",
-          "size": 3030879,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvap.dspack",
+          "sha256": "4c463faad363ebf963c1f6a7e29d81f829c85d3ba5f9a09f0cc2e92be2458901",
+          "size": 3034773,
           "name": "modem-dvap.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmbsd.dspack",
-          "sha256": "65e5db5bbb4b6734c9373e267acad26512bb2259a3d3712c52ba87ecf75b6ca1",
-          "size": 3239866,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmbsd.dspack",
+          "sha256": "2a1fa7cf21a81e755557c098c72480c4f11a4c235674046b7364ddee6663a55f",
+          "size": 3244300,
           "name": "modem-dvmbsd.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmbss.dspack",
-          "sha256": "0d1e54431e1464a70d4b7e3c6fd8095f5c6835fba22ec75d7a453e3f5c87b99d",
-          "size": 3239863,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmbss.dspack",
+          "sha256": "95673dc66a198baeece7872be6e0e71fde6dbcf9c995277656f8e260ea8227ec",
+          "size": 3244154,
           "name": "modem-dvmbss.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmpid.dspack",
-          "sha256": "12e4c117153f9eddc4d598b0de2d91e699849f4f48fb3abc8a6d91efbb0aacaf",
-          "size": 3239825,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmpid.dspack",
+          "sha256": "f22ef785861f881eeadf06af266e6b74e616a25c8e648160c2346d7bd3203f0e",
+          "size": 3244203,
           "name": "modem-dvmpid.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmpis.dspack",
-          "sha256": "67689e51a29c97d521f2d1a2cc78e635380612625a4a90ecebf1f85dfa8d868e",
-          "size": 3239820,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmpis.dspack",
+          "sha256": "d7835cb7cf302b7d9a195e4fd72f953dd548102b283be7bc3c6e1d4cbe9d2bcb",
+          "size": 3244184,
           "name": "modem-dvmpis.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmuada.dspack",
-          "sha256": "4def6c21c9b018d1fb6151136109684b8a974f514702e78199210bb60191abac",
-          "size": 3240057,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmuada.dspack",
+          "sha256": "fbb08cdda66f8dc161c215252c78bc99904d7647b2d891d4c787922a7b8c0149",
+          "size": 3243811,
           "name": "modem-dvmuada.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmuadu.dspack",
-          "sha256": "e866460855debb1a9e52267e0deb6a354a4fd5f8e7e3b0a410f9f6b253a6c991",
-          "size": 3240018,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmuadu.dspack",
+          "sha256": "29ccff32f593a2fa67a8e83317facbd72a9ca3cdbac4f22134464cd8a259ab12",
+          "size": 3243823,
           "name": "modem-dvmuadu.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmuagmska.dspack",
-          "sha256": "07a4ef3fe323b5f7e0737306562c7e77ecf0e0404cae7b7c6331e0db568f3b5a",
-          "size": 3030577,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmuagmska.dspack",
+          "sha256": "73ab4ab5d792d44f86aeb2d3a43f767d919ca275771cf68534e26df1a893c4be",
+          "size": 3035030,
           "name": "modem-dvmuagmska.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvmuagmsku.dspack",
-          "sha256": "602051517a17001071f2d09e89227a64f9dd3a22ba49e27f40cbee2190d67ad5",
-          "size": 3030579,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvmuagmsku.dspack",
+          "sha256": "13c926805f3e93f9b21ee4c3c58e39db7fcb00a2eb10770bb10ed696767d9716",
+          "size": 3035023,
           "name": "modem-dvmuagmsku.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvrptr1.dspack",
-          "sha256": "4fb5168b6588d90faf5db763ed205425f2f708e34d4c2ce5db29b6115195f128",
-          "size": 3031016,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvrptr1.dspack",
+          "sha256": "fb0fa2cc349c15536c25d99653d07169d6af16354e44312c9cc9059dcf38dc7d",
+          "size": 3034838,
           "name": "modem-dvrptr1.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvrptr2.dspack",
-          "sha256": "1ffc419e4d7321e7ea896080ddb558d6d9785a593be7ea5a079683952ec400dd",
-          "size": 3030991,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvrptr2.dspack",
+          "sha256": "f0d6451aff8c5bc0b0162d038405afcbf9ced3be4c56fab67bad44ae768097ca",
+          "size": 3034805,
           "name": "modem-dvrptr2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-dvrptr3.dspack",
-          "sha256": "1090393840d88edb98db1190e37fb55f2992cacbcdbadc39733580a21b48d82b",
-          "size": 3030906,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-dvrptr3.dspack",
+          "sha256": "73e98ef53cf2010b05789cbf25f57078d6f40121a259cc12545110057a2b8f77",
+          "size": 3034953,
           "name": "modem-dvrptr3.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-f4mf7m.dspack",
-          "sha256": "68fa22e3fa79769b5600b0177f5134f14212cbcd08f964a2a9da59b31dbdb4be",
-          "size": 3240011,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-f4mf7m.dspack",
+          "sha256": "6fcf5373540d035288234afe46e2953f0ad6f7cf36d9da38c2b42370d3cfbcfd",
+          "size": 3243796,
           "name": "modem-f4mf7m.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-f4mgpio.dspack",
-          "sha256": "b085b849255d1008f7ce530edf22dd7e2a4f9ba7fff14f27802bb6ed7f5bc070",
-          "size": 3240009,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-f4mgpio.dspack",
+          "sha256": "d2358fb3f9f1badf64e5bfd8d253bc677cf63e69f434d5d23b6db71599fb6e7c",
+          "size": 3243787,
           "name": "modem-f4mgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-genesysdualhat.dspack",
-          "sha256": "2b2f2db146165dc7989edbc5106f0e0aa05dd090ac31c3940fdf8809b7b5d827",
-          "size": 3239841,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-genesysdualhat.dspack",
+          "sha256": "5ad24293f214158d827db35a18048cb16ca9ad8777712aeb8ed6720b137630d2",
+          "size": 3244587,
           "name": "modem-genesysdualhat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-genesyshat.dspack",
-          "sha256": "5e7c6d74425fceecf95fc65d879f8d52ad5ec4e6b35e488b826a92f726d85ed5",
-          "size": 3239848,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-genesyshat.dspack",
+          "sha256": "9108ea30f59a5a44c1cfe7719762cbe13ad6c156951dedb397d01bb0d9bc9d6b",
+          "size": 3244184,
           "name": "modem-genesyshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-gmsk_modem.dspack",
-          "sha256": "c58fcb1a09262baeef9624b757493a9bbe1a589bf6756d94a882bc0c328ba290",
-          "size": 3030549,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-gmsk_modem.dspack",
+          "sha256": "30e50d4042e7c23ebef4319afd822519d2b346185991a96cc9f520db719bee4d",
+          "size": 3035058,
           "name": "modem-gmsk_modem.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-idrp2c.dspack",
-          "sha256": "a8aa5214af581679e5675002c18b08f59c35b64a2275828572dfd7bb527ac61d",
-          "size": 3030842,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-idrp2c.dspack",
+          "sha256": "9f8f7ad21ca304f02ecf726d05113474a996dc08d9b30dff68a26f0d2c960f97",
+          "size": 3034770,
           "name": "modem-idrp2c.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-lshsdualhatgpio.dspack",
-          "sha256": "cddcadc86b23f1c3f1fe71953d712aeda91dec9b5f4b04d64a15ec07f55a6523",
-          "size": 3239849,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-lshsdualhatgpio.dspack",
+          "sha256": "52a9d8670b6335f33544fee8928e2928fc8b75be2bacd2b5c9d1eb50dee6d2f5",
+          "size": 3244554,
           "name": "modem-lshsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-lshshatgpio.dspack",
-          "sha256": "9ac94b7382946afa58e69c4fb040a5835034cafc3ebeffe312c792fec8a3cadc",
-          "size": 3240045,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-lshshatgpio.dspack",
+          "sha256": "a2ed0f0604642c5554683d50bb19c29ff20edf84d9ecac04cc399ef9eb9218d6",
+          "size": 3243809,
           "name": "modem-lshshatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-lsusb.dspack",
-          "sha256": "2f66e3e7a50655bcb42e1d7ab21fbf4eb990d6364ae2da404255f58c45a4e554",
-          "size": 3240154,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-lsusb.dspack",
+          "sha256": "b40c9cc1a64a65194797b28b5864a1c0dbf421af946b1d94c00cd5f5cd46ccea",
+          "size": 3243782,
           "name": "modem-lsusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmhsdualbandgpio.dspack",
-          "sha256": "ac19daaf1607239f63330ac6b05466f6024e517211b3953aab3cecdaea536a39",
-          "size": 3239852,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmhsdualbandgpio.dspack",
+          "sha256": "2a1ddb53e489a178b3f8d76f573e1886e52d8e0068492d72848c021b1240b6e4",
+          "size": 3244180,
           "name": "modem-mmdvmhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmhsdualhatgpio.dspack",
-          "sha256": "2b08efafaebea5b9a5d4a81985223c0a382193826764312f00dfad844fd22566",
-          "size": 3239961,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmhsdualhatgpio.dspack",
+          "sha256": "859c23adbc9c218c602a0baa8bd40c3c9375fd42b9d82e28a520b6453deaf237",
+          "size": 3244565,
           "name": "modem-mmdvmhsdualhatgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmhsdualhatusb.dspack",
-          "sha256": "7393c232a8c1134cf5b5d9a3273c193003dd4e9824a251aabb8e142256462811",
-          "size": 3239946,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmhsdualhatusb.dspack",
+          "sha256": "6287ba11d5fe8a4b83cf3130206da8f0f7e82862639ec062a8dcbbd418c2deef",
+          "size": 3244559,
           "name": "modem-mmdvmhsdualhatusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmhshat.dspack",
-          "sha256": "4a2778841894f67f3b4b9f08303968c0cae66a9d99b73c132a8a310cf85c5a38",
-          "size": 3239907,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmhshat.dspack",
+          "sha256": "4cc22592a0af0a5313143988d2dfe986d29585b16b618121a79ceb64b5145664",
+          "size": 3244242,
           "name": "modem-mmdvmhshat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmhshatambe.dspack",
-          "sha256": "10d85ae98e531f1dfd7acde835a6ee33d8f207a6b45759637629c350916a8c66",
-          "size": 3240059,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmhshatambe.dspack",
+          "sha256": "b00c3b0ca3096cb22719b19777fd74a2ca53b0ce9634c963d31a190a2f36abe5",
+          "size": 3243803,
           "name": "modem-mmdvmhshatambe.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmmdohat.dspack",
-          "sha256": "f682d28b8f13eba11ddfd766aba70ab4b473850dc21651da3095b795c2329d67",
-          "size": 3240053,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmmdohat.dspack",
+          "sha256": "804b2fb4fe0bf47e62f8c300bd097ede68fddb05d5aab7c876b70eec021536d3",
+          "size": 3243797,
           "name": "modem-mmdvmmdohat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmrpthat.dspack",
-          "sha256": "d78d90c7efcf0d63d8a926e51ecb06ff39d2066e732c06956b86675919672c22",
-          "size": 3240014,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmrpthat.dspack",
+          "sha256": "e41329eaaf8aef146748aa29ebce10ae6e3951d79ed898dc6f79723db5661dc5",
+          "size": 3243898,
           "name": "modem-mmdvmrpthat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmvyehat.dspack",
-          "sha256": "830c39cd1d1a02d00642ff8b1593b45294df44bb2df7d698ddd7315f75edc160",
-          "size": 3239908,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmvyehat.dspack",
+          "sha256": "2a8a2340f888ce6eb20e4f1272d01174cd123aa7dc29ed4c9611e1f90103f06d",
+          "size": 3244248,
           "name": "modem-mmdvmvyehat.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mmdvmvyehatdual.dspack",
-          "sha256": "dc7cde6eede8dba6030554f1648a4d1bc50b088435e19c096201303f83772ac6",
-          "size": 3239998,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mmdvmvyehatdual.dspack",
+          "sha256": "c89a5381cdabf03df173f42b91605626bab1eb725fd308bc00dac24b5d4e9fd6",
+          "size": 3243928,
           "name": "modem-mmdvmvyehatdual.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mnnano-spot.dspack",
-          "sha256": "f950da6d0c99fcec9c2be739d1f32e9e59eb0e73b4c75c4b62ee48bfc6ebe92f",
-          "size": 3239868,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mnnano-spot.dspack",
+          "sha256": "f1693738d5a832854f74f721bb645b48185ea27ba1baa739856458bc24a9b62b",
+          "size": 3244227,
           "name": "modem-mnnano-spot.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-mnnano-teensy.dspack",
-          "sha256": "e0a26a6c067d57fc07afa2e4301e34914876095d95bde41656a2c3f2b011fa29",
-          "size": 3240067,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-mnnano-teensy.dspack",
+          "sha256": "6713750bf933eee450a702109d89c1d441db1b30fdc042e4a6bd2fd97f77e1da",
+          "size": 3243785,
           "name": "modem-mnnano-teensy.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-nanodv.dspack",
-          "sha256": "56181d95aaa0ba139fd9ab0c5ecbe018ade0170b47ef0c675cb4c1f9b1f3e25e",
-          "size": 3239854,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-nanodv.dspack",
+          "sha256": "1b1d78081d083bf13b7c4688d4855d16d741335948ad4a9d610f07a073adeb99",
+          "size": 3244151,
           "name": "modem-nanodv.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-nanodvusb.dspack",
-          "sha256": "7dd700b439350dc039de9b83ed9fe4203d4bcf4580a4c96c32d4ed2e19cd7180",
-          "size": 3239789,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-nanodvusb.dspack",
+          "sha256": "9528f07a4e16db13968f6bf6148955a0cc9460fcd49887de77d084ddd2ad14c7",
+          "size": 3244514,
           "name": "modem-nanodvusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-opengd77.dspack",
-          "sha256": "9f828c38b9e713fa4f57ebc6cfede54781ac7dd5b593bfae3111451177d36b3a",
-          "size": 3239921,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-opengd77.dspack",
+          "sha256": "2fd17cfe1711576209ab987452cad5c065a611397be7d3336595206413f8f2d4",
+          "size": 3244219,
           "name": "modem-opengd77.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-sbhsdualbandgpio.dspack",
-          "sha256": "43c9a7694fb7875d2311e6d85bcd6ea133c876784c3438a09936b92284f9c6da",
-          "size": 3240112,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-sbhsdualbandgpio.dspack",
+          "sha256": "509b7c3ab23fd8bb3a2cad2cada4ef984dafb9230f9ed087f33a2600341e32d1",
+          "size": 3243930,
           "name": "modem-sbhsdualbandgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-stm32dvm.dspack",
-          "sha256": "4b3562856fb24d93fbb6c3f74aba7e4ce9d458b433cae0353a5e38488fdab0a3",
-          "size": 3239882,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-stm32dvm.dspack",
+          "sha256": "67578c4e5bc3e2c79cb5851bd4c15fdbdbe3e319c5c703cd60dfe92518f6af6f",
+          "size": 3244235,
           "name": "modem-stm32dvm.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-stm32usb.dspack",
-          "sha256": "2948216b80c634b58a763f99b24852099250376285498606d08ae27af1ab2b33",
-          "size": 3239856,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-stm32dvmv3.dspack",
+          "sha256": "98936a63ea5d6e92875a586a0275ecbf13fc8b6e00ed28790bb166664d16bd12",
+          "size": 3244542,
+          "name": "modem-stm32dvmv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-stm32usb.dspack",
+          "sha256": "ac306dc250faed3893f972227e18a49dd55c55018b0b94ba68dd999c80770d8a",
+          "size": 3244200,
           "name": "modem-stm32usb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zum.dspack",
-          "sha256": "28d8ef4d57fc7256a6a5b57055852c90c8920423385bea80dacb96f8d5630565",
-          "size": 3240151,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-stm32usbv3.dspack",
+          "sha256": "94c984ed161214c2b33cb8fd3eb40cd5d00ebeb2388ad75b2fc7d586ff99a089",
+          "size": 3244533,
+          "name": "modem-stm32usbv3.dspack"
+        },
+        {
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zum.dspack",
+          "sha256": "0854fcfff48de1a36c3267563c2f8c1ea4a1d4efae895d763a4046810e43ae3b",
+          "size": 3243774,
           "name": "modem-zum.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zumradiopigpio.dspack",
-          "sha256": "7ac3e0217b5485d4affed942753ce33b2f2833139b5543c86b1c58db7d06c070",
-          "size": 3240053,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zumradiopigpio.dspack",
+          "sha256": "bdc5f857a943c16ab30b31e4913bb7aeb990d42cd557d4390e8683e25136bb68",
+          "size": 3243810,
           "name": "modem-zumradiopigpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zumradiopiusb.dspack",
-          "sha256": "5cd530f90e4907e1294f0a709e765e033d55e5275bc28701b9794bbf4a605ef2",
-          "size": 3239834,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zumradiopiusb.dspack",
+          "sha256": "6b458f3f9e71f76a4264e1b98dac26436c6a90589786003fe1f29a2bd3b990a8",
+          "size": 3244504,
           "name": "modem-zumradiopiusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zumspotdualgpio.dspack",
-          "sha256": "43c8fa5e62091481ff3f6cce9a32be9c6a5673cf08650b9c205b5c83f8739034",
-          "size": 3240106,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zumspotdualgpio.dspack",
+          "sha256": "ff332a314438a921b8dc37b296b08e4f3690c6c734522cba50b26378dbb85669",
+          "size": 3243813,
           "name": "modem-zumspotdualgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zumspotduplexgpio.dspack",
-          "sha256": "c661a8c2804d30f169be79c2574d13d110676b388fcb614532ec8b4c701e7f43",
-          "size": 3239985,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zumspotduplexgpio.dspack",
+          "sha256": "2d9df81a6b2f9ec270ff027dbc2e0c9fb43b1390fd3c4abe1bcc67f791bc6198",
+          "size": 3243905,
           "name": "modem-zumspotduplexgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zumspotgpio.dspack",
-          "sha256": "360ce2516b281b443d9125b41adae3db7b59f1f6b4d881356ec4302d1d90a6ef",
-          "size": 3240101,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zumspotgpio.dspack",
+          "sha256": "eb3e03571339fe585f59e10a54616d23d0eb967d48751e0afb22afa4273b3605",
+          "size": 3243805,
           "name": "modem-zumspotgpio.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zumspotlibre.dspack",
-          "sha256": "017e71e062e862c7a5f497396308b3c25219dc6ef837268c5f8d6cd83288e819",
-          "size": 3240217,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zumspotlibre.dspack",
+          "sha256": "69daf138ca3636eeb7a07809674dc8521e5eb07252161a4efcce6b158710403e",
+          "size": 3243776,
           "name": "modem-zumspotlibre.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-modem-zumspotusb.dspack",
-          "sha256": "0feb3f6345370923efc04f4980cee22eeb29d914d92642a1a2822f9117eff73a",
-          "size": 3239865,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-modem-zumspotusb.dspack",
+          "sha256": "b2f44338879c302736bee2c3629ba2ce5ea02f6c9bf6c60adc59c3305a3d14a6",
+          "size": 3244219,
           "name": "modem-zumspotusb.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-nxdn.dspack",
-          "sha256": "6972a209bb67dbf0599dc0b38ff1976d174cc2270c7cef54240ea3e63013cff4",
-          "size": 2888219,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-nxdn.dspack",
+          "sha256": "bb2da56a2fc4d417c77cb0b3f20239fdf504f9acc848f9de0056a4cb7439b483",
+          "size": 2904956,
           "name": "nxdn.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-p25.dspack",
-          "sha256": "ff6898951ea788eb740b637741896894da9412f9eb05e040a04ac2d74f645388",
-          "size": 2870161,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-p25.dspack",
+          "sha256": "3b5ad7e77f0a848b628f3043cde4ab9cfd18fe0207c0904617279683e348d0fc",
+          "size": 2886532,
           "name": "p25.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-vocoder-codec2.dspack",
-          "sha256": "7a0f4fe7d658f60d31d66456fa138ec617f06f82fb438fc3e362c14c82c81f92",
-          "size": 2477200,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-vocoder-codec2.dspack",
+          "sha256": "64d1c87163659b72ccfa6abe15e8f32ce5187c369b084669f55641bef3ab8c86",
+          "size": 2477798,
           "name": "vocoder-codec2.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-vocoder.dspack",
-          "sha256": "946d1dc8425fabf6353382f44e546ffc665f8e87ede53544957d328e096db11a",
-          "size": 2531033,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-vocoder.dspack",
+          "sha256": "83b1869e0aa3166cb2453f2c8e3306a86d659740b4ff8e76683a2f43336c5e7a",
+          "size": 2530995,
           "name": "vocoder.dspack"
         },
         {
-          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/pi5-ysf.dspack",
-          "sha256": "dc74ede0f21a87a2f0f80d986db14046d3890acba31e28cf53adfe7f44aba965",
-          "size": 2938315,
+          "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/pi5-ysf.dspack",
+          "sha256": "85154ba2e173428f37b7f0b492d6db7387f9d1847d89f0486e084a60e3fd7c7c",
+          "size": 2937820,
           "name": "ysf.dspack"
         }
       ],
       "plugins_all": {
-        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.8/digispot-pi5-plugins-all.dspack",
-        "sha256": "7f3092e81ccb2369731b20d75c878f8310509fe256175450c97821e3ae04decd",
-        "size": 180578469,
+        "url": "https://github.com/sappsys/DigiSpot-Release/releases/download/DS_v2.0.9/digispot-pi5-plugins-all.dspack",
+        "sha256": "e26f9de19c4326faf50d74e79a44f36910e9cbc3fb92f150766237259b6b4373",
+        "size": 187355193,
         "name": "plugins-all.dspack"
       }
     }

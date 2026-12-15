@@ -23,9 +23,11 @@ librtlsdr,ed0317e6a58c098874ac58b769cf2e609c18d9a5,GPL-2.0+,armv6 armv7 aarch64 
 libusb,1.0.30,LGPL-2.1+,armv6 armv7 aarch64 pi4 pi5,libusb-1.0.30.tar,e8384f2871a16bbc0a12b03024c3874329018f90f792306a0c0e8e71d1a8d4e4
 libusb-compat,0.1.8,LGPL-2.1+,armv6 armv7 aarch64 pi4 pi5,libusb-compat-0.1.8.tar,af52aafef5770e31a3cddcdec1b0bdbd2af2515416ebdb3665c7a010bb485111
 libzlib,1.3.2,Zlib,armv6 armv7 aarch64 pi4 pi5,libzlib-1.3.2.tar,17484336171595bd9187cd0d3038548150eb2aca1d9e5b86edd37ed48447eaf1
-linux,custom,GPL-2.0,armv6 armv7 aarch64 pi4 pi5,linux-custom-136c5ca2bfca.tar,136c5ca2bfcae45c0c29b70920b09c4509f02e2b88a6081f18550599258c6f2a
-linux-headers,custom,GPL-2.0,armv6 armv7 aarch64 pi4 pi5,linux-headers-custom-a3d477990be2.tar,a3d477990be283767ee8eced932f9010214243bc3872b5c18926346f70e9cd98
-mmdvmhost,0ecf2dec39bcedf9b30d512f7646c4bd54113512,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,mmdvmhost-0ecf2dec39bcedf9b30d512f7646c4bd54113512.tar,2dd85b3a35fc41b1c78d748b61414d37f0e9817a39b2cbff4de7fb9c50c7a40c
+linux,custom,GPL-2.0,armv6 armv7 aarch64 pi4,linux-custom-136c5ca2bfca.tar,136c5ca2bfcae45c0c29b70920b09c4509f02e2b88a6081f18550599258c6f2a
+linux,custom,GPL-2.0,pi5,linux-custom-84ba30f9a01d.tar,84ba30f9a01d8bf1fde00e7d5c62c25f30991f50050aaf526bcc8158a9ce0c5b
+linux-headers,custom,GPL-2.0,pi5,linux-headers-custom-0b012fa16ad8.tar,0b012fa16ad87b5f2868e25841a28b3ab97f86a809998cd7afffd6de0127c2bb
+linux-headers,custom,GPL-2.0,armv6 armv7 aarch64 pi4,linux-headers-custom-a3d477990be2.tar,a3d477990be283767ee8eced932f9010214243bc3872b5c18926346f70e9cd98
+mmdvmhost,0ecf2dec39bcedf9b30d512f7646c4bd54113512,GPL-2.0+,armv6 armv7 aarch64 pi4 pi5,mmdvmhost-0ecf2dec39bcedf9b30d512f7646c4bd54113512.tar,0c2265a49cbb982df13092be73fabe66046b127ffae282410fa3d7155cf1dbfa
 mosquitto,2.0.22,EPL-2.0 or EDLv1.0,armv6 armv7 aarch64 pi4 pi5,mosquitto-2.0.22.tar,10764475358a299c4e633644dffb0458eaf64e69c781ac87ce41c02b18d32cb6
 musl,1.2.6,MIT,armv6 armv7 aarch64 pi4 pi5,musl-1.2.6.tar,cfa2580e85d86aa0ae90ed4f335887d575f3d06527b25d564fcbdc5530cb357e
 musl-fts,1.2.7,BSD-3-Clause,armv6 armv7 aarch64 pi4 pi5,musl-fts-1.2.7.tar,c222dba0cdca9e693957c75918a3d7ff36c17e07ae7c679b69b04dd213127dbd

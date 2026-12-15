@@ -55,6 +55,8 @@ not covered by these licences; see `NOTICE.md` in the repository root.
 | libusb-compat | 0.1.8 | LGPL-2.1+ | [libusb-compat-0.1.8.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/libusb-compat-0.1.8.tar) |
 | libzlib | 1.3.2 | Zlib | [libzlib-1.3.2.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/libzlib-1.3.2.tar) |
 | linux | custom | GPL-2.0 | [linux-custom-136c5ca2bfca.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/linux-custom-136c5ca2bfca.tar) |
+| linux | custom | GPL-2.0 | [linux-custom-84ba30f9a01d.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/linux-custom-84ba30f9a01d.tar) |
+| linux-headers | custom | GPL-2.0 | [linux-headers-custom-0b012fa16ad8.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/linux-headers-custom-0b012fa16ad8.tar) |
 | linux-headers | custom | GPL-2.0 | [linux-headers-custom-a3d477990be2.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/linux-headers-custom-a3d477990be2.tar) |
 | mmdvmhost | 0ecf2dec39bcedf9b30d512f7646c4bd54113512 | GPL-2.0+ | [mmdvmhost-0ecf2dec39bcedf9b30d512f7646c4bd54113512.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/mmdvmhost-0ecf2dec39bcedf9b30d512f7646c4bd54113512.tar) |
 | mosquitto | 2.0.22 | EPL-2.0 or EDLv1.0 | [mosquitto-2.0.22.tar](https://github.com/sappsys/DigiSpot-Release/releases/download/gpl-sources/mosquitto-2.0.22.tar) |
