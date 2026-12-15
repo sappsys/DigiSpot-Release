@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-14T19:05:40.451284Z
+# DVRef generated: 2026-12-15T22:59:40.379824Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -112,6 +112,8 @@
 960	xlxlist.dyndns.org	41400
 1200	florida.nxref.org	41400
 1224	87.209.129.197	41400
+1311	nx01311.kd9fuw.com	41401
+1312	nx01312.kd9fuw.com	41402
 1337	www.k6ef.net	41040
 1453	141.144.206.211	41400
 1523	44.27.138.102	41400
@@ -174,6 +176,7 @@
 7487	nxdn.uruguay-link.com	41400
 7573	p25.docksea.com	41400
 7770	innet.tplinkdns.com	41402
+7941	wmrasystem.com	41400
 8207	urfhou.kd5dfb.net	41400
 8465	jjsc.ddns.net	41400
 8573	urfsem.n9ald.radio	41400
@@ -216,6 +219,7 @@
 20600	178.105.140.155	41402
 20612	213.219.147.227	41400
 20698	vps.on7hh.be	41400
+20859	dashboard.f4mzi.fr	41400
 20899	82.66.121.200	41400
 21277	67.207.37.195	41400
 21406	eb4fogo.ddns.net	41400
@@ -260,6 +264,7 @@
 23522	nxdn23522.dyndns.org	41400
 23525	nxdn.m0xfn.radio	41401
 23530	dvhub.2e0lxy.uk	41400
+23534	urf921.cumbriacq.com	41400
 23551	nxdnscotland.ddns.net	41400
 23595	england.oz-dmr.network	41400
 24033	wg5eek.com	41400
@@ -424,6 +429,7 @@
 33581	nettalknxdn.dyndns.org	41400
 34075	44.31.102.149	41400
 34109	155.138.236.64	41400
+37300	urf.kf0lpt.com	41400
 40102	82.115.48.79	41400
 41417	m17mke.ddns.net	41400
 42021	194.163.172.108	41402

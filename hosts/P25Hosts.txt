@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-14T19:05:30.134336Z
+# DVRef generated: 2026-12-15T22:59:30.111615Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -127,8 +127,8 @@
 1005	157.173.36.81	41000
 1008	p25.arert.net	41000
 1017	112.213.34.65	41003
-1311	tac1.kd9fuw.com	41001
-1312	tac2.kd9fuw.com	41002
+1311	nx01311.kd9fuw.com	41001
+1312	p2501312.kd9fuw.com	41002
 1361	1361.mnradio.net	41002
 1453	141.144.206.211	41000
 1523	44.27.138.102	41000
@@ -192,6 +192,7 @@
 7702	176.109.101.61	41001
 7703	176.109.101.61	41002
 7770	innet.tplinkdns.com	41000
+7941	wmrasystem.com	41000
 8206	zhongwan.myds.me	41000
 8207	urfhou.kd5dfb.net	41000
 8208	47.105.33.47	41000
@@ -255,8 +256,10 @@
 20210	116.203.72.43	41000
 20222	hellas-node.ddns.net	41000
 20570	xlx8ac.hs8ac.com	41000
+20859	dashboard.f4mzi.fr	41000
 20899	82.66.121.200	41000
 21277	67.207.37.195	41000
+21406	eb4fogo.ddns.net	41000
 21413	62.84.187.225	41000
 21446	xurev.ddns.net	41000
 21909	5.78.179.25	41000
@@ -459,7 +462,9 @@
 34109	155.138.236.64	41000
 34567	reflector.w9sdi.com	41000
 37225	3.215.215.169	41011
+37300	urf.kf0lpt.com	41000
 41120	216.128.136.176	41000
+41266	giovanizzi.com	41000
 41417	m17mke.ddns.net	41000
 42021	194.163.172.108	41000
 42069	urf.n9hxr.radio	41000
@@ -528,5 +533,4 @@
 64701	84.247.131.227	41000
 65050	p25.vk2ym.com.au	41000
 65102	44.27.137.117	41000
-65123	45.33.22.225	41000
 65300	p25.kq4wze.online	41000
