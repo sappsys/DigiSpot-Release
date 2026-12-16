@@ -5,7 +5,7 @@ Raspberry Pi. It turns a Pi and an MMDVM-type modem board into a complete
 hotspot, configured from a web page on your phone or PC. No Linux knowledge
 is needed.
 
-[Supported hardware](HARDWARE.md) · [Changelog](CHANGELOG.md) ·
+[Website](https://www.digispot.uk/) · [Supported hardware](HARDWARE.md) · [Changelog](CHANGELOG.md) ·
 [Licence](NOTICE.md) · [Credits](CREDITS.md)
 
 ## What it does

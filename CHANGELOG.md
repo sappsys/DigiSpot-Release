@@ -13,6 +13,21 @@ core.
 
 <!-- releases: release.sh inserts each new version below this line -->
 
+## DS_v2.0.10 — 2026-12-16
+
+### DigiSpot
+
+- Online update: the update no longer restarts the plugins by itself. When
+  everything is installed you choose: Reboot now, or OK to reboot later.
+  Updating a linked DigiSpot works the same way, with a Reboot button for it
+  in the update window.
+
+### SpotToSpot (spottospot)
+
+- Corrected the security notes: the link is password-protected and remote
+  admin over it is encrypted, but voice, talker names and GPS positions are
+  not. SpotToSpot itself has not changed.
+
 ## DS_v2.0.9 — 2026-12-15
 
 ### DigiSpot
