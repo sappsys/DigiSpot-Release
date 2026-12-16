@@ -13,6 +13,15 @@ core.
 
 <!-- releases: release.sh inserts each new version below this line -->
 
+## DS_v2.0.11 — 2026-12-16
+
+### DigiSpot
+
+- New releases show up sooner in the System panel: the automatic update
+  check runs 2 minutes after start and then every 6 hours, and a check that
+  failed is tried again after 15 minutes.
+- The switch on the Updates page is now called "Automatic update check".
+
 ## DS_v2.0.10 — 2026-12-16
 
 ### DigiSpot
