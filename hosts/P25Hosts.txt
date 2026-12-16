@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-15T22:59:30.111615Z
+# DVRef generated: 2026-12-16T14:18:29.374143Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -464,7 +464,7 @@
 37225	3.215.215.169	41011
 37300	urf.kf0lpt.com	41000
 41120	216.128.136.176	41000
-41266	giovanizzi.com	41000
+41266	n1omj.refhost.net	41000
 41417	m17mke.ddns.net	41000
 42021	194.163.172.108	41000
 42069	urf.n9hxr.radio	41000
