@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-15T22:59:40.379824Z
+# DVRef generated: 2026-12-17T09:44:20.450296Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -62,6 +62,7 @@
 396	96.44.137.162	41040
 401	401.ctridash.info	41400
 405	66.179.209.30	41405
+418	xlx418.kn6rbp.com	41400
 419	tada-p25.mywire.org	41040
 420	ref.ve2sus.com	41400
 425	155.138.252.204	41400

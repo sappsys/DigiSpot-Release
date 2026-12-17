@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-16T14:18:29.374143Z
+# DVRef generated: 2026-12-17T09:44:10.225532Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -71,6 +71,7 @@
 400	xlx.ctridash.info	41000
 401	45.79.160.177	41000
 405	66.179.209.30	41001
+418	xlx418.kn6rbp.com	41000
 419	tada-p25.mywire.org	41000
 420	ref.ve2sus.com	41000
 425	155.138.252.204	41000
@@ -463,6 +464,7 @@
 34567	reflector.w9sdi.com	41000
 37225	3.215.215.169	41011
 37300	urf.kf0lpt.com	41000
+40046	44.27.140.174	41000
 41120	216.128.136.176	41000
 41266	n1omj.refhost.net	41000
 41417	m17mke.ddns.net	41000

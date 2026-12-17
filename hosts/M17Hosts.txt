@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef mrefd API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-15T22:59:50.690644Z
+# DVRef generated: 2026-12-17T09:44:30.821215Z
 #
 M17-002	urf001.cumbriacq.com	17000
 M17-003	192.227.141.209	17000
@@ -92,6 +92,7 @@ M17-820	172.105.180.77	17000
 M17-824	194.195.126.139	17000
 M17-835	wmrasystem.com	17000
 M17-841	158.180.80.27	17000
+M17-847	98.171.104.209	17000
 M17-875	germering.dnsuser.de	17000
 M17-909	xlx909.freeddns.org	17000
 M17-910	xlx910.mywire.org	17000
