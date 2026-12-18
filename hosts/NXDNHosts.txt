@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-17T09:44:20.450296Z
+# DVRef generated: 2026-12-18T09:31:08.389722Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -177,7 +177,6 @@
 7487	nxdn.uruguay-link.com	41400
 7573	p25.docksea.com	41400
 7770	innet.tplinkdns.com	41402
-7941	wmrasystem.com	41400
 8207	urfhou.kd5dfb.net	41400
 8465	jjsc.ddns.net	41400
 8573	urfsem.n9ald.radio	41400
@@ -201,6 +200,7 @@
 11349	innet.tplinkdns.com	41400
 11520	104.5.243.93	41400
 11710	96.224.250.24	41400
+12321	lagalera.ddns.net	41400
 12668	dvswitch.n7mky.com	41400
 14640	radio640.ve5aas.ca	41400
 15431	104.8.207.66	41400
@@ -460,6 +460,7 @@
 50525	50525.nxref.org	41400
 50535	p25tg50535.vkradio.com	41400
 50595	repeater.australia.oz-dmr.network	41400
+50600	79.107.25.162	41402
 50964	w8lrk-mmdvm.duckdns.org	41400
 51000	185.174.14.75	41401
 51075	103.89.6.27	41400
@@ -468,6 +469,7 @@
 52012	e2hub.vra.or.th	41400
 52032	hs3as.pwk.ac.th	41404
 52149	nxdn149d.pwk.ac.th	41408
+52515	71.126.12.187	41400
 52521	e25la.tplinkdns.com	41400
 53035	45.124.54.132	41403
 55577	fn-nxdn.ddns.net	41400
@@ -482,7 +484,6 @@
 64701	84.247.131.227	41400
 65000	176.9.1.168	41400
 65100	89.46.75.115	41400
-65123	45.33.22.225	41400
 65200	ysf73.mooo.com	41400
 65206	89.117.57.161	41400
 65208	nxdn.f5dan.fr	41400
