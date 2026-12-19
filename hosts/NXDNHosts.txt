@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-18T09:31:08.389722Z
+# DVRef generated: 2026-12-19T09:08:53.183836Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -239,6 +239,7 @@
 22220	nxdnitalynet.duckdns.org	41400
 22221	nxdn.iz2qcp.it	41400
 22222	ysf.dmrbrescia.it	41400
+22228	nxdn.iz2qcp.it	41403
 22231	nxdn.arifvg.it	41400
 22232	rudinet.giize.com	41400
 22233	nxdn.ddns.net	41400
@@ -370,7 +371,7 @@
 28673	digital.pistar.com.tr	41473
 28675	digital.pistar.com.tr	41475
 28676	digital.pistar.com.tr	41476
-28677	nxdn.ta2kw.keenetic.pro	41400
+28677	xlxylv.ta2kw.keenetic.pro	41400
 28678	digital.pistar.com.tr	41478
 28679	digital.pistar.com.tr	41479
 28680	digital.pistar.com.tr	41480
@@ -484,6 +485,7 @@
 64701	84.247.131.227	41400
 65000	176.9.1.168	41400
 65100	89.46.75.115	41400
+65123	45.33.22.225	41400
 65200	ysf73.mooo.com	41400
 65206	89.117.57.161	41400
 65208	nxdn.f5dan.fr	41400

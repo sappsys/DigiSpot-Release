@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-18T09:30:58.097687Z
+# DVRef generated: 2026-12-19T09:08:42.963374Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -379,7 +379,7 @@
 28674	digital.pistar.com.tr	41074
 28675	digital.pistar.com.tr	41075
 28676	digital.pistar.com.tr	41076
-28677	p25.ta2kw.keenetic.pro	41000
+28677	xlxylv.ta2kw.keenetic.pro	41000
 28678	digital.pistar.com.tr	41078
 28679	digital.pistar.com.tr	41079
 28680	digital.pistar.com.tr	41080
@@ -538,4 +538,5 @@
 64701	84.247.131.227	41000
 65050	p25.vk2ym.com.au	41000
 65102	44.27.137.117	41000
+65123	45.33.22.225	41000
 65300	p25.kq4wze.online	41000

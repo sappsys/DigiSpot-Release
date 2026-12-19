@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef mrefd API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-18T09:31:18.688202Z
+# DVRef generated: 2026-12-19T09:09:03.413168Z
 #
 M17-002	urf001.cumbriacq.com	17000
 M17-003	192.227.141.209	17000
@@ -172,6 +172,7 @@ M17-SFI	45.79.74.165	17000
 M17-SFO	norcal-link.org	17000
 M17-SLB	155.117.46.188	17000
 M17-SPY	m17.k0spy.com	17000
+M17-STV	89.221.227.9	17000
 M17-SVD	82.165.165.43	17000
 M17-SWD	45.32.239.121	17000
 M17-THA	xlx.dprns.com	17000
