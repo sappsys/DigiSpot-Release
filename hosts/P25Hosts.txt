@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-19T09:08:42.963374Z
+# DVRef generated: 2026-12-20T09:18:36.182344Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -148,7 +148,7 @@
 2605	83.238.162.244	41000
 2700	2700p25.ddns.net	41000
 3026	reflector.p25alberta.ca	41000
-3115	dmr1.ddns.info	41001
+3115	dmr1.ddns.info	41002
 3118	urfd.n9ald.radio	41000
 3142	3.215.215.169	41002
 3146	216.16.42.87	41000
@@ -213,6 +213,7 @@
 10120	81.150.10.62	41000
 10200	44.15.64.11	41000
 10201	44.15.64.11	41010
+10202	p25.zapto.org	41000
 10207	n6ex.ddns.net	41001
 10208	p25.f5dan.fr	41000
 10209	p25.we0fun.com	41000
@@ -261,7 +262,7 @@
 20859	dashboard.f4mzi.fr	41000
 20899	82.66.121.200	41000
 21277	67.207.37.195	41000
-21406	eb4fogo.ddns.net	41000
+21406	143.47.45.133	41000
 21413	62.84.187.225	41000
 21446	xurev.ddns.net	41000
 21909	5.78.179.25	41000
@@ -278,6 +279,7 @@
 22625	82.165.47.94	41000
 22633	92.5.136.39	41000
 23225	94.199.174.169	41000
+23402	57.128.190.202	41002
 23426	p25.freestar.network	41000
 23456	45.79.143.117	41000
 23501	23501.ka1vsc.com	41000
@@ -384,6 +386,7 @@
 28679	digital.pistar.com.tr	41079
 28680	digital.pistar.com.tr	41080
 28681	digital.pistar.com.tr	41081
+30000	p25cbridge.net	41000
 30043	147.182.219.238	41000
 30252	304.ve5aas.ca	41000
 30421	44.27.129.246	41000

@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-19T09:08:53.183836Z
+# DVRef generated: 2026-12-20T09:18:46.523879Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -76,6 +76,7 @@
 517	66.153.152.203	41400
 530	zldigitalreflectors.hopto.org	41400
 545	54.85.206.3	41401
+609	67.205.135.215	41040
 621	urf.hrcc.link	41400
 654	45.79.175.220	41400
 665	area52.zapto.org	41401
@@ -142,7 +143,7 @@
 2567	ua3lts.ddns.net	41400
 2605	83.238.162.244	41400
 2700	2700nxdn.ddns.net	41400
-3115	dmr1.ddns.info	41401
+3115	dmr1.ddns.info	41402
 3118	urfd.n9ald.radio	41400
 3142	3.215.215.169	41402
 3146	216.16.42.87	41400
@@ -223,7 +224,7 @@
 20859	dashboard.f4mzi.fr	41400
 20899	82.66.121.200	41400
 21277	67.207.37.195	41400
-21406	eb4fogo.ddns.net	41400
+21406	143.47.45.133	41400
 21413	62.84.187.225	41400
 21463	51.83.98.154	41400
 21465	aderdigitales.ddns.net	41400
@@ -258,6 +259,7 @@
 22633	nxdn.tetralink.ro	41400
 22825	212.237.33.114	41400
 22890	91.92.136.119	41400
+23402	57.128.190.202	41402
 23416	400club.freestar.network	41402
 23426	nxdn.freestar.network	41400
 23450	yorkshirenetuk.m0xyn.radio	41400
@@ -268,6 +270,7 @@
 23530	dvhub.2e0lxy.uk	41400
 23534	urf921.cumbriacq.com	41400
 23551	nxdnscotland.ddns.net	41400
+23556	dvsph-multi.dvsph.net	41400
 23595	england.oz-dmr.network	41400
 24033	wg5eek.com	41400
 24601	dvref.uplink.lt	41400
