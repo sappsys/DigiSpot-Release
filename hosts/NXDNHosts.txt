@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-20T09:18:46.523879Z
+# DVRef generated: 2026-12-21T10:29:07.855119Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -38,6 +38,7 @@
 213	urf.adan.ovh	41400
 214	214nxdn.nxdn.es	41401
 217	xlx217.dynamic-dns.net	41400
+218	dmr1.ddns.info	41400
 222	nxdn.iz2qcp.it	41402
 224	57.131.25.19	41402
 226	nxdn.145500.xyz	41400
@@ -110,6 +111,7 @@
 933	51.254.33.194	41400
 936	ref.n6lka.com	41400
 942	xlx942.mb6ds.ampr.org	41400
+946	83.49.129.138	41400
 951	ke6upi.com	41400
 960	xlxlist.dyndns.org	41400
 1200	florida.nxref.org	41400
@@ -119,6 +121,7 @@
 1337	www.k6ef.net	41040
 1453	141.144.206.211	41400
 1523	44.27.138.102	41400
+1700	p25.rfrevolution.com.au	41400
 1701	112.213.34.65	41402
 1923	digital.pistar.com.tr	41923
 2021	157.173.36.81	41402
@@ -411,6 +414,7 @@
 31379	107.152.43.53	41400
 31393	69.133.100.253	41400
 31403	3.208.70.29	41400
+31414	m17mke.ddns.net	41400
 31425	54.85.206.3	41400
 31444	18.219.32.21	41400
 31473	ddns.w9ml.com	41400
@@ -436,7 +440,6 @@
 34109	155.138.236.64	41400
 37300	urf.kf0lpt.com	41400
 40102	82.115.48.79	41400
-41417	m17mke.ddns.net	41400
 42021	194.163.172.108	41402
 43389	nxdn.lmarc.net	41400
 43715	un1eak.svx03.kz	41400
@@ -476,6 +479,7 @@
 52515	71.126.12.187	41400
 52521	e25la.tplinkdns.com	41400
 53035	45.124.54.132	41403
+53594	k0kwc-53594.duckdns.org	41400
 55577	fn-nxdn.ddns.net	41400
 56420	nxdn.lzarc.com	41400
 56429	wf-link.ddns.net	41400
