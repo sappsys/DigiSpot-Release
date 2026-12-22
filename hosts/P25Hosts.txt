@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-21T10:28:57.651332Z
+# DVRef generated: 2026-12-22T10:07:47.675753Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -52,6 +52,7 @@
 230	nxdn.praha8-bohnice.eu	41000
 233	p25.ddns.net	41000
 241	urf.buxton.radio	41000
+245	xlx245.sub.h-sol.jp	41000
 247	ukragchew.co.uk	41000
 255	178.136.97.107	41000
 256	45.32.172.166	41000
@@ -109,7 +110,7 @@
 760	xlx760.ddns.net	41000
 777	wv777p25.ddns.net	41005
 805	173.17.194.7	41000
-822	139.144.62.35	41000
+822	74.207.225.34	41000
 825	xlx.g6phf.co.uk	41000
 847	urf847.kk7mnz.com	41000
 850	98.28.196.189	41000

@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-21T10:29:07.855119Z
+# DVRef generated: 2026-12-22T10:07:58.011447Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -45,6 +45,8 @@
 239	108.253.236.228	41400
 241	urf.buxton.radio	41400
 244	5.61.88.113	41400
+245	xlx245.sub.h-sol.jp	41400
+247	ukragchew.co.uk	41400
 255	178.136.97.107	41400
 256	45.32.172.166	41400
 257	45.89.91.89	41400
