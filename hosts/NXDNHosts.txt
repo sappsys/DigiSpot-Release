@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-22T10:07:58.011447Z
+# DVRef generated: 2026-12-23T09:55:16.313425Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -118,6 +118,7 @@
 960	xlxlist.dyndns.org	41400
 1200	florida.nxref.org	41400
 1224	87.209.129.197	41400
+1300	69.133.100.253	41401
 1311	nx01311.kd9fuw.com	41401
 1312	nx01312.kd9fuw.com	41402
 1337	www.k6ef.net	41040
@@ -216,7 +217,6 @@
 19650	182.255.89.243	41400
 20000	nxdn.oevsv.at	41400
 20200	reflector.freedmr.gr	41401
-20210	nxdn10.sv2hwl.gr	41400
 20218	192.227.190.153	41400
 20222	hellas-node.ddns.net	41400
 20281	reflector.freedmr.gr	41400
@@ -230,6 +230,7 @@
 20899	82.66.121.200	41400
 21277	67.207.37.195	41400
 21406	143.47.45.133	41400
+21412	ea1fir-nxdn.duckdns.org	41400
 21413	62.84.187.225	41400
 21463	51.83.98.154	41400
 21465	aderdigitales.ddns.net	41400
@@ -240,7 +241,7 @@
 22202	94.32.71.16	41400
 22206	xlx390.ddns.net	41400
 22208	217.160.155.85	41400
-22209	it-radiochat.ddns.net	41400
+22209	80.211.144.146	41400
 22215	87.106.152.249	41400
 22220	nxdnitalynet.duckdns.org	41400
 22221	nxdn.iz2qcp.it	41400
