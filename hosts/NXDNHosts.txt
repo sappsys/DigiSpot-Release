@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-23T09:55:16.313425Z
+# DVRef generated: 2026-12-24T10:16:26.228683Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -71,6 +71,7 @@
 425	155.138.252.204	41400
 427	74.208.73.126	41400
 440	digital.kc2vrj.com	41400
+450	192.129.133.84	41400
 461	urf.fmrs.cn	41400
 478	urf.hamvillage.org	41400
 482	xlx482.m0x.si	41400
@@ -204,6 +205,7 @@
 10969	urf.k0cks.com	41400
 11053	area51nxdn.zapto.org	41400
 11069	area52.zapto.org	41400
+11200	141.148.224.184	42951
 11349	innet.tplinkdns.com	41400
 11520	104.5.243.93	41400
 11710	96.224.250.24	41400

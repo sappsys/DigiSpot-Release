@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef mrefd API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-23T09:55:26.590279Z
+# DVRef generated: 2026-12-24T10:16:36.553744Z
 #
 M17-002	urf001.cumbriacq.com	17000
 M17-003	192.227.141.209	17000
@@ -145,6 +145,7 @@ M17-JMB	89.117.61.236	17000
 M17-KAB	xlx474.duckdns.org	17000
 M17-KCW	172.234.217.28	17000
 M17-KPH	107.152.46.246	17000
+M17-KSJ	m17.k0eg.radio	17000
 M17-KXM	23.95.207.82	17000
 M17-LEF	45.76.130.186	17000
 M17-LIM	m17.pa7lim.nl	17000

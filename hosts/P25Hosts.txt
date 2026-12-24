@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-23T09:55:06.063211Z
+# DVRef generated: 2026-12-24T10:16:15.951053Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -71,7 +71,7 @@
 334	p25.xreflector.es	41008
 357	3.215.215.169	41010
 396	96.44.137.162	41000
-400	xlx.ctridash.info	41000
+400	401.ctridash.info	41000
 401	45.79.160.177	41000
 405	66.179.209.30	41001
 418	xlx418.kn6rbp.com	41000
@@ -81,6 +81,7 @@
 427	74.208.73.126	41401
 441	digital.kc2vrj.com	41000
 445	home.marshy.com.au	41000
+450	192.129.133.84	41000
 461	urf.fmrs.cn	41000
 478	urf.hamvillage.org	41000
 482	xlx482.m0x.si	41000
@@ -252,6 +253,7 @@
 10969	urf.k0cks.com	41000
 11053	area51p25.zapto.org	41000
 11069	area52.zapto.org	41000
+11200	141.148.224.184	42952
 11520	104.5.243.93	41000
 11710	96.224.250.24	41000
 12321	lagalera.ddns.net	41000
@@ -311,7 +313,6 @@
 27534	nz3c-ysf.duckdns.org	41000
 28299	24.14.165.246	41001
 28600	2861.adn.systems	41000
-28601	digital.pistar.com.tr	41001
 28602	digital.pistar.com.tr	41002
 28603	digital.pistar.com.tr	41003
 28604	digital.pistar.com.tr	41004
