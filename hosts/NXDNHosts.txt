@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-24T10:16:26.228683Z
+# DVRef generated: 2026-12-25T10:25:37.558954Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -38,7 +38,7 @@
 213	urf.adan.ovh	41400
 214	214nxdn.nxdn.es	41401
 217	xlx217.dynamic-dns.net	41400
-218	dmr1.ddns.info	41400
+218	xlx218.chaverimradio.com	41400
 222	nxdn.iz2qcp.it	41402
 224	57.131.25.19	41402
 226	nxdn.145500.xyz	41400
@@ -179,7 +179,7 @@
 7245	155.117.46.188	41400
 7300	82.75.170.78	41400
 7309	sdradio.cl	41401
-7320	status.kf0lpt.com	41400
+7320	nxdn.octanenetwork.net	41400
 7344	157.173.207.130	41400
 7486	162.213.130.93	41400
 7487	nxdn.uruguay-link.com	41400
