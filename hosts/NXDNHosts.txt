@@ -5,10 +5,11 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-25T10:25:37.558954Z
+# DVRef generated: 2026-12-26T09:52:45.979630Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
+26	xlx026.net	41400
 38	103.195.7.20	41401
 49	xlx049.dyndns.org	41400
 76	15.204.116.55	41400
@@ -265,6 +266,7 @@
 22367	22367.ddns.net	41400
 22456	217.160.38.80	41400
 22633	nxdn.tetralink.ro	41400
+22821	xlx775.iz2qcp.it	41404
 22825	212.237.33.114	41400
 22890	91.92.136.119	41400
 23402	57.128.190.202	41402

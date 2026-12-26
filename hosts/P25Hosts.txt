@@ -5,11 +5,13 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-25T10:25:27.318747Z
+# DVRef generated: 2026-12-26T09:52:35.606636Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
 18	ref018.dstargateway.org	41000
+25	146.12.36.252	41000
+26	xlx026.net	41000
 38	p2538.freeddns.org	41002
 49	xlx049.dyndns.org	41000
 69	103.91.205.89	41000
@@ -134,7 +136,7 @@
 1016	p25.rfrevolution.com.au	41000
 1017	112.213.34.65	41003
 1300	69.133.100.253	41001
-1311	nx01311.kd9fuw.com	41001
+1311	p2501311.kd9fuw.com	41001
 1312	p2501312.kd9fuw.com	41002
 1361	1361.mnradio.net	41002
 1453	141.144.206.211	41000
@@ -280,12 +282,16 @@
 22202	94.32.71.16	41041
 22208	famiuse.ddns.net	41000
 22212	p25gdo.duckdns.org	41000
+22221	xlx775.iz2qcp.it	41001
+22228	xlx775.iz2qcp.it	41000
 22252	46.226.178.80	41000
 22270	iz7ddc.duckdns.org	41000
 22273	82.85.236.36	41000
 22276	aritrani.does-it.net	41000
+22355	31.70.193.222	41000
 22625	82.165.47.94	41000
 22633	92.5.136.39	41000
+22821	xlx775.iz2qcp.it	41002
 23225	94.199.174.169	41000
 23402	57.128.190.202	41002
 23426	p25.freestar.network	41000
