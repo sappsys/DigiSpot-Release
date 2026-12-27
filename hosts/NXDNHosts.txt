@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-26T09:52:45.979630Z
+# DVRef generated: 2026-12-27T10:13:06.761110Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -40,12 +40,10 @@
 214	214nxdn.nxdn.es	41401
 217	xlx217.dynamic-dns.net	41400
 218	xlx218.chaverimradio.com	41400
-222	nxdn.iz2qcp.it	41402
 224	57.131.25.19	41402
 226	nxdn.145500.xyz	41400
 239	108.253.236.228	41400
 241	urf.buxton.radio	41400
-244	5.61.88.113	41400
 245	xlx245.sub.h-sol.jp	41400
 247	ukragchew.co.uk	41400
 255	178.136.97.107	41400
@@ -206,7 +204,7 @@
 10969	urf.k0cks.com	41400
 11053	area51nxdn.zapto.org	41400
 11069	area52.zapto.org	41400
-11200	141.148.224.184	42951
+11200	dvs.pistar.com.tr	42951
 11349	innet.tplinkdns.com	41400
 11520	104.5.243.93	41400
 11710	96.224.250.24	41400
@@ -247,9 +245,7 @@
 22209	80.211.144.146	41400
 22215	87.106.152.249	41400
 22220	nxdnitalynet.duckdns.org	41400
-22221	nxdn.iz2qcp.it	41400
 22222	ysf.dmrbrescia.it	41400
-22228	nxdn.iz2qcp.it	41403
 22231	nxdn.arifvg.it	41400
 22232	rudinet.giize.com	41400
 22233	nxdn.ddns.net	41400
@@ -259,14 +255,12 @@
 22253	ysf.iq5qd.it	41400
 22270	iz7ddc.duckdns.org	41400
 22273	82.85.236.36	41400
-22275	nxdn.iz2qcp.it	41405
 22276	aritrani.does-it.net	41400
 22277	80.211.135.179	41400
 22355	87.106.28.163	41400
 22367	22367.ddns.net	41400
 22456	217.160.38.80	41400
 22633	nxdn.tetralink.ro	41400
-22821	xlx775.iz2qcp.it	41404
 22825	212.237.33.114	41400
 22890	91.92.136.119	41400
 23402	57.128.190.202	41402
