@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-27T10:12:56.372156Z
+# DVRef generated: 2026-12-28T11:21:56.416474Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -418,7 +418,8 @@
 31138	kingsland-network.net	41000
 31161	98.244.95.99	41001
 31171	illink.radiotechnology.xyz	41000
-31188	64.112.234.163	41000
+31188	w9winxlx.us	41000
+31189	na9vy.us	41000
 31201	p25.byrg.net	41000
 31202	23.95.207.82	41000
 31238	p25.foxhole.radio	41000

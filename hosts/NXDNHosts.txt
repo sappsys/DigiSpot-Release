@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-27T10:13:06.761110Z
+# DVRef generated: 2026-12-28T11:22:06.638221Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -397,7 +397,8 @@
 31081	nxdn.we0fun.com	41400
 31138	kingsland-network.net	41400
 31171	illink.radiotechnology.xyz	41400
-31188	64.112.234.163	41400
+31188	w9winxlx.us	41400
+31189	na9vy.us	41400
 31201	31201.byrg.net	41400
 31202	31202.byrg.net	41400
 31203	23.95.207.82	41400
