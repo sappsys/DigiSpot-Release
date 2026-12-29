@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-28T11:22:06.638221Z
+# DVRef generated: 2026-12-29T10:54:18.085566Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -40,6 +40,7 @@
 214	214nxdn.nxdn.es	41401
 217	xlx217.dynamic-dns.net	41400
 218	xlx218.chaverimradio.com	41400
+222	nxdn.iz2qcp.it	41402
 224	57.131.25.19	41402
 226	nxdn.145500.xyz	41400
 239	108.253.236.228	41400
@@ -172,7 +173,7 @@
 7145	66.154.126.141	41400
 7146	149.56.98.154	41400
 7221	bellville-link.tplinkdns.com	41400
-7223	64.176.17.106	41400
+7223	nxdn.argentinanetwork.ar	41400
 7224	140.238.184.113	41400
 7240	191.252.191.246	41400
 7245	155.117.46.188	41400
@@ -218,6 +219,7 @@
 19650	182.255.89.243	41400
 20000	nxdn.oevsv.at	41400
 20200	reflector.freedmr.gr	41401
+20210	nxdnref.sv2hwl.gr	41400
 20218	192.227.190.153	41400
 20222	hellas-node.ddns.net	41400
 20281	reflector.freedmr.gr	41400
@@ -245,7 +247,9 @@
 22209	80.211.144.146	41400
 22215	87.106.152.249	41400
 22220	nxdnitalynet.duckdns.org	41400
+22221	nxdn.iz2qcp.it	41400
 22222	ysf.dmrbrescia.it	41400
+22228	nxdn.iz2qcp.it	41403
 22231	nxdn.arifvg.it	41400
 22232	rudinet.giize.com	41400
 22233	nxdn.ddns.net	41400
@@ -255,12 +259,14 @@
 22253	ysf.iq5qd.it	41400
 22270	iz7ddc.duckdns.org	41400
 22273	82.85.236.36	41400
+22275	nxdn.iz2qcp.it	41405
 22276	aritrani.does-it.net	41400
 22277	80.211.135.179	41400
 22355	87.106.28.163	41400
 22367	22367.ddns.net	41400
 22456	217.160.38.80	41400
 22633	nxdn.tetralink.ro	41400
+22821	xlx775.iz2qcp.it	41404
 22825	212.237.33.114	41400
 22890	91.92.136.119	41400
 23402	57.128.190.202	41402
@@ -395,7 +401,7 @@
 31059	vidalia-net.net	41400
 31068	nxdn.norcal-link.org	41400
 31081	nxdn.we0fun.com	41400
-31138	kingsland-network.net	41400
+31138	hotspot.cbridge.net	41400
 31171	illink.radiotechnology.xyz	41400
 31188	w9winxlx.us	41400
 31189	na9vy.us	41400
