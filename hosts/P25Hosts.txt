@@ -5,18 +5,19 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-29T10:54:07.804447Z
+# DVRef generated: 2026-12-30T10:40:53.570635Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
 18	ref018.dstargateway.org	41000
+25	northamericap25.duckdns.org	41000
 26	xlx026.net	41000
 38	p2538.freeddns.org	41002
 49	xlx049.dyndns.org	41000
 69	103.91.205.89	41000
 70	xlx.dstar.com.br	41000
 73	162.213.130.92	41000
-76	15.204.116.55	41000
+76	urf.digital-america.org	41000
 88	vex.cumbriacq.com	41000
 91	p25.xreflector.es	41003
 97	140.82.24.7	41000
@@ -25,7 +26,7 @@
 105	ref105.dstar.com.br	41000
 112	fcs701.xreflector.net	41002
 116	p25116.freestar.network	41003
-131	p25.kd9fuw.com	41000
+131	call.kd9fuw.com	41000
 137	xlx137.mywire.org	41000
 138	103.195.7.20	41001
 139	xlx139.dyndns.org	41000
@@ -474,7 +475,6 @@
 31990	p25.mnradio.net	41000
 32103	cwops.dyndns.org	41000
 32136	65.34.52.22	41002
-32178	44.27.144.40	41000
 33420	p25-mx.hamradio.fans	41000
 33581	nettalkp25.dyndns.org	41000
 34075	44.31.102.149	41000

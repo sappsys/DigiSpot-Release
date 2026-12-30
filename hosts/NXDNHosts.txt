@@ -5,14 +5,14 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-29T10:54:18.085566Z
+# DVRef generated: 2026-12-30T10:41:03.955316Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
 26	xlx026.net	41400
 38	103.195.7.20	41401
 49	xlx049.dyndns.org	41400
-76	15.204.116.55	41400
+76	urf.digital-america.org	41400
 88	vex.cumbriacq.com	41400
 91	fcs701.xreflector.net	41401
 97	140.82.24.7	41400
@@ -21,7 +21,7 @@
 116	116nxdn.freestar.network	41403
 121	nxdn.ddns.net	41401
 127	nxdngalicia.ddns.net	41400
-131	nxdn.kd9fuw.com	41400
+131	call.kd9fuw.com	41400
 137	xlx137.mywire.org	41400
 138	nxdn138.freeddns.org	41400
 139	xlx139.dyndns.org	41400
@@ -262,6 +262,7 @@
 22275	nxdn.iz2qcp.it	41405
 22276	aritrani.does-it.net	41400
 22277	80.211.135.179	41400
+22345	185.170.138.30	41400
 22355	87.106.28.163	41400
 22367	22367.ddns.net	41400
 22456	217.160.38.80	41400

@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef mrefd API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-28T11:22:16.833885Z
+# DVRef generated: 2026-12-30T10:41:14.312472Z
 #
 M17-002	urf001.cumbriacq.com	17000
 M17-003	192.227.141.209	17000
@@ -157,6 +157,7 @@ M17-M17	107.191.121.105	17000
 M17-MCH	45.32.193.131	17000
 M17-MEM	44.27.16.161	17000
 M17-MEX	160.34.217.165	17000
+M17-MGS	34900.mspencer.co	17000
 M17-MKE	m17mke.ddns.net	17000
 M17-NCA	m17-nca.dyndns.org	17000
 M17-NET	m17.netoholicsnetwork.net	27000
