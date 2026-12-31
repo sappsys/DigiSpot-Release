@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-30T10:40:53.570635Z
+# DVRef generated: 2026-12-31T10:47:57.342171Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -136,8 +136,8 @@
 1016	p25.rfrevolution.com.au	41000
 1017	112.213.34.65	41003
 1300	69.133.100.253	41001
-1311	p2501311.kd9fuw.com	41001
-1312	p2501312.kd9fuw.com	41002
+1311	tac1.kd9fuw.com	41000
+1312	tac2.kd9fuw.com	41000
 1361	1361.mnradio.net	41002
 1453	141.144.206.211	41000
 1523	44.27.138.102	41000
@@ -298,7 +298,7 @@
 23456	45.79.143.117	41000
 23501	23501.ka1vsc.com	41000
 23511	xlxlef.gb7hh.co.uk	41000
-23530	dvhub.2e0lxy.uk	41000
+23530	hub.yorkshirelink.uk	41000
 23534	digital2.cumbriacq.com	41000
 23595	england.oz-dmr.network	41000
 24033	wg5eek.com	41000
@@ -319,6 +319,7 @@
 27534	nz3c-ysf.duckdns.org	41000
 28299	24.14.165.246	41001
 28600	2861.adn.systems	41000
+28601	digital.pistar.com.tr	41001
 28602	digital.pistar.com.tr	41002
 28603	digital.pistar.com.tr	41003
 28604	digital.pistar.com.tr	41004

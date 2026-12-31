@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-30T10:41:03.955316Z
+# DVRef generated: 2026-12-31T10:48:07.669065Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
@@ -120,8 +120,8 @@
 1200	florida.nxref.org	41400
 1224	87.209.129.197	41400
 1300	69.133.100.253	41401
-1311	nx01311.kd9fuw.com	41401
-1312	nx01312.kd9fuw.com	41402
+1311	tac1.kd9fuw.com	41400
+1312	tac2.kd9fuw.com	41400
 1337	www.k6ef.net	41040
 1453	141.144.206.211	41400
 1523	44.27.138.102	41400
@@ -278,7 +278,7 @@
 23511	xlxlef.gb7hh.co.uk	41400
 23522	nxdn23522.dyndns.org	41400
 23525	nxdn.m0xfn.radio	41401
-23530	dvhub.2e0lxy.uk	41400
+23530	hub.yorkshirelink.uk	41400
 23534	urf921.cumbriacq.com	41400
 23551	nxdnscotland.ddns.net	41400
 23556	dvsph-multi.dvsph.net	41400
@@ -383,6 +383,7 @@
 28671	digital.pistar.com.tr	41471
 28672	digital.pistar.com.tr	41472
 28673	digital.pistar.com.tr	41473
+28674	digital.pistar.com.tr	41474
 28675	digital.pistar.com.tr	41475
 28676	digital.pistar.com.tr	41476
 28677	xlxylv.ta2kw.keenetic.pro	41400
