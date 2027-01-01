@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-31T10:47:57.342171Z
+# DVRef generated: 2027-01-01T10:59:04.395753Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -108,7 +108,7 @@
 718	m17-718.ddns.net	41000
 722	p25.xreflector.es	41006
 724	189.90.244.29	41000
-732	p25.octanenetwork.net	41000
+732	xlx.octanenetwork.net	41000
 747	fne.dv.kn6tyf.com	41001
 760	xlx760.ddns.net	41000
 777	wv777p25.ddns.net	41005
@@ -476,6 +476,7 @@
 31990	p25.mnradio.net	41000
 32103	cwops.dyndns.org	41000
 32136	65.34.52.22	41002
+32178	44.27.144.40	41000
 33420	p25-mx.hamradio.fans	41000
 33581	nettalkp25.dyndns.org	41000
 34075	44.31.102.149	41000
