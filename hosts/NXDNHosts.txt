@@ -5,10 +5,11 @@
 # Modified: reformatted from the DVRef nxdn API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2027-01-01T10:59:14.617932Z
+# DVRef generated: 2027-01-02T10:17:20.211789Z
 #
 12	reflector.nxdn.es	41400
 14	nxdn.c4fm.es	41401
+25	146.12.36.252	41400
 26	xlx026.net	41400
 38	103.195.7.20	41401
 49	xlx049.dyndns.org	41400
@@ -127,6 +128,7 @@
 1523	44.27.138.102	41400
 1700	p25.rfrevolution.com.au	41400
 1701	112.213.34.65	41402
+1714	87.106.80.210	41400
 1923	digital.pistar.com.tr	41923
 2021	157.173.36.81	41402
 2044	51.83.46.75	41400

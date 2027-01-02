@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef p25 API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2027-01-01T10:59:04.395753Z
+# DVRef generated: 2027-01-02T10:17:09.832959Z
 #
 13	p25-digilaplata.ddns.net	41000
 14	p25.xreflector.es	41004
@@ -431,6 +431,7 @@
 31291	p25.ddns.me	41001
 31297	p25.ddns.me	41003
 31313	172.238.171.106	41000
+31329	45.77.202.192	41000
 31337	bridge.kc5jmj.com	41000
 31340	66.175.215.217	41000
 31349	xlx.poa.nyc	41000

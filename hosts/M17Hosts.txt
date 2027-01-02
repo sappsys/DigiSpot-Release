@@ -5,7 +5,7 @@
 # Modified: reformatted from the DVRef mrefd API listing by DigiSpot
 # (https://github.com/sappsys/DigiSpot-Release). DVRef does not endorse DigiSpot.
 # DVRef acceptable use policy: https://dvref.com/aup/
-# DVRef generated: 2026-12-31T10:48:18.003266Z
+# DVRef generated: 2027-01-02T10:17:30.758962Z
 #
 M17-002	urf001.cumbriacq.com	17000
 M17-003	192.227.141.209	17000
@@ -21,6 +21,7 @@ M17-049	xlx049.dyndns.org	17000
 M17-070	xlx.dstar.com.br	17000
 M17-073	162.213.130.92	17000
 M17-077	85.215.153.178	17000
+M17-079	ysf.iq5qd.it	17000
 M17-097	104.207.138.151	17000
 M17-099	62.84.187.1	17000
 M17-104	urf.kr9rk.com	17000
